@@ -241,6 +241,7 @@
 "1000mtx": "1000 MT X",
 "125nk": "125 NK",
 "300clx": "300 CL X",
+"300nk": "300 NK",
 "450mt": "450 MT",
 "450nk": "450 NK",
 "450sr": "450 SR",
@@ -759,6 +760,7 @@
 "690duker": "690 Duke R",
 "690enduro": "690 Enduro",
 "690enduror": "690 Enduro R",
+"690smc": "690 SMC",
 "690smcr": "690 SMC R",
 "690supermoto": "690 Supermoto",
 "790adventure": "790 Adventure",
@@ -899,6 +901,7 @@
 },
 "Kymco": {
 "agility125": "Agility 125",
+"agility50": "Agility 50",
 "agilitycity125": "Agility City 125",
 "agilitycity50": "Agility City 50",
 "agilitycityplus125": "Agility City Plus 125",
@@ -1007,6 +1010,7 @@
 "Mash": {
 "blackseven": "Black Seven",
 "fivehundred": "Five Hundred",
+"scrambler400": "Scrambler 400",
 "seventyfive": "Seventy Five"
 },
 "Mh Motorcycles": {
