@@ -33,15 +33,27 @@ def credito(titulo):
 
 
 def archivo(titulo):
-    """Descarga (si hace falta) el mp3 del tema y devuelve su ruta local."""
+    """Descarga (si hace falta) el mp3 del tema y devuelve su ruta local. Con reintentos:
+    incompetech corta la conexión a veces ('Connection reset') y dejaba el Reel mudo."""
+    import time
     CACHE.mkdir(exist_ok=True)
     f = CACHE / (titulo + ".mp3")
     if f.exists() and f.stat().st_size > 100000:
         return f
     url = BASE + urllib.parse.quote(titulo) + ".mp3"
-    with urllib.request.urlopen(url, timeout=120) as r:
-        f.write_bytes(r.read())
-    return f
+    last = None
+    for intento in range(4):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as r:
+                data = r.read()
+            if len(data) > 100000:
+                f.write_bytes(data)
+                return f
+            last = Exception(f"descarga incompleta ({len(data)} bytes)")
+        except Exception as e:
+            last = e
+        time.sleep(3 * (intento + 1))
+    raise last
 
 
 def _dur(video):
