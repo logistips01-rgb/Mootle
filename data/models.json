@@ -539,6 +539,7 @@
 "cbr1000rrfireblade": "CBR 1000 RR Fireblade",
 "cbr1000rrrfireblade": "CBR 1000 RR R Fireblade",
 "cbr1000rrrfirebladesp": "CBR 1000 RR R Fireblade SP",
+"cbr1000rrstdtricolorhrc": "CBR 1000RR STD Tricolor HRC",
 "cbr1100xx": "CBR 1100 XX",
 "cbr125r": "CBR 125R",
 "cbr500r": "CBR 500 R",
@@ -1103,6 +1104,9 @@
 "Motron Motorcycles": {
 "vizion": "Vizion",
 "xnord125": "X Nord 125"
+},
+"Mutt Motorcycles": {
+"fsr250": "FSR 250"
 },
 "NIU": {
 "mqigt": "MQI GT",
