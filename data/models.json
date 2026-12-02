@@ -430,6 +430,7 @@
 "lowriderst": "LOW Rider ST",
 "nightster": "Nightster",
 "panamerica1250": "PAN America 1250",
+"panamerica1250st": "PAN America 1250 ST",
 "roadglide": "Road Glide",
 "roadking": "Road King",
 "roadkingclassic": "Road King Classic",
@@ -1091,6 +1092,7 @@
 "v9": "V9"
 },
 "Moto Morini": {
+"calibro": "Calibro",
 "calibrobagger": "Calibro Bagger",
 "excalibur501": "Excalibur 501",
 "seiemmezzo": "Seiemmezzo",
@@ -1220,6 +1222,7 @@
 "srv12": "SRV 12",
 "srv125": "SRV 125",
 "srv300": "SRV 300",
+"srv550": "SRV 550",
 "srv600v": "SRV 600 V",
 "trx125": "TRX 125"
 },
@@ -1235,6 +1238,7 @@
 "aventura500legend": "Aventura 500 Legend",
 "aventurarally307r": "Aventura Rally 307 R",
 "century": "Century",
+"marathon": "Marathon",
 "marathon125": "Marathon 125",
 "mrpro300i": "MR PRO 300I",
 "mrt50": "MRT 50",
