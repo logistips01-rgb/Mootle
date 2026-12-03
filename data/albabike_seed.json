@@ -299,19 +299,6 @@
   "mid": "ls2-ff908-strobe-ii-2206-titanio-mate-casco"
  },
  {
-  "id": "albabike:casco-ls2-of616-airflow-ii-2206-solid-gris-nardo-CCLS2366161006-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/casco-ls2-of616-airflow-ii-2206-solid-gris-nardo-CCLS2366161006-p.html",
-  "t": "LS2 OF616 AIRFLOW II 2206 SOLID GRIS NARDO",
-  "mk": "LS2",
-  "md": "OF616 AIRFLOW II 2206 SOLID GRIS NARDO",
-  "cat": "casco",
-  "p": 70,
-  "p0": 89,
-  "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-of616-airflow-ii-solid-gris-nardo-22-06-ccls2366161006.jpg",
-  "mid": "ls2-of616-airflow-ii-2206-solid-gris-nardo-casco"
- },
- {
   "id": "albabike:casco-ls2-ff908-strobe-ii-2206-negro-mate-CCLS2569081011-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/casco-ls2-ff908-strobe-ii-2206-negro-mate-CCLS2569081011-p.html",
@@ -323,6 +310,19 @@
   "p0": 149,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-ff908-strobe-ii-negro-mate-22-06-ccls2569081011.jpg",
   "mid": "ls2-ff908-strobe-ii-2206-negro-mate-casco"
+ },
+ {
+  "id": "albabike:casco-ls2-of616-airflow-ii-2206-solid-gris-nardo-CCLS2366161006-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/casco-ls2-of616-airflow-ii-2206-solid-gris-nardo-CCLS2366161006-p.html",
+  "t": "LS2 OF616 AIRFLOW II 2206 SOLID GRIS NARDO",
+  "mk": "LS2",
+  "md": "OF616 AIRFLOW II 2206 SOLID GRIS NARDO",
+  "cat": "casco",
+  "p": 70,
+  "p0": 89,
+  "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-of616-airflow-ii-solid-gris-nardo-22-06-ccls2366161006.jpg",
+  "mid": "ls2-of616-airflow-ii-2206-solid-gris-nardo-casco"
  },
  {
   "id": "albabike:casco-ls2-of558-sphere-ii-solid-2206-blanco-brillo-CCLS2365581002-p",
@@ -364,19 +364,6 @@
   "mid": "ls2-of616-airflow-ii-2206-solid-negro-brillo-casco"
  },
  {
-  "id": "albabike:casco-mt-street-s-negro-mate-CCMT133800PA120-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/casco-mt-street-s-negro-mate-CCMT133800PA120-p.html",
-  "t": "MT STREET S NEGRO MATE",
-  "mk": "MT",
-  "md": "STREET S NEGRO MATE",
-  "cat": "casco",
-  "p": 50,
-  "p0": 60,
-  "img": "https://b2b.albabike.com/images/productos/medium/casco-jet-mt-street-s-negro-mate-ccmt133800pa120.jpg",
-  "mid": "mt-street-s-negro-mate-casco"
- },
- {
   "id": "albabike:casco-ls2-ff820-rapid-iii-solid-negro-mate-CCLS2168200011-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/casco-ls2-ff820-rapid-iii-solid-negro-mate-CCLS2168200011-p.html",
@@ -388,6 +375,19 @@
   "p0": 99,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-ff820-rapid-iii-solid-matt-black-ccls2168200011.jpg",
   "mid": "ls2-ff820-rapid-iii-solid-negro-mate-casco"
+ },
+ {
+  "id": "albabike:casco-mt-street-s-negro-mate-CCMT133800PA120-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/casco-mt-street-s-negro-mate-CCMT133800PA120-p.html",
+  "t": "MT STREET S NEGRO MATE",
+  "mk": "MT",
+  "md": "STREET S NEGRO MATE",
+  "cat": "casco",
+  "p": 50,
+  "p0": 60,
+  "img": "https://b2b.albabike.com/images/productos/medium/casco-jet-mt-street-s-negro-mate-ccmt133800pa120.jpg",
+  "mid": "mt-street-s-negro-mate-casco"
  },
  {
   "id": "albabike:casco-ls2-ff906-advant-solid-blanco-CCLS2569061002-p",
@@ -455,17 +455,17 @@
   "mid": "ls2-ff901-advant-x-solid-blanco-casco"
  },
  {
-  "id": "albabike:casco-mt-ff126-stinger-2-ardent-c6-fluor-brillo-CCMT1334B70261-p",
+  "id": "albabike:casco-mt-ff126-stinger-2-ardent-c6-verde-fluor-brillo-CCMT1334B70261-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/casco-mt-ff126-stinger-2-ardent-c6-fluor-brillo-CCMT1334B70261-p.html",
-  "t": "MT FF126 STINGER 2 ARDENT C6 FLUOR BRILLO",
+  "url": "https://albabike.com/motos/casco-mt-ff126-stinger-2-ardent-c6-verde-fluor-brillo-CCMT1334B70261-p.html",
+  "t": "MT FF126 STINGER 2 ARDENT C6 VERDE FLUOR BRILLO",
   "mk": "MT",
-  "md": "FF126 STINGER 2 ARDENT C6 FLUOR BRILLO",
+  "md": "FF126 STINGER 2 ARDENT C6 VERDE FLUOR BRILLO",
   "cat": "casco",
   "p": 70,
   "p0": 110,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-mt-ff126-stinger-2-ardent-c6-fluor-brillo-ccmt1334b70261.jpg",
-  "mid": "mt-ff126-stinger-2-ardent-c6-fluor-brillo-casco"
+  "mid": "mt-ff126-stinger-2-ardent-c6-verde-fluor-brillo-casco"
  },
  {
   "id": "albabike:casco-mt-street-s-blanco-brillo-CCMT133800PA010-p",
@@ -479,6 +479,19 @@
   "p0": 60,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-jet-mt-street-s-blanco-brillo-ccmt133800pa010.jpg",
   "mid": "mt-street-s-blanco-brillo-casco"
+ },
+ {
+  "id": "albabike:casco-ls2-ff808-stream-ii-2206-jungle-negro-mate-rosa-azul-CCLS2168082245-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/casco-ls2-ff808-stream-ii-2206-jungle-negro-mate-rosa-azul-CCLS2168082245-p.html",
+  "t": "LS2 FF808 STREAM II 2206 JUNGLE NEGRO MATE / ROSA / AZUL",
+  "mk": "LS2",
+  "md": "FF808 STREAM II 2206 JUNGLE NEGRO MATE / ROSA / AZUL",
+  "cat": "casco",
+  "p": 127,
+  "p0": 159,
+  "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-ff808-stream-ii-jungle-m-black-pink-blue-22-06-ccls2168082245.jpg",
+  "mid": "ls2-ff808-stream-ii-2206-jungle-negro-mate-rosa-azul-casco"
  },
  {
   "id": "albabike:casco-acerbis-jet-vento-negro-mate-A1ACB0025273091-p",
@@ -505,19 +518,6 @@
   "p0": 169,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-ff908-strobe-ii-monza-m-black-h-v-yellow-22-06-ccls2569082254.jpg",
   "mid": "ls2-ff908-strobe-ii-2206-monza-negro-mate-amarillo-h-v-casco"
- },
- {
-  "id": "albabike:casco-ls2-ff808-stream-ii-2206-jungle-negro-mate-rosa-azul-CCLS2168082245-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/casco-ls2-ff808-stream-ii-2206-jungle-negro-mate-rosa-azul-CCLS2168082245-p.html",
-  "t": "LS2 FF808 STREAM II 2206 JUNGLE NEGRO MATE / ROSA / AZUL",
-  "mk": "LS2",
-  "md": "FF808 STREAM II 2206 JUNGLE NEGRO MATE / ROSA / AZUL",
-  "cat": "casco",
-  "p": 127,
-  "p0": 159,
-  "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-ff808-stream-ii-jungle-m-black-pink-blue-22-06-ccls2168082245.jpg",
-  "mid": "ls2-ff808-stream-ii-2206-jungle-negro-mate-rosa-azul-casco"
  },
  {
   "id": "albabike:casco-acerbis-jet-vento-gris-A1ACB0025273070-p",
@@ -588,9 +588,9 @@
   "id": "albabike:casco-acerbis-jet-aria-evo-graphic-blanco-azul-rojo-A1ACB0027886034-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/casco-acerbis-jet-aria-evo-graphic-blanco-azul-rojo-A1ACB0027886034-p.html",
-  "t": "Acerbis JET ARIA EVO GRAPHIC BLANCO/AZUL/ROJO",
+  "t": "Acerbis JET ARIA EVO GRAPHIC BLANCO / AZUL / ROJO",
   "mk": "Acerbis",
-  "md": "JET ARIA EVO GRAPHIC BLANCO/AZUL/ROJO",
+  "md": "JET ARIA EVO GRAPHIC BLANCO / AZUL / ROJO",
   "cat": "casco",
   "p": 90,
   "p0": 110,
@@ -598,9 +598,9 @@
   "mid": "acerbis-jet-aria-evo-graphic-blanco-azul-rojo-casco"
  },
  {
-  "id": "albabike:casco-acerbis-serel-2206-negro-2-A1ACB0025201091-p",
+  "id": "albabike:casco-acerbis-serel-2206-negro-mate-A1ACB0025201091-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/casco-acerbis-serel-2206-negro-2-A1ACB0025201091-p.html",
+  "url": "https://albabike.com/motos/casco-acerbis-serel-2206-negro-mate-A1ACB0025201091-p.html",
   "t": "Acerbis SEREL 2206 NEGRO MATE",
   "mk": "Acerbis",
   "md": "SEREL 2206 NEGRO MATE",
@@ -754,30 +754,30 @@
   "mid": "acerbis-jet-aria-evo-negro-casco"
  },
  {
-  "id": "albabike:casco-acerbis-jet-aria-evo-graphic-negro-amarillo-fluo-A1ACB0027886457-p",
+  "id": "albabike:casco-acerbis-jet-aria-evo-graphic-negro-amarillo-fluor-A1ACB0027886457-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/casco-acerbis-jet-aria-evo-graphic-negro-amarillo-fluo-A1ACB0027886457-p.html",
-  "t": "Acerbis JET ARIA EVO GRAPHIC NEGRO/AMARILLO FLUO",
+  "url": "https://albabike.com/motos/casco-acerbis-jet-aria-evo-graphic-negro-amarillo-fluor-A1ACB0027886457-p.html",
+  "t": "Acerbis JET ARIA EVO GRAPHIC NEGRO / AMARILLO FLUOR",
   "mk": "Acerbis",
-  "md": "JET ARIA EVO GRAPHIC NEGRO/AMARILLO FLUO",
+  "md": "JET ARIA EVO GRAPHIC NEGRO / AMARILLO FLUOR",
   "cat": "casco",
   "p": 90,
   "p0": 110,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-acerbis-jet-aria-evo-graphic-negro-amarillo-fluo-a1acb0027886457.jpg",
-  "mid": "acerbis-jet-aria-evo-graphic-negro-amarillo-fluo-casco"
+  "mid": "acerbis-jet-aria-evo-graphic-negro-amarillo-fluor-casco"
  },
  {
-  "id": "albabike:casco-acerbis-serel-2206-negro-amarillo-fluor-A1ACB0025201457-p",
+  "id": "albabike:casco-acerbis-serel-2206-nergo-amarillollo-fluo-A1ACB0025201457-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/casco-acerbis-serel-2206-negro-amarillo-fluor-A1ACB0025201457-p.html",
-  "t": "Acerbis SEREL 2206 NEGRO / AMARILLO FLUOR",
+  "url": "https://albabike.com/motos/casco-acerbis-serel-2206-nergo-amarillollo-fluo-A1ACB0025201457-p.html",
+  "t": "Acerbis SEREL 2206 NERGO/AMARILLOLLO FLUO",
   "mk": "Acerbis",
-  "md": "SEREL 2206 NEGRO / AMARILLO FLUOR",
+  "md": "SEREL 2206 NERGO/AMARILLOLLO FLUO",
   "cat": "casco",
   "p": 90,
   "p0": 130,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-acerbis-serel-2206-nergo-amarillollo-fluo-a1acb0025201457.jpg",
-  "mid": "acerbis-serel-2206-negro-amarillo-fluor-casco"
+  "mid": "acerbis-serel-2206-nergo-amarillollo-fluo-casco"
  },
  {
   "id": "albabike:casco-acerbis-firstway-2-0-2206-blanco-2-A1ACB0025424031-p",
@@ -1359,7 +1359,7 @@
   "mk": "Arai",
   "md": "QUANTIC MORDERN GREY",
   "cat": "casco",
-  "p": 550,
+  "p": 600,
   "p0": 750,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-quantic-mordern-grey-ccara1770043.jpg",
   "mid": "arai-quantic-mordern-grey-casco"
@@ -1372,7 +1372,7 @@
   "mk": "Arai",
   "md": "TOUR-X5 SOLID NEGRO MATE",
   "cat": "casco",
-  "p": 680,
+  "p": 736,
   "p0": 920,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-tour-x5-solid-frost-black-ccara1840033.jpg",
   "mid": "arai-tour-x5-solid-negro-mate-casco"
@@ -1398,7 +1398,7 @@
   "mk": "Arai",
   "md": "RX-7V EVO HAYDEN RESET",
   "cat": "casco",
-  "p": 880,
+  "p": 960,
   "p0": 1200,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-rx-7v-evo-hayden-reset-ccara1370069.jpg",
   "mid": "arai-rx-7v-evo-hayden-reset-casco"
@@ -1411,7 +1411,7 @@
   "mk": "Arai",
   "md": "RX-7V EVO NAKAGAMI GP2",
   "cat": "casco",
-  "p": 830,
+  "p": 920,
   "p0": 1150,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-rx-7v-evo-nakagami-gp2-ccara1370242.jpg",
   "mid": "arai-rx-7v-evo-nakagami-gp2-casco"
@@ -1424,7 +1424,7 @@
   "mk": "Arai",
   "md": "RX-7V EVO REPLICA SCHWANTZ 30",
   "cat": "casco",
-  "p": 880,
+  "p": 960,
   "p0": 1200,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-rx-7v-evo-replica-schwantz-30-ccara1370315.jpg",
   "mid": "arai-rx-7v-evo-replica-schwantz-30-casco"
@@ -1437,7 +1437,7 @@
   "mk": "Arai",
   "md": "RX-7V EVO NAKANO REPLICA",
   "cat": "casco",
-  "p": 880,
+  "p": 960,
   "p0": 1200,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-rx-7v-evo-nakano-replica-ccara1370385.jpg",
   "mid": "arai-rx-7v-evo-nakano-replica-casco"
@@ -1450,7 +1450,7 @@
   "mk": "Arai",
   "md": "RX-7V EVO NAKAGAMI GP3 REPLICA",
   "cat": "casco",
-  "p": 880,
+  "p": 960,
   "p0": 1200,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-rx-7v-evo-nakagami-gp3-replica-ccara1370387.jpg",
   "mid": "arai-rx-7v-evo-nakagami-gp3-replica-casco"
@@ -1463,7 +1463,7 @@
   "mk": "Arai",
   "md": "RX-7V EVO IOM TT 26 REPLICA",
   "cat": "casco",
-  "p": 950,
+  "p": 1040,
   "p0": 1300,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-rx-7v-evo-iom-tt-26-rep-ccara137984.jpg",
   "mid": "arai-rx-7v-evo-iom-tt-26-replica-casco"
@@ -1476,7 +1476,7 @@
   "mk": "Arai",
   "md": "TOUR-X5 BLANCO DIAMANTE",
   "cat": "casco",
-  "p": 680,
+  "p": 736,
   "p0": 920,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-arai-tour-x5-diamond-diamond-white-ccara1840010.jpg",
   "mid": "arai-tour-x5-blanco-diamante-casco"
@@ -2197,19 +2197,6 @@
   "mid": "ls2-ff811-vector-ii-solid-blanco-casco"
  },
  {
-  "id": "albabike:casco-ls2-mx708-fast-ii-solid-2206-negro-mate-CCLS2467081011-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/casco-ls2-mx708-fast-ii-solid-2206-negro-mate-CCLS2467081011-p.html",
-  "t": "LS2 MX708 FAST II SOLID 2206 NEGRO MATE",
-  "mk": "LS2",
-  "md": "MX708 FAST II SOLID 2206 NEGRO MATE",
-  "cat": "casco",
-  "p": 87,
-  "p0": 109,
-  "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-mx708-fast-ii-solid-matt-black-06-ccls2467081011.jpg",
-  "mid": "ls2-mx708-fast-ii-solid-2206-negro-mate-casco"
- },
- {
   "id": "albabike:casco-ls2-mx702-pioneer-ii-hill-2206-negro-mate-blanco-CCLS2467022211-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/casco-ls2-mx702-pioneer-ii-hill-2206-negro-mate-blanco-CCLS2467022211-p.html",
@@ -2221,6 +2208,19 @@
   "p0": 189,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-mx702-pioneer-ii-hill-matt-black-white-06-ccls2467022211.jpg",
   "mid": "ls2-mx702-pioneer-ii-hill-2206-negro-mate-blanco-casco"
+ },
+ {
+  "id": "albabike:casco-ls2-mx708-fast-ii-solid-2206-negro-mate-CCLS2467081011-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/casco-ls2-mx708-fast-ii-solid-2206-negro-mate-CCLS2467081011-p.html",
+  "t": "LS2 MX708 FAST II SOLID 2206 NEGRO MATE",
+  "mk": "LS2",
+  "md": "MX708 FAST II SOLID 2206 NEGRO MATE",
+  "cat": "casco",
+  "p": 87,
+  "p0": 109,
+  "img": "https://b2b.albabike.com/images/productos/medium/casco-ls2-mx708-fast-ii-solid-matt-black-06-ccls2467081011.jpg",
+  "mid": "ls2-mx708-fast-ii-solid-2206-negro-mate-casco"
  },
  {
   "id": "albabike:casco-ls2-mx708-fast-ii-duck-2206-verde-h-v-amarillo-h-v-CCLS2467082160-p",
@@ -2451,7 +2451,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 BLANCO",
   "cat": "casco",
-  "p": 602,
+  "p": 570,
   "p0": 669,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-blanco-ccshocsne30000.jpg",
   "mid": "shoei-neotec-3-blanco-casco"
@@ -2464,7 +2464,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 NEGRO MATE",
   "cat": "casco",
-  "p": 629,
+  "p": 600,
   "p0": 699,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-negro-mate-ccshocsne30002.jpg",
   "mid": "shoei-neotec-3-negro-mate-casco"
@@ -2477,7 +2477,7 @@
   "mk": "Shoei",
   "md": "GT-AIR 3 BLANCO",
   "cat": "casco",
-  "p": 539,
+  "p": 510,
   "p0": 599,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-gt-air-3-blanco-ccshocsgta3000.jpg",
   "mid": "shoei-gt-air-3-blanco-casco"
@@ -2490,7 +2490,7 @@
   "mk": "Shoei",
   "md": "NXR 2 BLANCO",
   "cat": "casco",
-  "p": 431,
+  "p": 400,
   "p0": 479,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-nxr-2-blanco-ccshocsnxr21000.jpg",
   "mid": "shoei-nxr-2-blanco-casco"
@@ -2503,7 +2503,7 @@
   "mk": "Shoei",
   "md": "GT-AIR 3 NEGRO MATE",
   "cat": "casco",
-  "p": 566,
+  "p": 540,
   "p0": 629,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-gt-air-3-negro-mate-ccshocsgta3002.jpg",
   "mid": "shoei-gt-air-3-negro-mate-casco"
@@ -2516,7 +2516,7 @@
   "mk": "Shoei",
   "md": "GT-AIR 3 MIKE TC6",
   "cat": "casco",
-  "p": 656,
+  "p": 620,
   "p0": 729,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-gt-air-3-mike-tc6-ccshocsgta30906.jpg",
   "mid": "shoei-gt-air-3-mike-tc6-casco"
@@ -2529,7 +2529,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 AZUL MATE METALIZADO",
   "cat": "casco",
-  "p": 629,
+  "p": 600,
   "p0": 699,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-azul-mate-metalizado-ccshocsne30007.jpg",
   "mid": "shoei-neotec-3-azul-mate-metalizado-casco"
@@ -2542,7 +2542,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 ANTHEM TC10",
   "cat": "casco",
-  "p": 692,
+  "p": 650,
   "p0": 769,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-anthem-tc10-ccshocsne33010.jpg",
   "mid": "shoei-neotec-3-anthem-tc10-casco"
@@ -2568,7 +2568,7 @@
   "mk": "Shoei",
   "md": "NXR 2 GRIS BASALTO",
   "cat": "casco",
-  "p": 449,
+  "p": 420,
   "p0": 499,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-nxr-2-gris-basalto-ccshocsnxr21002.jpg",
   "mid": "shoei-nxr-2-gris-basalto-casco"
@@ -2581,7 +2581,7 @@
   "mk": "Shoei",
   "md": "NXR 2 AZUL MATE METALIZADO",
   "cat": "casco",
-  "p": 449,
+  "p": 420,
   "p0": 499,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-nxr-2-azul-mate-metalizado-ccshocsnxr21003.jpg",
   "mid": "shoei-nxr-2-azul-mate-metalizado-casco"
@@ -2594,7 +2594,7 @@
   "mk": "Shoei",
   "md": "GT-AIR 3 AZUL MATE",
   "cat": "casco",
-  "p": 566,
+  "p": 540,
   "p0": 629,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-gt-air-3-azul-mate-ccshocsgta3005.jpg",
   "mid": "shoei-gt-air-3-azul-mate-casco"
@@ -2620,7 +2620,7 @@
   "mk": "Shoei",
   "md": "GT-AIR 3 LILT TC10",
   "cat": "casco",
-  "p": 656,
+  "p": 620,
   "p0": 729,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-gt-air-3-lilt-tc10-ccshocsgta30810.jpg",
   "mid": "shoei-gt-air-3-lilt-tc10-casco"
@@ -2633,7 +2633,7 @@
   "mk": "Shoei",
   "md": "GT-AIR 3 AGILITY TC1",
   "cat": "casco",
-  "p": 656,
+  "p": 620,
   "p0": 729,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-gt-air-3-agility-tc1-ccshocsgta31001.jpg",
   "mid": "shoei-gt-air-3-agility-tc1-casco"
@@ -2646,7 +2646,7 @@
   "mk": "Shoei",
   "md": "GT-AIR 3 AGILITY TC5",
   "cat": "casco",
-  "p": 656,
+  "p": 620,
   "p0": 729,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-gt-air-3-agility-tc5-ccshocsgta31005.jpg",
   "mid": "shoei-gt-air-3-agility-tc5-casco"
@@ -2659,8 +2659,8 @@
   "mk": "Shoei",
   "md": "HORNET ADV 06 INVIGORATE TC10",
   "cat": "casco",
-  "p": 729,
-  "p0": null,
+  "p": 630,
+  "p0": 729,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-hornet-adv-06-invigorate-tc10-ccshocshtav061110.jpg",
   "mid": "shoei-hornet-adv-06-invigorate-tc10-casco"
  },
@@ -2672,7 +2672,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 ANTRACITA",
   "cat": "casco",
-  "p": 629,
+  "p": 600,
   "p0": 699,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-antracita-ccshocsne30005.jpg",
   "mid": "shoei-neotec-3-antracita-casco"
@@ -2698,7 +2698,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 FRAGMENTS TC2",
   "cat": "casco",
-  "p": 692,
+  "p": 650,
   "p0": 769,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-fragments-tc2-ccshocsne34002.jpg",
   "mid": "shoei-neotec-3-fragments-tc2-casco"
@@ -2711,7 +2711,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 SHARPEN TC1",
   "cat": "casco",
-  "p": 692,
+  "p": 650,
   "p0": 769,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-sharpen-tc1-ccshocsne34201.jpg",
   "mid": "shoei-neotec-3-sharpen-tc1-casco"
@@ -2724,7 +2724,7 @@
   "mk": "Shoei",
   "md": "NEOTEC 3 SHARPEN TC10",
   "cat": "casco",
-  "p": 692,
+  "p": 650,
   "p0": 769,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-neotec-3-sharpen-tc10-ccshocsne34210.jpg",
   "mid": "shoei-neotec-3-sharpen-tc10-casco"
@@ -2737,7 +2737,7 @@
   "mk": "Shoei",
   "md": "NXR 2 CAPRICCIO TC10",
   "cat": "casco",
-  "p": 539,
+  "p": 510,
   "p0": 599,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-nxr-2-capriccio-tc10-ccshocsnxr22710.jpg",
   "mid": "shoei-nxr-2-capriccio-tc10-casco"
@@ -2750,7 +2750,7 @@
   "mk": "Shoei",
   "md": "NXR 2 BEAUT TC6",
   "cat": "casco",
-  "p": 539,
+  "p": 510,
   "p0": 599,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-nxr-2-beaut-tc6-ccshocsnxr23106.jpg",
   "mid": "shoei-nxr-2-beaut-tc6-casco"
@@ -2776,7 +2776,7 @@
   "mk": "Shoei",
   "md": "X-SPR PRO MARQUEZ MOTEGI 5 TC1",
   "cat": "casco",
-  "p": 854,
+  "p": 800,
   "p0": 949,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-x-spr-pro-marquez-motegi-5-tc1-ccshocsxsp15210.jpg",
   "mid": "shoei-x-spr-pro-marquez-motegi-5-tc1-casco"
@@ -2789,8 +2789,8 @@
   "mk": "Shoei",
   "md": "X-SPR PRO LEGENDS GARDNER TC1",
   "cat": "casco",
-  "p": 949,
-  "p0": null,
+  "p": 800,
+  "p0": 949,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-x-spr-pro-legends-gardner-tc1-ccshocsxsp15301.jpg",
   "mid": "shoei-x-spr-pro-legends-gardner-tc1-casco"
  },
@@ -2802,8 +2802,8 @@
   "mk": "Shoei",
   "md": "X-SPR PRO LEGENDS LAWSON TC1",
   "cat": "casco",
-  "p": 949,
-  "p0": null,
+  "p": 800,
+  "p0": 949,
   "img": "https://b2b.albabike.com/images/productos/medium/casco-shoei-x-spr-pro-legends-lawson-tc1-ccshocsxsp16201.jpg",
   "mid": "shoei-x-spr-pro-legends-lawson-tc1-casco"
  },
@@ -3357,9 +3357,9 @@
   "id": "albabike:chaqueta-acerbis-misma-gris-azul-A1ACB0027442795-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/chaqueta-acerbis-misma-gris-azul-A1ACB0027442795-p.html",
-  "t": "Acerbis MISMA GRIS/AZUL",
+  "t": "Acerbis MISMA GRIS / AZUL",
   "mk": "Acerbis",
-  "md": "MISMA GRIS/AZUL",
+  "md": "MISMA GRIS / AZUL",
   "cat": "chaqueta",
   "p": 300,
   "p0": 400,
@@ -3523,19 +3523,6 @@
   "mid": "acerbis-ramsey-vented-long-negro-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-acerbis-loky-negro-A1ACB0026912090-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-acerbis-loky-negro-A1ACB0026912090-p.html",
-  "t": "Acerbis LOKY NEGRO",
-  "mk": "Acerbis",
-  "md": "LOKY NEGRO",
-  "cat": "chaqueta",
-  "p": 140,
-  "p0": 180,
-  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-acerbis-loky-negro-a1acb0026912090.jpg",
-  "mid": "acerbis-loky-negro-chaqueta"
- },
- {
   "id": "albabike:chaqueta-acerbis-ce-x-travel-azul-amarillo-A1ACB0025407248-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/chaqueta-acerbis-ce-x-travel-azul-amarillo-A1ACB0025407248-p.html",
@@ -3588,6 +3575,19 @@
   "mid": "acerbis-rally-pro-arena-chaqueta"
  },
  {
+  "id": "albabike:chaqueta-acerbis-loky-negro-A1ACB0026912090-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/chaqueta-acerbis-loky-negro-A1ACB0026912090-p.html",
+  "t": "Acerbis LOKY NEGRO",
+  "mk": "Acerbis",
+  "md": "LOKY NEGRO",
+  "cat": "chaqueta",
+  "p": 140,
+  "p0": 180,
+  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-acerbis-loky-negro-a1acb0026912090.jpg",
+  "mid": "acerbis-loky-negro-chaqueta"
+ },
+ {
   "id": "albabike:chaqueta-acerbis-enduro-one-azul-gris-A1ACB0022169249-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/chaqueta-acerbis-enduro-one-azul-gris-A1ACB0022169249-p.html",
@@ -3638,19 +3638,6 @@
   "p0": 160,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-acerbis-ramsey-vented-long-gris-gris-oscuro-a1acb0026661899.jpg",
   "mid": "acerbis-ramsey-vented-long-gris-gris-oscuro-chaqueta"
- },
- {
-  "id": "albabike:chaqueta-acerbis-loky-beige-A1ACB0026912708-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-acerbis-loky-beige-A1ACB0026912708-p.html",
-  "t": "Acerbis LOKY BEIGE",
-  "mk": "Acerbis",
-  "md": "LOKY BEIGE",
-  "cat": "chaqueta",
-  "p": 140,
-  "p0": 180,
-  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-acerbis-loky-beige-a1acb0026912708.jpg",
-  "mid": "acerbis-loky-beige-chaqueta"
  },
  {
   "id": "albabike:chaqueta-mujer-acerbis-ce-x-street-lady-negro-rosa-A1ACB0024503723-p",
@@ -3729,6 +3716,19 @@
   "p0": 160,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-mujer-acerbis-ramsey-vented-long-gris-gris-oscuro-a1acb0026792899.jpg",
   "mid": "acerbis-ramsey-vented-long-gris-gris-oscuro-chaqueta"
+ },
+ {
+  "id": "albabike:chaqueta-acerbis-loky-beige-A1ACB0026912708-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/chaqueta-acerbis-loky-beige-A1ACB0026912708-p.html",
+  "t": "Acerbis LOKY BEIGE",
+  "mk": "Acerbis",
+  "md": "LOKY BEIGE",
+  "cat": "chaqueta",
+  "p": 140,
+  "p0": 180,
+  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-acerbis-loky-beige-a1acb0026912708.jpg",
+  "mid": "acerbis-loky-beige-chaqueta"
  },
  {
   "id": "albabike:chaqueta-acerbis-ce-on-road-ruby-gris-A1ACB0024550295-p",
@@ -3822,17 +3822,17 @@
   "mid": "acerbis-membrana-para-chaqueta-ramsey-my-vented-2-0-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-alpinestars-st-1-waterproof-ice-gray-black-yellow-fluo-ALP32006259145-p",
+  "id": "albabike:chaqueta-alpinestars-st-1-waterproof-gris-hielo-negro-amarillo-fluor-ALP32006259145-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-alpinestars-st-1-waterproof-ice-gray-black-yellow-fluo-ALP32006259145-p.html",
-  "t": "Alpinestars ST-1 WATERPROOF ICE GRAY BLACK YELLOW FLUO",
+  "url": "https://albabike.com/motos/chaqueta-alpinestars-st-1-waterproof-gris-hielo-negro-amarillo-fluor-ALP32006259145-p.html",
+  "t": "Alpinestars ST-1 WATERPROOF GRIS HIELO / NEGRO / AMARILLO FLUOR",
   "mk": "Alpinestars",
-  "md": "ST-1 WATERPROOF ICE GRAY BLACK YELLOW FLUO",
+  "md": "ST-1 WATERPROOF GRIS HIELO / NEGRO / AMARILLO FLUOR",
   "cat": "chaqueta",
   "p": 200,
   "p0": 250,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-alpinestars-st-1-waterproof-ice-gray-black-yellow-fluo-alp32006259145.jpg",
-  "mid": "alpinestars-st-1-waterproof-ice-gray-black-yellow-fluo-chaqueta"
+  "mid": "alpinestars-st-1-waterproof-gris-hielo-negro-amarillo-fluor-chaqueta"
  },
  {
   "id": "albabike:chaqueta-alpinestars-bogota-pro-drystar-gris-hielo-gris-oscuro-amarillo-fluor-ALP32070239195-p",
@@ -3913,17 +3913,17 @@
   "mid": "alpinestars-radium-tech-negro-rojo-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-alpinestars-aeroshell-wp-black-dark-gray-ALP3200226111-p",
+  "id": "albabike:chaqueta-alpinestars-aeroshell-wp-negro-gris-oscuro-ALP3200226111-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-alpinestars-aeroshell-wp-black-dark-gray-ALP3200226111-p.html",
-  "t": "Alpinestars AEROSHELL WP BLACK DARK GRAY",
+  "url": "https://albabike.com/motos/chaqueta-alpinestars-aeroshell-wp-negro-gris-oscuro-ALP3200226111-p.html",
+  "t": "Alpinestars AEROSHELL WP NEGRO / GRIS OSCURO",
   "mk": "Alpinestars",
-  "md": "AEROSHELL WP BLACK DARK GRAY",
+  "md": "AEROSHELL WP NEGRO / GRIS OSCURO",
   "cat": "chaqueta",
   "p": 230,
   "p0": 270,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-alpinestars-aeroshell-wp-black-dark-gray-alp3200226111.jpg",
-  "mid": "alpinestars-aeroshell-wp-black-dark-gray-chaqueta"
+  "mid": "alpinestars-aeroshell-wp-negro-gris-oscuro-chaqueta"
  },
  {
   "id": "albabike:chaqueta-alpinestars-st-1-waterproof-negro-ALP320062510-p",
@@ -3939,30 +3939,30 @@
   "mid": "alpinestars-st-1-waterproof-negro-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-alpinestars-mustang-wp-dark-anthracite-dark-brown-ALP32008271667-p",
+  "id": "albabike:chaqueta-alpinestars-mustang-wp-antracita-marron-oscuro-ALP32008271667-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-alpinestars-mustang-wp-dark-anthracite-dark-brown-ALP32008271667-p.html",
-  "t": "Alpinestars MUSTANG WP DARK ANTHRACITE DARK BROWN",
+  "url": "https://albabike.com/motos/chaqueta-alpinestars-mustang-wp-antracita-marron-oscuro-ALP32008271667-p.html",
+  "t": "Alpinestars MUSTANG WP ANTRACITA / MARRÓN OSCURO",
   "mk": "Alpinestars",
-  "md": "MUSTANG WP DARK ANTHRACITE DARK BROWN",
+  "md": "MUSTANG WP ANTRACITA / MARRÓN OSCURO",
   "cat": "chaqueta",
   "p": 240,
   "p0": 280,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-alpinestars-mustang-wp-dark-anthracite-dark-brown-alp32008271667.jpg",
-  "mid": "alpinestars-mustang-wp-dark-anthracite-dark-brown-chaqueta"
+  "mid": "alpinestars-mustang-wp-antracita-marron-oscuro-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-alpinestars-mustang-wp-dark-rust-dark-brown-ALP32008278064-p",
+  "id": "albabike:chaqueta-alpinestars-mustang-wp-oxido-oscuro-marron-oscuro-ALP32008278064-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-alpinestars-mustang-wp-dark-rust-dark-brown-ALP32008278064-p.html",
-  "t": "Alpinestars MUSTANG WP DARK RUST DARK BROWN",
+  "url": "https://albabike.com/motos/chaqueta-alpinestars-mustang-wp-oxido-oscuro-marron-oscuro-ALP32008278064-p.html",
+  "t": "Alpinestars MUSTANG WP ÓXIDO OSCURO / MARRÓN OSCURO",
   "mk": "Alpinestars",
-  "md": "MUSTANG WP DARK RUST DARK BROWN",
+  "md": "MUSTANG WP ÓXIDO OSCURO / MARRÓN OSCURO",
   "cat": "chaqueta",
   "p": 240,
   "p0": 280,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-alpinestars-mustang-wp-dark-rust-dark-brown-alp32008278064.jpg",
-  "mid": "alpinestars-mustang-wp-dark-rust-dark-brown-chaqueta"
+  "mid": "alpinestars-mustang-wp-oxido-oscuro-marron-oscuro-chaqueta"
  },
  {
   "id": "albabike:chaqueta-alpinestars-st-2-air-negro-ALP320122510-p",
@@ -4056,43 +4056,30 @@
   "mid": "alpinestars-t-sps-v2-wp-negro-rojo-fluor-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-alpinestars-aeroshell-wp-night-navy-bright-blue-ALP32002267309-p",
+  "id": "albabike:chaqueta-alpinestars-aeroshell-wp-azul-marino-azul-ALP32002267309-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-alpinestars-aeroshell-wp-night-navy-bright-blue-ALP32002267309-p.html",
-  "t": "Alpinestars AEROSHELL WP NIGHT NAVY BRIGHT BLUE",
+  "url": "https://albabike.com/motos/chaqueta-alpinestars-aeroshell-wp-azul-marino-azul-ALP32002267309-p.html",
+  "t": "Alpinestars AEROSHELL WP AZUL MARINO / AZUL",
   "mk": "Alpinestars",
-  "md": "AEROSHELL WP NIGHT NAVY BRIGHT BLUE",
+  "md": "AEROSHELL WP AZUL MARINO / AZUL",
   "cat": "chaqueta",
   "p": 230,
   "p0": 270,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-alpinestars-aeroshell-wp-night-navy-bright-blue-alp32002267309.jpg",
-  "mid": "alpinestars-aeroshell-wp-night-navy-bright-blue-chaqueta"
+  "mid": "alpinestars-aeroshell-wp-azul-marino-azul-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-alpinestars-c-5-drystar-black-dark-gray-ALP3200627111-p",
+  "id": "albabike:chaqueta-alpinestars-c-5-drystar-negro-gris-oscuro-ALP3200627111-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-alpinestars-c-5-drystar-black-dark-gray-ALP3200627111-p.html",
-  "t": "Alpinestars C-5 DRYSTAR BLACK DARK GRAY",
+  "url": "https://albabike.com/motos/chaqueta-alpinestars-c-5-drystar-negro-gris-oscuro-ALP3200627111-p.html",
+  "t": "Alpinestars C-5 DRYSTAR NEGRO / GRIS OSCURO",
   "mk": "Alpinestars",
-  "md": "C-5 DRYSTAR BLACK DARK GRAY",
+  "md": "C-5 DRYSTAR NEGRO / GRIS OSCURO",
   "cat": "chaqueta",
   "p": 240,
   "p0": 290,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-alpinestars-c-5-drystar-black-dark-gray-alp3200627111.jpg",
-  "mid": "alpinestars-c-5-drystar-black-dark-gray-chaqueta"
- },
- {
-  "id": "albabike:chaqueta-mujer-ls2-bolton-lady-azul-oscuro-RPLS264240W0023-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-mujer-ls2-bolton-lady-azul-oscuro-RPLS264240W0023-p.html",
-  "t": "LS2 BOLTON LADY AZUL OSCURO",
-  "mk": "LS2",
-  "md": "BOLTON LADY AZUL OSCURO",
-  "cat": "chaqueta",
-  "p": 159,
-  "p0": null,
-  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-mujer-ls2-bolton-lady-dark-blue-rpls264240w0023.jpg",
-  "mid": "ls2-bolton-lady-azul-oscuro-chaqueta"
+  "mid": "alpinestars-c-5-drystar-negro-gris-oscuro-chaqueta"
  },
  {
   "id": "albabike:chaqueta-mujer-ls2-breeze-gris-negro-rojo-RPLS264330S0007-p",
@@ -4121,17 +4108,17 @@
   "mid": "ls2-breeze-negro-amarillo-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-ls2-zoom-negro-RPLS264320W0112-p",
+  "id": "albabike:chaqueta-mujer-ls2-bolton-lady-azul-oscuro-RPLS264240W0023-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-ls2-zoom-negro-RPLS264320W0112-p.html",
-  "t": "LS2 ZOOM NEGRO",
+  "url": "https://albabike.com/motos/chaqueta-mujer-ls2-bolton-lady-azul-oscuro-RPLS264240W0023-p.html",
+  "t": "LS2 BOLTON LADY AZUL OSCURO",
   "mk": "LS2",
-  "md": "ZOOM NEGRO",
+  "md": "BOLTON LADY AZUL OSCURO",
   "cat": "chaqueta",
-  "p": 169,
+  "p": 159,
   "p0": null,
-  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-ls2-zoom-black-rpls264320w0112.jpg",
-  "mid": "ls2-zoom-negro-chaqueta"
+  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-mujer-ls2-bolton-lady-dark-blue-rpls264240w0023.jpg",
+  "mid": "ls2-bolton-lady-azul-oscuro-chaqueta"
  },
  {
   "id": "albabike:chaqueta-mujer-ls2-axel-lady-negro-RPLS264340W0012-p",
@@ -4147,17 +4134,17 @@
   "mid": "ls2-axel-lady-negro-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-ls2-axel-man-verde-negro-RPLS264340W0161-p",
+  "id": "albabike:chaqueta-ls2-axel-verde-negro-RPLS264340W0161-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-ls2-axel-man-verde-negro-RPLS264340W0161-p.html",
-  "t": "LS2 AXEL MAN VERDE NEGRO",
+  "url": "https://albabike.com/motos/chaqueta-ls2-axel-verde-negro-RPLS264340W0161-p.html",
+  "t": "LS2 AXEL VERDE / NEGRO",
   "mk": "LS2",
-  "md": "AXEL MAN VERDE NEGRO",
+  "md": "AXEL VERDE / NEGRO",
   "cat": "chaqueta",
   "p": 169,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-ls2-axel-man-verde-negro-rpls264340w0161.jpg",
-  "mid": "ls2-axel-man-verde-negro-chaqueta"
+  "mid": "ls2-axel-verde-negro-chaqueta"
  },
  {
   "id": "albabike:chaqueta-mujer-ls2-zoom-negro-RPLS264320W0012-p",
@@ -4170,6 +4157,19 @@
   "p": 169,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-mujer-ls2-zoom-black-rpls264320w0012.jpg",
+  "mid": "ls2-zoom-negro-chaqueta"
+ },
+ {
+  "id": "albabike:chaqueta-ls2-zoom-negro-RPLS264320W0112-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/chaqueta-ls2-zoom-negro-RPLS264320W0112-p.html",
+  "t": "LS2 ZOOM NEGRO",
+  "mk": "LS2",
+  "md": "ZOOM NEGRO",
+  "cat": "chaqueta",
+  "p": 169,
+  "p0": null,
+  "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-ls2-zoom-black-rpls264320w0112.jpg",
   "mid": "ls2-zoom-negro-chaqueta"
  },
  {
@@ -4264,17 +4264,17 @@
   "mid": "ls2-breeze-negro-amarillo-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-ls2-axel-man-negro-RPLS264340W0112-p",
+  "id": "albabike:chaqueta-ls2-axel-negro-RPLS264340W0112-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-ls2-axel-man-negro-RPLS264340W0112-p.html",
-  "t": "LS2 AXEL MAN NEGRO",
+  "url": "https://albabike.com/motos/chaqueta-ls2-axel-negro-RPLS264340W0112-p.html",
+  "t": "LS2 AXEL NEGRO",
   "mk": "LS2",
-  "md": "AXEL MAN NEGRO",
+  "md": "AXEL NEGRO",
   "cat": "chaqueta",
   "p": 169,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-ls2-axel-man-negro-rpls264340w0112.jpg",
-  "mid": "ls2-axel-man-negro-chaqueta"
+  "mid": "ls2-axel-negro-chaqueta"
  },
  {
   "id": "albabike:chaqueta-mujer-ls2-serra-evo-negro-RPLS26200J1012-p",
@@ -4394,17 +4394,17 @@
   "mid": "ls2-breeze-gris-negro-rojo-chaqueta"
  },
  {
-  "id": "albabike:chaqueta-ls2-phoenix-air-gris-negra-rojo-RPLS264380S0126-p",
+  "id": "albabike:chaqueta-ls2-phoenix-air-gris-negro-rojo-RPLS264380S0126-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/chaqueta-ls2-phoenix-air-gris-negra-rojo-RPLS264380S0126-p.html",
-  "t": "LS2 PHOENIX AIR GRIS/NEGRA/ROJO",
+  "url": "https://albabike.com/motos/chaqueta-ls2-phoenix-air-gris-negro-rojo-RPLS264380S0126-p.html",
+  "t": "LS2 PHOENIX AIR GRIS / NEGRO / ROJO",
   "mk": "LS2",
-  "md": "PHOENIX AIR GRIS/NEGRA/ROJO",
+  "md": "PHOENIX AIR GRIS / NEGRO / ROJO",
   "cat": "chaqueta",
   "p": 170,
   "p0": 199,
   "img": "https://b2b.albabike.com/images/productos/medium/chaqueta-ls2-phoenix-air-gris-negra-rojo-rpls264380s0126.jpg",
-  "mid": "ls2-phoenix-air-gris-negra-rojo-chaqueta"
+  "mid": "ls2-phoenix-air-gris-negro-rojo-chaqueta"
  },
  {
   "id": "albabike:chaqueta-ventilada-macna-korus-negro-gris-MAC1659200180-p",
@@ -4953,17 +4953,17 @@
   "mid": "tucano-urbano-superleggero-verde-airbone-chaqueta"
  },
  {
-  "id": "albabike:guantes-racer-flexy3-negro-RACGWM020174-p",
+  "id": "albabike:guantes-racer-flexy-3-negro-RACGWM020174-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-flexy3-negro-RACGWM020174-p.html",
-  "t": "Racer FLEXY3 NEGRO",
+  "url": "https://albabike.com/motos/guantes-racer-flexy-3-negro-RACGWM020174-p.html",
+  "t": "Racer FLEXY 3 NEGRO",
   "mk": "Racer",
-  "md": "FLEXY3 NEGRO",
+  "md": "FLEXY 3 NEGRO",
   "cat": "guantes",
   "p": 50,
   "p0": 60,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-flexy3-negro-racgwm020174.jpg",
-  "mid": "racer-flexy3-negro-guantes"
+  "mid": "racer-flexy-3-negro-guantes"
  },
  {
   "id": "albabike:guantes-acerbis-ce-ramsey-my-vented-negro-A1ACB0023478090-p",
@@ -5031,19 +5031,6 @@
   "mid": "acerbis-ce-enduro-winter-negro-guantes"
  },
  {
-  "id": "albabike:guantes-mujer-moore-traffic-GULEMMR455N-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-mujer-moore-traffic-GULEMMR455N-p.html",
-  "t": "Moore TRAFFIC",
-  "mk": "Moore",
-  "md": "TRAFFIC",
-  "cat": "guantes",
-  "p": 30,
-  "p0": 35,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-mujer-moore-traffic-gulemmr455n.jpg",
-  "mid": "moore-traffic-guantes"
- },
- {
   "id": "albabike:guantes-racer-digger-2-negro-rojo-RACGSM009044-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-racer-digger-2-negro-rojo-RACGSM009044-p.html",
@@ -5055,6 +5042,19 @@
   "p0": 60,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-digger2-negro-rojo-racgsm009044.jpg",
   "mid": "racer-digger2-negro-rojo-guantes"
+ },
+ {
+  "id": "albabike:guantes-mujer-moore-traffic-GULEMMR455N-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-mujer-moore-traffic-GULEMMR455N-p.html",
+  "t": "Moore TRAFFIC",
+  "mk": "Moore",
+  "md": "TRAFFIC",
+  "cat": "guantes",
+  "p": 30,
+  "p0": 35,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-mujer-moore-traffic-gulemmr455n.jpg",
+  "mid": "moore-traffic-guantes"
  },
  {
   "id": "albabike:guantes-mujer-moore-lem-ara-negro-GULEMMR450N-p",
@@ -5070,43 +5070,30 @@
   "mid": "moore-lem-ara-negro-guantes"
  },
  {
-  "id": "albabike:guantes-racer-victory4-gore-tex-negro-RACGWM022174-p",
+  "id": "albabike:guantes-racer-victory-4-gore-tex-negro-RACGWM022174-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-victory4-gore-tex-negro-RACGWM022174-p.html",
-  "t": "Racer VICTORY4 GORE-TEX NEGRO",
+  "url": "https://albabike.com/motos/guantes-racer-victory-4-gore-tex-negro-RACGWM022174-p.html",
+  "t": "Racer VICTORY 4 GORE-TEX NEGRO",
   "mk": "Racer",
-  "md": "VICTORY4 GORE-TEX NEGRO",
+  "md": "VICTORY 4 GORE-TEX NEGRO",
   "cat": "guantes",
   "p": 85,
   "p0": 100,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-victory4-gore-tex-negro-racgwm022174.jpg",
-  "mid": "racer-victory4-gore-tex-negro-guantes"
+  "mid": "racer-victory-4-gore-tex-negro-guantes"
  },
  {
-  "id": "albabike:guantes-alpinestars-wt-4-gore-tex-insulated-negro-ALP352042510-p",
+  "id": "albabike:guantes-racer-command-2-gtx-negro-RACGWM019174-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-alpinestars-wt-4-gore-tex-insulated-negro-ALP352042510-p.html",
-  "t": "Alpinestars WT-4 GORE-TEX® INSULATED NEGRO",
-  "mk": "Alpinestars",
-  "md": "WT-4 GORE-TEX® INSULATED NEGRO",
-  "cat": "guantes",
-  "p": 110,
-  "p0": 125,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-wt-4-gore-tex-insulated-black-alp352042510.jpg",
-  "mid": "alpinestars-wt-4-gore-tex-insulated-negro-guantes"
- },
- {
-  "id": "albabike:guantes-racer-command2-gore-tex-negro-RACGWM019174-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-command2-gore-tex-negro-RACGWM019174-p.html",
-  "t": "Racer COMMAND2 GORE-TEX NEGRO",
+  "url": "https://albabike.com/motos/guantes-racer-command-2-gtx-negro-RACGWM019174-p.html",
+  "t": "Racer COMMAND 2 GTX NEGRO",
   "mk": "Racer",
-  "md": "COMMAND2 GORE-TEX NEGRO",
+  "md": "COMMAND 2 GTX NEGRO",
   "cat": "guantes",
   "p": 100,
   "p0": 120,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-command2-gore-tex-negro-racgwm019174.jpg",
-  "mid": "racer-command2-gore-tex-negro-guantes"
+  "mid": "racer-command-2-gtx-negro-guantes"
  },
  {
   "id": "albabike:guantes-acerbis-crossover-winter-wp-negro-A1ACB0026735090-p",
@@ -5120,6 +5107,19 @@
   "p0": 90,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-acerbis-crossover-winter-wp-negro-a1acb0026735090.jpg",
   "mid": "acerbis-crossover-winter-wp-negro-guantes"
+ },
+ {
+  "id": "albabike:guantes-alpinestars-wt-4-gore-tex-insulated-negro-ALP352042510-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-alpinestars-wt-4-gore-tex-insulated-negro-ALP352042510-p.html",
+  "t": "Alpinestars WT-4 GORE-TEX® INSULATED NEGRO",
+  "mk": "Alpinestars",
+  "md": "WT-4 GORE-TEX® INSULATED NEGRO",
+  "cat": "guantes",
+  "p": 110,
+  "p0": 125,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-wt-4-gore-tex-insulated-black-alp352042510.jpg",
+  "mid": "alpinestars-wt-4-gore-tex-insulated-negro-guantes"
  },
  {
   "id": "albabike:guantes-tucano-superseppia-hydroscud-negro-GUTUC9160HU-p",
@@ -5161,19 +5161,6 @@
   "mid": "alpinestars-smx-1-air-v2-negro-amarillo-fluor-guantes"
  },
  {
-  "id": "albabike:guantes-ls2-urbs-ii-negro-GULS270051W0112-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-urbs-ii-negro-GULS270051W0112-p.html",
-  "t": "LS2 URBS II NEGRO",
-  "mk": "LS2",
-  "md": "URBS II NEGRO",
-  "cat": "guantes",
-  "p": 50,
-  "p0": null,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-urbs-ii-black-guls270051w0112.jpg",
-  "mid": "ls2-urbs-ii-negro-guantes"
- },
- {
   "id": "albabike:guantes-mujer-tucano-supermary-hydroscud-negro-GUTUC9154HWN-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-mujer-tucano-supermary-hydroscud-negro-GUTUC9154HWN-p.html",
@@ -5213,56 +5200,43 @@
   "mid": "acerbis-carbon-g-5-0-gris-azul-guantes"
  },
  {
-  "id": "albabike:guantes-alpinestars-wt-5-drystar-insulated-black-black-ALP35203271100-p",
+  "id": "albabike:guantes-ls2-urbs-ii-negro-GULS270051W0112-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-alpinestars-wt-5-drystar-insulated-black-black-ALP35203271100-p.html",
-  "t": "Alpinestars WT-5 DRYSTAR INSULATED BLACK BLACK",
-  "mk": "Alpinestars",
-  "md": "WT-5 DRYSTAR INSULATED BLACK BLACK",
-  "cat": "guantes",
-  "p": 110,
-  "p0": 130,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-wt-5-drystar-insulated-black-black-alp35203271100.jpg",
-  "mid": "alpinestars-wt-5-drystar-insulated-black-black-guantes"
- },
- {
-  "id": "albabike:guantes-ls2-urbs-ii-negro-gris-amarillo-GULS270051W0154-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-urbs-ii-negro-gris-amarillo-GULS270051W0154-p.html",
-  "t": "LS2 URBS II NEGRO / GRIS / AMARILLO",
+  "url": "https://albabike.com/motos/guantes-ls2-urbs-ii-negro-GULS270051W0112-p.html",
+  "t": "LS2 URBS II NEGRO",
   "mk": "LS2",
-  "md": "URBS II NEGRO / GRIS / AMARILLO",
+  "md": "URBS II NEGRO",
   "cat": "guantes",
   "p": 50,
   "p0": null,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-urbs-ii-black-grey-yellow-guls270051w0154.jpg",
-  "mid": "ls2-urbs-ii-negro-gris-amarillo-guantes"
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-urbs-ii-black-guls270051w0112.jpg",
+  "mid": "ls2-urbs-ii-negro-guantes"
  },
  {
-  "id": "albabike:guantes-racer-wildry2-gris-azul-rojo-RACGWM023220-p",
+  "id": "albabike:guantes-racer-wildry-2-gris-azul-rojo-RACGWM023220-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-wildry2-gris-azul-rojo-RACGWM023220-p.html",
-  "t": "Racer WILDRY2 GRIS/AZUL/ROJO",
+  "url": "https://albabike.com/motos/guantes-racer-wildry-2-gris-azul-rojo-RACGWM023220-p.html",
+  "t": "Racer WILDRY 2 GRIS / AZUL / ROJO",
   "mk": "Racer",
-  "md": "WILDRY2 GRIS/AZUL/ROJO",
+  "md": "WILDRY 2 GRIS / AZUL / ROJO",
   "cat": "guantes",
   "p": 60,
   "p0": 80,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-wildry2-gris-azul-rojo-racgwm023220.jpg",
-  "mid": "racer-wildry2-gris-azul-rojo-guantes"
+  "mid": "racer-wildry-2-gris-azul-rojo-guantes"
  },
  {
-  "id": "albabike:guantes-mujer-racer-flexy3-leopard-RACGWW006419-p",
+  "id": "albabike:guantes-mujer-racer-flexy-3-leopard-RACGWW006419-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-mujer-racer-flexy3-leopard-RACGWW006419-p.html",
-  "t": "Racer FLEXY3 LEOPARD",
+  "url": "https://albabike.com/motos/guantes-mujer-racer-flexy-3-leopard-RACGWW006419-p.html",
+  "t": "Racer FLEXY 3 LEOPARD",
   "mk": "Racer",
-  "md": "FLEXY3 LEOPARD",
+  "md": "FLEXY 3 LEOPARD",
   "cat": "guantes",
   "p": 50,
   "p0": 60,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-mujer-racer-flexy3-leopard-racgww006419.jpg",
-  "mid": "racer-flexy3-leopard-guantes"
+  "mid": "racer-flexy-3-leopard-guantes"
  },
  {
   "id": "albabike:guantes-revit-hydra-3-h2o-negro-REVFGW1231010-p",
@@ -5276,6 +5250,32 @@
   "p0": 90,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-revit-hydra-3-h2o-negro-revfgw1231010.jpg",
   "mid": "rev-it-hydra-3-h2o-negro-guantes"
+ },
+ {
+  "id": "albabike:guantes-alpinestars-wt-5-drystar-insulated-negro-ALP35203271100-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-alpinestars-wt-5-drystar-insulated-negro-ALP35203271100-p.html",
+  "t": "Alpinestars WT-5 DRYSTAR INSULATED NEGRO",
+  "mk": "Alpinestars",
+  "md": "WT-5 DRYSTAR INSULATED NEGRO",
+  "cat": "guantes",
+  "p": 110,
+  "p0": 130,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-wt-5-drystar-insulated-black-black-alp35203271100.jpg",
+  "mid": "alpinestars-wt-5-drystar-insulated-negro-guantes"
+ },
+ {
+  "id": "albabike:guantes-ls2-urbs-ii-negro-gris-amarillo-GULS270051W0154-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-ls2-urbs-ii-negro-gris-amarillo-GULS270051W0154-p.html",
+  "t": "LS2 URBS II NEGRO / GRIS / AMARILLO",
+  "mk": "LS2",
+  "md": "URBS II NEGRO / GRIS / AMARILLO",
+  "cat": "guantes",
+  "p": 50,
+  "p0": null,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-urbs-ii-black-grey-yellow-guls270051w0154.jpg",
+  "mid": "ls2-urbs-ii-negro-gris-amarillo-guantes"
  },
  {
   "id": "albabike:guantes-racer-dispatcher-evo-negro-azul-rojo-RACGSM011872-p",
@@ -5317,17 +5317,17 @@
   "mid": "racer-ronin-evo-negro-guantes"
  },
  {
-  "id": "albabike:guantes-racer-command2-gore-tex-gris-azul-rojo-RACGWM019220-p",
+  "id": "albabike:guantes-racer-command-2-gtx-gris-azul-rojo-RACGWM019220-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-command2-gore-tex-gris-azul-rojo-RACGWM019220-p.html",
-  "t": "Racer COMMAND2 GORE-TEX GRIS/AZUL/ROJO",
+  "url": "https://albabike.com/motos/guantes-racer-command-2-gtx-gris-azul-rojo-RACGWM019220-p.html",
+  "t": "Racer COMMAND 2 GTX GRIS / AZUL / ROJO",
   "mk": "Racer",
-  "md": "COMMAND2 GORE-TEX GRIS/AZUL/ROJO",
+  "md": "COMMAND 2 GTX GRIS / AZUL / ROJO",
   "cat": "guantes",
   "p": 100,
   "p0": 120,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-command2-gore-tex-gris-azul-rojo-racgwm019220.jpg",
-  "mid": "racer-command2-gore-tex-gris-azul-rojo-guantes"
+  "mid": "racer-command-2-gtx-gris-azul-rojo-guantes"
  },
  {
   "id": "albabike:guantes-acerbis-mx-linear-blanco-negro-A1ACB0025592237-p",
@@ -5398,9 +5398,9 @@
   "id": "albabike:guantes-acerbis-crossover-winter-wp-negro-amarillo-A1ACB0026735318-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-acerbis-crossover-winter-wp-negro-amarillo-A1ACB0026735318-p.html",
-  "t": "Acerbis CROSSOVER WINTER WP NEGRO/AMARILLO",
+  "t": "Acerbis CROSSOVER WINTER WP NEGRO / AMARILLO",
   "mk": "Acerbis",
-  "md": "CROSSOVER WINTER WP NEGRO/AMARILLO",
+  "md": "CROSSOVER WINTER WP NEGRO / AMARILLO",
   "cat": "guantes",
   "p": 70,
   "p0": 90,
@@ -5424,9 +5424,9 @@
   "id": "albabike:guantes-acerbis-ce-x-enduro-negro-rojo-A1ACB0023993323-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-acerbis-ce-x-enduro-negro-rojo-A1ACB0023993323-p.html",
-  "t": "Acerbis CE X-ENDURO NEGRO/ROJO",
+  "t": "Acerbis CE X-ENDURO NEGRO / ROJO",
   "mk": "Acerbis",
-  "md": "CE X-ENDURO NEGRO/ROJO",
+  "md": "CE X-ENDURO NEGRO / ROJO",
   "cat": "guantes",
   "p": 50,
   "p0": 60,
@@ -5541,9 +5541,9 @@
   "id": "albabike:guantes-acerbis-mx-wp-2-0-negro-amarillo-A1ACB0026937318-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-acerbis-mx-wp-2-0-negro-amarillo-A1ACB0026937318-p.html",
-  "t": "Acerbis MX WP 2.0 NEGRO/AMARILLO",
+  "t": "Acerbis MX WP 2.0 NEGRO / AMARILLO",
   "mk": "Acerbis",
-  "md": "MX WP 2.0 NEGRO/AMARILLO",
+  "md": "MX WP 2.0 NEGRO / AMARILLO",
   "cat": "guantes",
   "p": 50,
   "p0": 60,
@@ -5554,9 +5554,9 @@
   "id": "albabike:guantes-acerbis-ce-x-enduro-beige-negro-A1ACB0023993709-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-acerbis-ce-x-enduro-beige-negro-A1ACB0023993709-p.html",
-  "t": "Acerbis CE X-ENDURO BEIGE/NEGRO",
+  "t": "Acerbis CE X-ENDURO BEIGE / NEGRO",
   "mk": "Acerbis",
-  "md": "CE X-ENDURO BEIGE/NEGRO",
+  "md": "CE X-ENDURO BEIGE / NEGRO",
   "cat": "guantes",
   "p": 50,
   "p0": 60,
@@ -5593,9 +5593,9 @@
   "id": "albabike:guantes-acerbis-x-flex-2-0-negro-amarillo-A1ACB0026115318-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-acerbis-x-flex-2-0-negro-amarillo-A1ACB0026115318-p.html",
-  "t": "Acerbis X-FLEX 2.0 NEGRO/AMARILLO",
+  "t": "Acerbis X-FLEX 2.0 NEGRO / AMARILLO",
   "mk": "Acerbis",
-  "md": "X-FLEX 2.0 NEGRO/AMARILLO",
+  "md": "X-FLEX 2.0 NEGRO / AMARILLO",
   "cat": "guantes",
   "p": 40,
   "p0": 50,
@@ -5707,19 +5707,6 @@
   "mid": "alpinestars-radar-azul-blanco-guantes"
  },
  {
-  "id": "albabike:guantes-alpinestars-smx-1-air-v2-negro-rojo-fluor-ALP35705181030-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-alpinestars-smx-1-air-v2-negro-rojo-fluor-ALP35705181030-p.html",
-  "t": "Alpinestars SMX-1 AIR V2 NEGRO / ROJO FLUOR",
-  "mk": "Alpinestars",
-  "md": "SMX-1 AIR V2 NEGRO / ROJO FLUOR",
-  "cat": "guantes",
-  "p": 75,
-  "p0": 95,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-smx-1-air-v2-negro-rojo-fluor-alp35705181030.jpg",
-  "mid": "alpinestars-smx-1-air-v2-negro-rojo-fluor-guantes"
- },
- {
   "id": "albabike:guantes-alpinestars-wt-8-gore-tex-insulated-negro-ALP352032610-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-alpinestars-wt-8-gore-tex-insulated-negro-ALP352032610-p.html",
@@ -5733,17 +5720,17 @@
   "mid": "alpinestars-wt-8-gore-tex-insulated-negro-guantes"
  },
  {
-  "id": "albabike:guantes-alpinestars-maxdura-drystar-walnut-black-ALP35206279273-p",
+  "id": "albabike:guantes-alpinestars-maxdura-drystar-marron-negro-ALP35206279273-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-alpinestars-maxdura-drystar-walnut-black-ALP35206279273-p.html",
-  "t": "Alpinestars MAXDURA DRYSTAR WALNUT BLACK",
+  "url": "https://albabike.com/motos/guantes-alpinestars-maxdura-drystar-marron-negro-ALP35206279273-p.html",
+  "t": "Alpinestars MAXDURA DRYSTAR MARRÓN / NEGRO",
   "mk": "Alpinestars",
-  "md": "MAXDURA DRYSTAR WALNUT BLACK",
+  "md": "MAXDURA DRYSTAR MARRÓN / NEGRO",
   "cat": "guantes",
   "p": 75,
   "p0": 90,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-maxdura-drystar-walnut-black-alp35206279273.jpg",
-  "mid": "alpinestars-maxdura-drystar-walnut-black-guantes"
+  "mid": "alpinestars-maxdura-drystar-marron-negro-guantes"
  },
  {
   "id": "albabike:guantes-alpinestars-sp-3-negro-rojo-blanco-ALP35509251342-p",
@@ -5824,17 +5811,17 @@
   "mid": "alpinestars-radar-rojo-marte-plata-guantes"
  },
  {
-  "id": "albabike:guantes-alpinestars-wt-8-gore-tex-insulated-negro-azul-ALP35203261267-p",
+  "id": "albabike:guantes-alpinestars-smx-1-air-v2-negro-rojo-fluor-ALP35705181030-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-alpinestars-wt-8-gore-tex-insulated-negro-azul-ALP35203261267-p.html",
-  "t": "Alpinestars WT-8 GORE-TEX® INSULATED NEGRO / AZUL",
+  "url": "https://albabike.com/motos/guantes-alpinestars-smx-1-air-v2-negro-rojo-fluor-ALP35705181030-p.html",
+  "t": "Alpinestars SMX-1 AIR V2 NEGRO / ROJO FLUOR",
   "mk": "Alpinestars",
-  "md": "WT-8 GORE-TEX® INSULATED NEGRO / AZUL",
+  "md": "SMX-1 AIR V2 NEGRO / ROJO FLUOR",
   "cat": "guantes",
-  "p": 160,
-  "p0": 190,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-wt-8-gore-tex-insulated-black-dark-blue-alp35203261267.jpg",
-  "mid": "alpinestars-wt-8-gore-tex-insulated-negro-azul-guantes"
+  "p": 75,
+  "p0": 95,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-smx-1-air-v2-negro-rojo-fluor-alp35705181030.jpg",
+  "mid": "alpinestars-smx-1-air-v2-negro-rojo-fluor-guantes"
  },
  {
   "id": "albabike:guantes-alpinestars-full-bore-v2-naranja-negro-ALP356042641-p",
@@ -5902,17 +5889,17 @@
   "mid": "alpinestars-halo-leather-negro-guantes"
  },
  {
-  "id": "albabike:guantes-nino-alpinestars-full-bore-v2-azul-negro-ALP35402267284-p",
+  "id": "albabike:guantes-alpinestars-wt-8-gore-tex-insulated-negro-azul-ALP35203261267-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-nino-alpinestars-full-bore-v2-azul-negro-ALP35402267284-p.html",
-  "t": "Alpinestars FULL BORE V2 AZUL / NEGRO",
+  "url": "https://albabike.com/motos/guantes-alpinestars-wt-8-gore-tex-insulated-negro-azul-ALP35203261267-p.html",
+  "t": "Alpinestars WT-8 GORE-TEX® INSULATED NEGRO / AZUL",
   "mk": "Alpinestars",
-  "md": "FULL BORE V2 AZUL / NEGRO",
+  "md": "WT-8 GORE-TEX® INSULATED NEGRO / AZUL",
   "cat": "guantes",
-  "p": 25,
-  "p0": 28,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-nino-alpinestars-full-bore-v2-azul-negro-alp35402267284.jpg",
-  "mid": "alpinestars-full-bore-v2-azul-negro-guantes"
+  "p": 160,
+  "p0": 190,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-wt-8-gore-tex-insulated-black-dark-blue-alp35203261267.jpg",
+  "mid": "alpinestars-wt-8-gore-tex-insulated-negro-azul-guantes"
  },
  {
   "id": "albabike:guantes-alpinestars-full-bore-v2-rojo-negro-ALP35604263031-p",
@@ -5954,17 +5941,17 @@
   "mid": "alpinestars-radar-negro-guantes"
  },
  {
-  "id": "albabike:guantes-alpinestars-maxdura-drystar-mid-gray-black-ALP3520627971-p",
+  "id": "albabike:guantes-alpinestars-maxdura-drystar-gris-negro-ALP3520627971-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-alpinestars-maxdura-drystar-mid-gray-black-ALP3520627971-p.html",
-  "t": "Alpinestars MAXDURA DRYSTAR MID GRAY BLACK",
+  "url": "https://albabike.com/motos/guantes-alpinestars-maxdura-drystar-gris-negro-ALP3520627971-p.html",
+  "t": "Alpinestars MAXDURA DRYSTAR GRIS / NEGRO",
   "mk": "Alpinestars",
-  "md": "MAXDURA DRYSTAR MID GRAY BLACK",
+  "md": "MAXDURA DRYSTAR GRIS / NEGRO",
   "cat": "guantes",
   "p": 75,
   "p0": 90,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-alpinestars-maxdura-drystar-mid-gray-black-alp3520627971.jpg",
-  "mid": "alpinestars-maxdura-drystar-mid-gray-black-guantes"
+  "mid": "alpinestars-maxdura-drystar-gris-negro-guantes"
  },
  {
   "id": "albabike:guantes-nino-alpinestars-full-bore-v2-amarillo-fluor-negro-ALP3540226551-p",
@@ -5980,6 +5967,19 @@
   "mid": "alpinestars-full-bore-v2-amarillo-fluor-negro-guantes"
  },
  {
+  "id": "albabike:guantes-nino-alpinestars-full-bore-v2-azul-negro-ALP35402267284-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-nino-alpinestars-full-bore-v2-azul-negro-ALP35402267284-p.html",
+  "t": "Alpinestars FULL BORE V2 AZUL / NEGRO",
+  "mk": "Alpinestars",
+  "md": "FULL BORE V2 AZUL / NEGRO",
+  "cat": "guantes",
+  "p": 25,
+  "p0": 28,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-nino-alpinestars-full-bore-v2-azul-negro-alp35402267284.jpg",
+  "mid": "alpinestars-full-bore-v2-azul-negro-guantes"
+ },
+ {
   "id": "albabike:guantes-alpinestars-sp-3-negro-ALP355092510-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-alpinestars-sp-3-negro-ALP355092510-p.html",
@@ -5993,30 +5993,30 @@
   "mid": "alpinestars-sp-3-negro-guantes"
  },
  {
-  "id": "albabike:guantes-ls2-jet-iii-man-negro-GULS270022W0112-p",
+  "id": "albabike:guantes-ls2-jet-iii-negro-GULS270022W0112-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-jet-iii-man-negro-GULS270022W0112-p.html",
-  "t": "LS2 JET III MAN NEGRO",
+  "url": "https://albabike.com/motos/guantes-ls2-jet-iii-negro-GULS270022W0112-p.html",
+  "t": "LS2 JET III NEGRO",
   "mk": "LS2",
-  "md": "JET III MAN NEGRO",
+  "md": "JET III NEGRO",
   "cat": "guantes",
   "p": 60,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-jet-iii-man-negro-guls270022w0112.jpg",
-  "mid": "ls2-jet-iii-man-negro-guantes"
+  "mid": "ls2-jet-iii-negro-guantes"
  },
  {
-  "id": "albabike:guantes-ls2-jet-iii-man-azul-GULS270022W0123-p",
+  "id": "albabike:guantes-ls2-jet-iii-azul-GULS270022W0123-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-jet-iii-man-azul-GULS270022W0123-p.html",
-  "t": "LS2 JET III MAN AZUL",
+  "url": "https://albabike.com/motos/guantes-ls2-jet-iii-azul-GULS270022W0123-p.html",
+  "t": "LS2 JET III AZUL",
   "mk": "LS2",
-  "md": "JET III MAN AZUL",
+  "md": "JET III AZUL",
   "cat": "guantes",
   "p": 60,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-jet-iii-man-azul-guls270022w0123.jpg",
-  "mid": "ls2-jet-iii-man-azul-guantes"
+  "mid": "ls2-jet-iii-azul-guantes"
  },
  {
   "id": "albabike:guantes-mujer-ls2-urbs-ii-negro-GULS270051W0012-p",
@@ -6045,30 +6045,30 @@
   "mid": "ls2-urbs-ii-negro-morado-guantes"
  },
  {
-  "id": "albabike:guantes-ls2-jet-iii-man-verde-negro-GULS270022W0161-p",
+  "id": "albabike:guantes-ls2-jet-iii-verde-negro-GULS270022W0161-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-jet-iii-man-verde-negro-GULS270022W0161-p.html",
-  "t": "LS2 JET III MAN VERDE NEGRO",
+  "url": "https://albabike.com/motos/guantes-ls2-jet-iii-verde-negro-GULS270022W0161-p.html",
+  "t": "LS2 JET III VERDE / NEGRO",
   "mk": "LS2",
-  "md": "JET III MAN VERDE NEGRO",
+  "md": "JET III VERDE / NEGRO",
   "cat": "guantes",
   "p": 60,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-jet-iii-man-verde-negro-guls270022w0161.jpg",
-  "mid": "ls2-jet-iii-man-verde-negro-guantes"
+  "mid": "ls2-jet-iii-verde-negro-guantes"
  },
  {
-  "id": "albabike:guantes-ls2-nordic-man-negro-GULS270250W0112-p",
+  "id": "albabike:guantes-ls2-nordic-negro-GULS270250W0112-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-nordic-man-negro-GULS270250W0112-p.html",
-  "t": "LS2 NORDIC MAN NEGRO",
+  "url": "https://albabike.com/motos/guantes-ls2-nordic-negro-GULS270250W0112-p.html",
+  "t": "LS2 NORDIC NEGRO",
   "mk": "LS2",
-  "md": "NORDIC MAN NEGRO",
+  "md": "NORDIC NEGRO",
   "cat": "guantes",
   "p": 90,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-nordic-man-negro-guls270250w0112.jpg",
-  "mid": "ls2-nordic-man-negro-guantes"
+  "mid": "ls2-nordic-negro-guantes"
  },
  {
   "id": "albabike:guantes-ls2-ray-ii-negro-rojo-GULS270071S0132-p",
@@ -6095,19 +6095,6 @@
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-ray-ii-black-h-v-yellow-guls270071s0154.jpg",
   "mid": "ls2-ray-ii-negro-amarillo-h-v-guantes"
- },
- {
-  "id": "albabike:guantes-ls2-nordic-man-gris-azul-rojo-GULS270250W0107-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-nordic-man-gris-azul-rojo-GULS270250W0107-p.html",
-  "t": "LS2 NORDIC MAN GRIS AZUL ROJO",
-  "mk": "LS2",
-  "md": "NORDIC MAN GRIS AZUL ROJO",
-  "cat": "guantes",
-  "p": 90,
-  "p0": null,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-nordic-man-gris-azul-rojo-guls270250w0107.jpg",
-  "mid": "ls2-nordic-man-gris-azul-rojo-guantes"
  },
  {
   "id": "albabike:guantes-mujer-ls2-jet-iii-lady-negro-GULS270022W0012-p",
@@ -6253,17 +6240,30 @@
   "mid": "ls2-kubra-marron-guantes"
  },
  {
-  "id": "albabike:guantes-ls2-nordic-man-arena-azul-gris-GULS270250W0117-p",
+  "id": "albabike:guantes-ls2-nordic-gris-azul-rojo-GULS270250W0107-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-ls2-nordic-man-arena-azul-gris-GULS270250W0117-p.html",
-  "t": "LS2 NORDIC MAN ARENA AZUL GRIS",
+  "url": "https://albabike.com/motos/guantes-ls2-nordic-gris-azul-rojo-GULS270250W0107-p.html",
+  "t": "LS2 NORDIC GRIS / AZUL / ROJO",
   "mk": "LS2",
-  "md": "NORDIC MAN ARENA AZUL GRIS",
+  "md": "NORDIC GRIS / AZUL / ROJO",
+  "cat": "guantes",
+  "p": 90,
+  "p0": null,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-nordic-man-gris-azul-rojo-guls270250w0107.jpg",
+  "mid": "ls2-nordic-gris-azul-rojo-guantes"
+ },
+ {
+  "id": "albabike:guantes-ls2-nordic-arena-azul-gris-GULS270250W0117-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-ls2-nordic-arena-azul-gris-GULS270250W0117-p.html",
+  "t": "LS2 NORDIC ARENA / AZUL / GRIS",
+  "mk": "LS2",
+  "md": "NORDIC ARENA / AZUL / GRIS",
   "cat": "guantes",
   "p": 90,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-ls2-nordic-man-arena-azul-gris-guls270250w0117.jpg",
-  "mid": "ls2-nordic-man-arena-azul-gris-guantes"
+  "mid": "ls2-nordic-arena-azul-gris-guantes"
  },
  {
   "id": "albabike:guantes-macna-ultraxx-negro-MAC1906269101-p",
@@ -6448,19 +6448,6 @@
   "mid": "moore-usb-dual-usb-c-guantes"
  },
  {
-  "id": "albabike:guantes-racer-revolve-negro-RACGSM010174-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-revolve-negro-RACGSM010174-p.html",
-  "t": "Racer REVOLVE NEGRO",
-  "mk": "Racer",
-  "md": "REVOLVE NEGRO",
-  "cat": "guantes",
-  "p": 30,
-  "p0": 40,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-revolve-negro-racgsm010174.jpg",
-  "mid": "racer-revolve-negro-guantes"
- },
- {
   "id": "albabike:guantes-racer-dispatcher-evo-arena-RACGSM011544-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-racer-dispatcher-evo-arena-RACGSM011544-p.html",
@@ -6474,17 +6461,17 @@
   "mid": "racer-dispatcher-evo-arena-guantes"
  },
  {
-  "id": "albabike:guantes-racer-command2-gore-tex-marron-RACGWM019615-p",
+  "id": "albabike:guantes-racer-command-2-gtx-marron-RACGWM019615-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-command2-gore-tex-marron-RACGWM019615-p.html",
-  "t": "Racer COMMAND2 GORE-TEX MARRON",
+  "url": "https://albabike.com/motos/guantes-racer-command-2-gtx-marron-RACGWM019615-p.html",
+  "t": "Racer COMMAND 2 GTX MARRÓN",
   "mk": "Racer",
-  "md": "COMMAND2 GORE-TEX MARRON",
+  "md": "COMMAND 2 GTX MARRÓN",
   "cat": "guantes",
   "p": 100,
   "p0": 120,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-command2-gore-tex-marron-racgwm019615.jpg",
-  "mid": "racer-command2-gore-tex-marron-guantes"
+  "mid": "racer-command-2-gtx-marron-guantes"
  },
  {
   "id": "albabike:guantes-racer-digger-2-negro-RACGSM009174-p",
@@ -6498,6 +6485,19 @@
   "p0": 60,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-digger2-negro-racgsm009174.jpg",
   "mid": "racer-digger2-negro-guantes"
+ },
+ {
+  "id": "albabike:guantes-racer-revolve-negro-RACGSM010174-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-racer-revolve-negro-RACGSM010174-p.html",
+  "t": "Racer REVOLVE NEGRO",
+  "mk": "Racer",
+  "md": "REVOLVE NEGRO",
+  "cat": "guantes",
+  "p": 30,
+  "p0": 40,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-revolve-negro-racgsm010174.jpg",
+  "mid": "racer-revolve-negro-guantes"
  },
  {
   "id": "albabike:guantes-racer-revolve-negro-rojo-RACGSM010044-p",
@@ -6526,6 +6526,19 @@
   "mid": "racer-dispatcher-evo-negro-guantes"
  },
  {
+  "id": "albabike:guantes-racer-wildry-2-negro-RACGWM023174-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-racer-wildry-2-negro-RACGWM023174-p.html",
+  "t": "Racer WILDRY 2 NEGRO",
+  "mk": "Racer",
+  "md": "WILDRY 2 NEGRO",
+  "cat": "guantes",
+  "p": 60,
+  "p0": 80,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-wildry2-negro-racgwm023174.jpg",
+  "mid": "racer-wildry-2-negro-guantes"
+ },
+ {
   "id": "albabike:guantes-racer-foster-2-negro-RACGWM017002-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-racer-foster-2-negro-RACGWM017002-p.html",
@@ -6552,30 +6565,17 @@
   "mid": "racer-victory-3-gore-tex-negro-guantes"
  },
  {
-  "id": "albabike:guantes-racer-wildry2-negro-RACGWM023174-p",
+  "id": "albabike:guantes-racer-wildry-2-marron-RACGWM023615-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-wildry2-negro-RACGWM023174-p.html",
-  "t": "Racer WILDRY2 NEGRO",
+  "url": "https://albabike.com/motos/guantes-racer-wildry-2-marron-RACGWM023615-p.html",
+  "t": "Racer WILDRY 2 MARRÓN",
   "mk": "Racer",
-  "md": "WILDRY2 NEGRO",
-  "cat": "guantes",
-  "p": 60,
-  "p0": 80,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-wildry2-negro-racgwm023174.jpg",
-  "mid": "racer-wildry2-negro-guantes"
- },
- {
-  "id": "albabike:guantes-racer-wildry2-marron-RACGWM023615-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-racer-wildry2-marron-RACGWM023615-p.html",
-  "t": "Racer WILDRY2 MARRON",
-  "mk": "Racer",
-  "md": "WILDRY2 MARRON",
+  "md": "WILDRY 2 MARRÓN",
   "cat": "guantes",
   "p": 60,
   "p0": 80,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-racer-wildry2-marron-racgwm023615.jpg",
-  "mid": "racer-wildry2-marron-guantes"
+  "mid": "racer-wildry-2-marron-guantes"
  },
  {
   "id": "albabike:guantes-racer-revolve-negro-verde-RACGSM010424-p",
@@ -6695,17 +6695,17 @@
   "mid": "racer-bella-3-negro-guantes"
  },
  {
-  "id": "albabike:guantes-revit-hokkaido-gtx-black-REVFGW1340010-p",
+  "id": "albabike:guantes-revit-hokkaido-gtx-negro-REVFGW1340010-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-revit-hokkaido-gtx-black-REVFGW1340010-p.html",
-  "t": "Rev'it HOKKAIDO GTX BLACK",
+  "url": "https://albabike.com/motos/guantes-revit-hokkaido-gtx-negro-REVFGW1340010-p.html",
+  "t": "Rev'it HOKKAIDO GTX NEGRO",
   "mk": "Rev'it",
-  "md": "HOKKAIDO GTX BLACK",
+  "md": "HOKKAIDO GTX NEGRO",
   "cat": "guantes",
   "p": 85,
   "p0": 100,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-revit-hokkaido-gtx-black-revfgw1340010.jpg",
-  "mid": "rev-it-hokkaido-gtx-black-guantes"
+  "mid": "rev-it-hokkaido-gtx-negro-guantes"
  },
  {
   "id": "albabike:guantes-revit-sand-5-gris-rojo-REVFGS2353520-p",
@@ -6734,17 +6734,17 @@
   "mid": "rev-it-fusion-3-gtx-negro-guantes"
  },
  {
-  "id": "albabike:guantes-revit-montaval-h2o-black-REVFGW1310010-p",
+  "id": "albabike:guantes-revit-montaval-h2o-negro-REVFGW1310010-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-revit-montaval-h2o-black-REVFGW1310010-p.html",
-  "t": "Rev'it MONTAVAL H2O BLACK",
+  "url": "https://albabike.com/motos/guantes-revit-montaval-h2o-negro-REVFGW1310010-p.html",
+  "t": "Rev'it MONTAVAL H2O NEGRO",
   "mk": "Rev'it",
-  "md": "MONTAVAL H2O BLACK",
+  "md": "MONTAVAL H2O NEGRO",
   "cat": "guantes",
   "p": 55,
   "p0": 65,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-revit-montaval-h2o-black-revfgw1310010.jpg",
-  "mid": "rev-it-montaval-h2o-black-guantes"
+  "mid": "rev-it-montaval-h2o-negro-guantes"
  },
  {
   "id": "albabike:guantes-revit-endo-azul-negro-REVFGS2212250-p",
@@ -6773,17 +6773,17 @@
   "mid": "rev-it-antigo-h2o-negro-guantes"
  },
  {
-  "id": "albabike:guantes-calefactables-revit-warp-h2o-black-REVFGW1290010-p",
+  "id": "albabike:guantes-calefactables-revit-warp-h2o-negro-REVFGW1290010-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-calefactables-revit-warp-h2o-black-REVFGW1290010-p.html",
-  "t": "Rev'it WARP H2O BLACK",
+  "url": "https://albabike.com/motos/guantes-calefactables-revit-warp-h2o-negro-REVFGW1290010-p.html",
+  "t": "Rev'it WARP H2O NEGRO",
   "mk": "Rev'it",
-  "md": "WARP H2O BLACK",
+  "md": "WARP H2O NEGRO",
   "cat": "guantes",
   "p": 240,
   "p0": 300,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-calefactables-revit-warp-h2o-black-revfgw1290010.jpg",
-  "mid": "rev-it-warp-h2o-black-guantes"
+  "mid": "rev-it-warp-h2o-negro-guantes"
  },
  {
   "id": "albabike:guantes-calefactables-revit-liberty-h2o-negro-REVFGW1010010-p",
@@ -6877,30 +6877,17 @@
   "mid": "rev-it-hydra-3-h2o-negro-guantes"
  },
  {
-  "id": "albabike:guantes-calefactables-revit-freedom-2-h2o-black-REVFGW1280010-p",
+  "id": "albabike:guantes-calefactables-revit-freedom-2-h2o-negro-REVFGW1280010-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-calefactables-revit-freedom-2-h2o-black-REVFGW1280010-p.html",
-  "t": "Rev'it FREEDOM 2 H2O BLACK",
+  "url": "https://albabike.com/motos/guantes-calefactables-revit-freedom-2-h2o-negro-REVFGW1280010-p.html",
+  "t": "Rev'it FREEDOM 2 H2O NEGRO",
   "mk": "Rev'it",
-  "md": "FREEDOM 2 H2O BLACK",
+  "md": "FREEDOM 2 H2O NEGRO",
   "cat": "guantes",
   "p": 220,
   "p0": 260,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-calefactables-revit-freedom-2-h2o-black-revfgw1280010.jpg",
-  "mid": "rev-it-freedom-2-h2o-black-guantes"
- },
- {
-  "id": "albabike:guantes-revit-boxxer-3-h2o-black-REVFGW1300010-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-revit-boxxer-3-h2o-black-REVFGW1300010-p.html",
-  "t": "Rev'it BOXXER 3 H2O BLACK",
-  "mk": "Rev'it",
-  "md": "BOXXER 3 H2O BLACK",
-  "cat": "guantes",
-  "p": 100,
-  "p0": 120,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-revit-boxxer-3-h2o-black-revfgw1300010.jpg",
-  "mid": "rev-it-boxxer-3-h2o-black-guantes"
+  "mid": "rev-it-freedom-2-h2o-negro-guantes"
  },
  {
   "id": "albabike:guantes-revit-dirt-4-negro-REVFGS2071010-p",
@@ -6940,6 +6927,19 @@
   "p0": 190,
   "img": "https://b2b.albabike.com/images/productos/medium/guante-revit-kodiak-2-gtx-negro-revfgw1090010.jpg",
   "mid": "rev-it-kodiak-2-gtx-negro-guantes"
+ },
+ {
+  "id": "albabike:guantes-revit-boxxer-3-h2o-negro-REVFGW1300010-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-revit-boxxer-3-h2o-negro-REVFGW1300010-p.html",
+  "t": "Rev'it BOXXER 3 H2O NEGRO",
+  "mk": "Rev'it",
+  "md": "BOXXER 3 H2O NEGRO",
+  "cat": "guantes",
+  "p": 100,
+  "p0": 120,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-revit-boxxer-3-h2o-black-revfgw1300010.jpg",
+  "mid": "rev-it-boxxer-3-h2o-negro-guantes"
  },
  {
   "id": "albabike:guantes-revit-mosca-2-negro-REVFGS2031010-p",
@@ -7137,19 +7137,6 @@
   "mid": "tucano-urbano-superwarm-hydroscud-negro-guantes"
  },
  {
-  "id": "albabike:guantes-calefactables-tucano-fullwarm-kaki-GUTUC9171HUK-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-calefactables-tucano-fullwarm-kaki-GUTUC9171HUK-p.html",
-  "t": "Tucano Urbano FULLWARM KAKI",
-  "mk": "Tucano Urbano",
-  "md": "FULLWARM KAKI",
-  "cat": "guantes",
-  "p": 190,
-  "p0": 240,
-  "img": "https://b2b.albabike.com/images/productos/medium/guantes-calefactables-tucano-fullwarm-kaki-gutuc9171huk.jpg",
-  "mid": "tucano-urbano-fullwarm-kaki-guantes"
- },
- {
   "id": "albabike:guantes-nino-tucano-password-ce-negro-GUTUC9953HKN-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/guantes-nino-tucano-password-ce-negro-GUTUC9953HKN-p.html",
@@ -7161,6 +7148,19 @@
   "p0": 42,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-nino-tucano-password-ce-negro-gutuc9953hkn.jpg",
   "mid": "tucano-urbano-password-ce-negro-guantes"
+ },
+ {
+  "id": "albabike:guantes-calefactables-tucano-fullwarm-kaki-GUTUC9171HUK-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/guantes-calefactables-tucano-fullwarm-kaki-GUTUC9171HUK-p.html",
+  "t": "Tucano Urbano FULLWARM KAKI",
+  "mk": "Tucano Urbano",
+  "md": "FULLWARM KAKI",
+  "cat": "guantes",
+  "p": 190,
+  "p0": 240,
+  "img": "https://b2b.albabike.com/images/productos/medium/guantes-calefactables-tucano-fullwarm-kaki-gutuc9171huk.jpg",
+  "mid": "tucano-urbano-fullwarm-kaki-guantes"
  },
  {
   "id": "albabike:guantes-t-ur-g-one-negro-GUTUCT915HMN-p",
@@ -7176,17 +7176,17 @@
   "mid": "tucano-urbano-g-one-negro-guantes"
  },
  {
-  "id": "albabike:guantes-t-ur-g-one-negro-amarillo-fluo-GUTUCT915HMNGF-p",
+  "id": "albabike:guantes-t-ur-g-one-negro-amarillo-fluor-GUTUCT915HMNGF-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/guantes-t-ur-g-one-negro-amarillo-fluo-GUTUCT915HMNGF-p.html",
-  "t": "Tucano Urbano G-ONE NEGRO/AMARILLO FLUO",
+  "url": "https://albabike.com/motos/guantes-t-ur-g-one-negro-amarillo-fluor-GUTUCT915HMNGF-p.html",
+  "t": "Tucano Urbano G-ONE NEGRO / AMARILLO FLUOR",
   "mk": "Tucano Urbano",
-  "md": "G-ONE NEGRO/AMARILLO FLUO",
+  "md": "G-ONE NEGRO / AMARILLO FLUOR",
   "cat": "guantes",
   "p": 60,
   "p0": 70,
   "img": "https://b2b.albabike.com/images/productos/medium/guantes-t-ur-g-one-negro-amarillo-fluo-gutuct915hmngf.jpg",
-  "mid": "tucano-urbano-g-one-negro-amarillo-fluo-guantes"
+  "mid": "tucano-urbano-g-one-negro-amarillo-fluor-guantes"
  },
  {
   "id": "albabike:guantes-calefactables-t-ur-g-warm-2-negro-GUTUCT938HMN-p",
@@ -7213,19 +7213,6 @@
   "p0": 180,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-acerbis-ce-discovery-2-0-negro-a1acb0025411090.jpg",
   "mid": "acerbis-ce-discovery-2-0-negro-pantalon"
- },
- {
-  "id": "albabike:pantalon-revit-parabolica-2-negro-REVFPT1530010-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-revit-parabolica-2-negro-REVFPT1530010-p.html",
-  "t": "Rev'it PARABOLICA 2 NEGRO",
-  "mk": "Rev'it",
-  "md": "PARABOLICA 2 NEGRO",
-  "cat": "pantalon",
-  "p": 150,
-  "p0": 170,
-  "img": "https://b2b.albabike.com/images/productos/medium/pantalones-revit-parabolica-2-black-fpt1530010--revfpt1530010.jpg",
-  "mid": "rev-it-parabolica-2-negro-pantalon"
  },
  {
   "id": "albabike:pantalon-mujer-acerbis-ce-discovery-2-0-lady-negro-A1ACB0025412090-p",
@@ -7278,6 +7265,19 @@
   "p0": 180,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalones-vaqueros-revit-kai-sk-medium-blue-stone-l34-fpj0676231--revfpj0676231.jpg",
   "mid": "rev-it-kai-sk-l34-azul-medio-pantalon"
+ },
+ {
+  "id": "albabike:pantalon-revit-parabolica-2-negro-REVFPT1530010-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/pantalon-revit-parabolica-2-negro-REVFPT1530010-p.html",
+  "t": "Rev'it PARABOLICA 2 NEGRO",
+  "mk": "Rev'it",
+  "md": "PARABOLICA 2 NEGRO",
+  "cat": "pantalon",
+  "p": 150,
+  "p0": 170,
+  "img": "https://b2b.albabike.com/images/productos/medium/pantalones-revit-parabolica-2-black-fpt1530010--revfpt1530010.jpg",
+  "mid": "rev-it-parabolica-2-negro-pantalon"
  },
  {
   "id": "albabike:pantalon-moore-speed-azul-oscuro-RPLEMMR550B-p",
@@ -7436,9 +7436,9 @@
   "mid": "acerbis-jeans-reg-denim-pantalon"
  },
  {
-  "id": "albabike:pantalones-acerbis-misma-negro-A1ACB0027448090-p",
+  "id": "albabike:pantalon-acerbis-misma-negro-A1ACB0027448090-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/pantalones-acerbis-misma-negro-A1ACB0027448090-p.html",
+  "url": "https://albabike.com/motos/pantalon-acerbis-misma-negro-A1ACB0027448090-p.html",
   "t": "Acerbis MISMA NEGRO",
   "mk": "Acerbis",
   "md": "MISMA NEGRO",
@@ -7501,30 +7501,17 @@
   "mid": "ls2-travel-lady-negro-gris-oscuro-pantalon"
  },
  {
-  "id": "albabike:pantalon-vaquero-ls2-stone-azul-RPLS265150S0122-p",
+  "id": "albabike:pantalon-ls2-tailor-azul-RPLS265180S0123-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-vaquero-ls2-stone-azul-RPLS265150S0122-p.html",
-  "t": "LS2 STONE AZUL",
+  "url": "https://albabike.com/motos/pantalon-ls2-tailor-azul-RPLS265180S0123-p.html",
+  "t": "LS2 TAILOR AZUL",
   "mk": "LS2",
-  "md": "STONE AZUL",
-  "cat": "pantalon",
-  "p": 149,
-  "p0": null,
-  "img": "https://b2b.albabike.com/images/productos/medium/pantalon-vaquero-ls2-stone-blue-rpls265150s0122.jpg",
-  "mid": "ls2-stone-azul-pantalon"
- },
- {
-  "id": "albabike:pantalon-ls2-tailor-man-azul-RPLS265180S0123-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-ls2-tailor-man-azul-RPLS265180S0123-p.html",
-  "t": "LS2 TAILOR MAN AZUL",
-  "mk": "LS2",
-  "md": "TAILOR MAN AZUL",
+  "md": "TAILOR AZUL",
   "cat": "pantalon",
   "p": 149,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-ls2-tailor-man-azul-rpls265180s0123.jpg",
-  "mid": "ls2-tailor-man-azul-pantalon"
+  "mid": "ls2-tailor-azul-pantalon"
  },
  {
   "id": "albabike:pantalon-acerbis-k-flex-naranja-A1ACB0024318010-p",
@@ -7566,17 +7553,17 @@
   "mid": "alpinestars-andes-v4-drystar-negro-gris-pantalon"
  },
  {
-  "id": "albabike:pantalon-alpinestars-juggernaut-v2-drystar-black-ALP332012710-p",
+  "id": "albabike:pantalon-alpinestars-juggernaut-v2-drystar-negro-ALP332012710-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-alpinestars-juggernaut-v2-drystar-black-ALP332012710-p.html",
-  "t": "Alpinestars JUGGERNAUT V2 DRYSTAR BLACK",
+  "url": "https://albabike.com/motos/pantalon-alpinestars-juggernaut-v2-drystar-negro-ALP332012710-p.html",
+  "t": "Alpinestars JUGGERNAUT V2 DRYSTAR NEGRO",
   "mk": "Alpinestars",
-  "md": "JUGGERNAUT V2 DRYSTAR BLACK",
+  "md": "JUGGERNAUT V2 DRYSTAR NEGRO",
   "cat": "pantalon",
   "p": 200,
   "p0": 230,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-alpinestars-juggernaut-v2-drystar-black-alp332012710.jpg",
-  "mid": "alpinestars-juggernaut-v2-drystar-black-pantalon"
+  "mid": "alpinestars-juggernaut-v2-drystar-negro-pantalon"
  },
  {
   "id": "albabike:pantalon-alpinestars-racer-hunt-azul-oscuro-azul-claro-rojo-ALP37207277344-p",
@@ -7590,6 +7577,19 @@
   "p0": 150,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-alpinestars-racer-hunt-azul-oscuro-azul-claro-rojo-alp37207277344.jpg",
   "mid": "alpinestars-racer-hunt-azul-oscuro-azul-claro-rojo-pantalon"
+ },
+ {
+  "id": "albabike:pantalon-alpinestars-racer-air-lone-gris-camo-blanco-rojo-ALP37210279346-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/pantalon-alpinestars-racer-air-lone-gris-camo-blanco-rojo-ALP37210279346-p.html",
+  "t": "Alpinestars RACER AIR LONE GRIS CAMO / BLANCO / ROJO",
+  "mk": "Alpinestars",
+  "md": "RACER AIR LONE GRIS CAMO / BLANCO / ROJO",
+  "cat": "pantalon",
+  "p": 130,
+  "p0": 150,
+  "img": "https://b2b.albabike.com/images/productos/medium/pantalon-alpinestars-racer-air-lone-gris-camo-blanco-rojo-alp37210279346.jpg",
+  "mid": "alpinestars-racer-air-lone-gris-camo-blanco-rojo-pantalon"
  },
  {
   "id": "albabike:pantalon-acerbis-rally-pro-arena-0026575709-A1ACB0026575709-p",
@@ -7647,27 +7647,14 @@
   "id": "albabike:pantalon-acerbis-x-flex-2-0-anaheim-negro-amarillo-A1ACB0025998318-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/pantalon-acerbis-x-flex-2-0-anaheim-negro-amarillo-A1ACB0025998318-p.html",
-  "t": "Acerbis X-FLEX 2.0 ANAHEIM NEGRO/AMARILLO",
+  "t": "Acerbis X-FLEX 2.0 ANAHEIM NEGRO / AMARILLO",
   "mk": "Acerbis",
-  "md": "X-FLEX 2.0 ANAHEIM NEGRO/AMARILLO",
+  "md": "X-FLEX 2.0 ANAHEIM NEGRO / AMARILLO",
   "cat": "pantalon",
   "p": 140,
   "p0": 200,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-acerbis-x-flex-2-0-anaheim-negro-amarillo-a1acb0025998318.jpg",
   "mid": "acerbis-x-flex-2-0-anaheim-negro-amarillo-pantalon"
- },
- {
-  "id": "albabike:pantalon-acerbis-mx-linear-naranja-blanco-0026050203-A1ACB0026050203-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-acerbis-mx-linear-naranja-blanco-0026050203-A1ACB0026050203-p.html",
-  "t": "Acerbis MX LINEAR NARANJA / BLANCO",
-  "mk": "Acerbis",
-  "md": "MX LINEAR NARANJA / BLANCO",
-  "cat": "pantalon",
-  "p": 70,
-  "p0": 100,
-  "img": "https://b2b.albabike.com/images/productos/medium/pantalon-acerbis-mx-linear-naranja-blanco-0026050-203--a1acb0026050203.jpg",
-  "mid": "acerbis-mx-linear-naranja-blanco-pantalon"
  },
  {
   "id": "albabike:pantalon-acerbis-mx-linear-azul-blanco-0026050245-A1ACB0026050245-p",
@@ -7725,9 +7712,9 @@
   "id": "albabike:pantalon-acerbis-x-flex-2-0-anaheim-negro-gris-A1ACB0025998319-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/pantalon-acerbis-x-flex-2-0-anaheim-negro-gris-A1ACB0025998319-p.html",
-  "t": "Acerbis X-FLEX 2.0 ANAHEIM NEGRO/GRIS",
+  "t": "Acerbis X-FLEX 2.0 ANAHEIM NEGRO / GRIS",
   "mk": "Acerbis",
-  "md": "X-FLEX 2.0 ANAHEIM NEGRO/GRIS",
+  "md": "X-FLEX 2.0 ANAHEIM NEGRO / GRIS",
   "cat": "pantalon",
   "p": 140,
   "p0": 200,
@@ -7774,17 +7761,30 @@
   "mid": "acerbis-mx-track-rojo-azul-pantalon"
  },
  {
-  "id": "albabike:pantalon-acerbis-mx-track-2-0-amarillo-fluo-A1ACB0026738063-p",
+  "id": "albabike:pantalon-acerbis-mx-linear-naranja-blanco-0026050203-A1ACB0026050203-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-acerbis-mx-track-2-0-amarillo-fluo-A1ACB0026738063-p.html",
-  "t": "Acerbis MX TRACK 2.0 AMARILLO FLUO",
+  "url": "https://albabike.com/motos/pantalon-acerbis-mx-linear-naranja-blanco-0026050203-A1ACB0026050203-p.html",
+  "t": "Acerbis MX LINEAR NARANJA / BLANCO",
   "mk": "Acerbis",
-  "md": "MX TRACK 2.0 AMARILLO FLUO",
+  "md": "MX LINEAR NARANJA / BLANCO",
+  "cat": "pantalon",
+  "p": 70,
+  "p0": 100,
+  "img": "https://b2b.albabike.com/images/productos/medium/pantalon-acerbis-mx-linear-naranja-blanco-0026050-203--a1acb0026050203.jpg",
+  "mid": "acerbis-mx-linear-naranja-blanco-pantalon"
+ },
+ {
+  "id": "albabike:pantalon-acerbis-mx-track-2-0-amarillo-fluor-A1ACB0026738063-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/pantalon-acerbis-mx-track-2-0-amarillo-fluor-A1ACB0026738063-p.html",
+  "t": "Acerbis MX TRACK 2.0 AMARILLO FLUOR",
+  "mk": "Acerbis",
+  "md": "MX TRACK 2.0 AMARILLO FLUOR",
   "cat": "pantalon",
   "p": 100,
   "p0": 135,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-acerbis-mx-track-2-0-amarillo-fluo-a1acb0026738063.jpg",
-  "mid": "acerbis-mx-track-2-0-amarillo-fluo-pantalon"
+  "mid": "acerbis-mx-track-2-0-amarillo-fluor-pantalon"
  },
  {
   "id": "albabike:pantalon-mujer-acerbis-ce-discovery-negro-A1ACB0023683090-p",
@@ -7863,19 +7863,6 @@
   "p0": 100,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalones-acerbis-mx-linear-lugo-azul-negro-0026050-251--a1acb0026050251.jpg",
   "mid": "acerbis-mx-linear-lugo-azul-negro-pantalon"
- },
- {
-  "id": "albabike:pantalon-alpinestars-racer-air-lone-gris-camo-blanco-rojo-ALP37210279346-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-alpinestars-racer-air-lone-gris-camo-blanco-rojo-ALP37210279346-p.html",
-  "t": "Alpinestars RACER AIR LONE GRIS CAMO / BLANCO / ROJO",
-  "mk": "Alpinestars",
-  "md": "RACER AIR LONE GRIS CAMO / BLANCO / ROJO",
-  "cat": "pantalon",
-  "p": 130,
-  "p0": 150,
-  "img": "https://b2b.albabike.com/images/productos/medium/pantalon-alpinestars-racer-air-lone-gris-camo-blanco-rojo-alp37210279346.jpg",
-  "mid": "alpinestars-racer-air-lone-gris-camo-blanco-rojo-pantalon"
  },
  {
   "id": "albabike:pantalon-alpinestars-st-1-waterproof-negro-ALP322052510-p",
@@ -8099,6 +8086,19 @@
   "mid": "alpinestars-stella-andes-v4-drystar-negro-gris-pantalon"
  },
  {
+  "id": "albabike:pantalon-vaquero-ls2-stone-azul-RPLS265150S0122-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/pantalon-vaquero-ls2-stone-azul-RPLS265150S0122-p.html",
+  "t": "LS2 STONE AZUL",
+  "mk": "LS2",
+  "md": "STONE AZUL",
+  "cat": "pantalon",
+  "p": 149,
+  "p0": null,
+  "img": "https://b2b.albabike.com/images/productos/medium/pantalon-vaquero-ls2-stone-blue-rpls265150s0122.jpg",
+  "mid": "ls2-stone-azul-pantalon"
+ },
+ {
   "id": "albabike:pantalon-mujer-ls2-router-verde-RPLS265020C0062-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/pantalon-mujer-ls2-router-verde-RPLS265020C0062-p.html",
@@ -8125,17 +8125,17 @@
   "mid": "ls2-stone-negro-pantalon"
  },
  {
-  "id": "albabike:pantalon-ls2-tailor-man-verde-RPLS265180S0162-p",
+  "id": "albabike:pantalon-ls2-tailor-verde-RPLS265180S0162-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-ls2-tailor-man-verde-RPLS265180S0162-p.html",
-  "t": "LS2 TAILOR MAN VERDE",
+  "url": "https://albabike.com/motos/pantalon-ls2-tailor-verde-RPLS265180S0162-p.html",
+  "t": "LS2 TAILOR VERDE",
   "mk": "LS2",
-  "md": "TAILOR MAN VERDE",
+  "md": "TAILOR VERDE",
   "cat": "pantalon",
   "p": 149,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-ls2-tailor-man-verde-rpls265180s0162.jpg",
-  "mid": "ls2-tailor-man-verde-pantalon"
+  "mid": "ls2-tailor-verde-pantalon"
  },
  {
   "id": "albabike:pantalon-mujer-ls2-como-air-lady-negro-gris-oscuro-RPLS265110S0007-p",
@@ -8216,17 +8216,17 @@
   "mid": "ls2-x-master-negro-gris-pantalon"
  },
  {
-  "id": "albabike:pantalon-ls2-tailor-man-negro-RPLS265180S0112-p",
+  "id": "albabike:pantalon-ls2-tailor-negro-RPLS265180S0112-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-ls2-tailor-man-negro-RPLS265180S0112-p.html",
-  "t": "LS2 TAILOR MAN NEGRO",
+  "url": "https://albabike.com/motos/pantalon-ls2-tailor-negro-RPLS265180S0112-p.html",
+  "t": "LS2 TAILOR NEGRO",
   "mk": "LS2",
-  "md": "TAILOR MAN NEGRO",
+  "md": "TAILOR NEGRO",
   "cat": "pantalon",
   "p": 149,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/pantalon-ls2-tailor-man-negro-rpls265180s0112.jpg",
-  "mid": "ls2-tailor-man-negro-pantalon"
+  "mid": "ls2-tailor-negro-pantalon"
  },
  {
   "id": "albabike:pantalon-mujer-moore-five-2-azul-RPLEMMR581B-p",
@@ -8398,19 +8398,6 @@
   "mid": "rev-it-moto-2-tf-gris-oscuro-l34-pantalon"
  },
  {
-  "id": "albabike:pantalon-vaquero-revit-piston-3-sk-l34-azul-medio-usado-REVFPJ0686331-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/pantalon-vaquero-revit-piston-3-sk-l34-azul-medio-usado-REVFPJ0686331-p.html",
-  "t": "Rev'it PISTON 3 SK L34 AZUL MEDIO USADO",
-  "mk": "Rev'it",
-  "md": "PISTON 3 SK L34 AZUL MEDIO USADO",
-  "cat": "pantalon",
-  "p": 170,
-  "p0": 200,
-  "img": "https://b2b.albabike.com/images/productos/medium/pantalones-vaqueros-revit-piston-3-sk-medium-blue-used-l34-fpj0686331--revfpj0686331.jpg",
-  "mid": "rev-it-piston-3-sk-l34-azul-medio-usado-pantalon"
- },
- {
   "id": "albabike:pantalon-vaquero-revit-piston-3-sk-l34-azul-claro-vintage-REVFPJ0686361-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/pantalon-vaquero-revit-piston-3-sk-l34-azul-claro-vintage-REVFPJ0686361-p.html",
@@ -8567,6 +8554,19 @@
   "mid": "rev-it-mujer-shelby-2-sk-azul-claro-l32-pantalon"
  },
  {
+  "id": "albabike:pantalon-vaquero-revit-piston-3-sk-l34-azul-medio-usado-REVFPJ0686331-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/pantalon-vaquero-revit-piston-3-sk-l34-azul-medio-usado-REVFPJ0686331-p.html",
+  "t": "Rev'it PISTON 3 SK L34 AZUL MEDIO USADO",
+  "mk": "Rev'it",
+  "md": "PISTON 3 SK L34 AZUL MEDIO USADO",
+  "cat": "pantalon",
+  "p": 170,
+  "p0": 200,
+  "img": "https://b2b.albabike.com/images/productos/medium/pantalones-vaqueros-revit-piston-3-sk-medium-blue-used-l34-fpj0686331--revfpj0686331.jpg",
+  "mid": "rev-it-piston-3-sk-l34-azul-medio-usado-pantalon"
+ },
+ {
   "id": "albabike:pantalon-chino-revit-mason-sf-l32-negro-REVFPJ0746012-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/pantalon-chino-revit-mason-sf-l32-negro-REVFPJ0746012-p.html",
@@ -8658,17 +8658,17 @@
   "mid": "acerbis-corkscrew-wp-negro-botas"
  },
  {
-  "id": "albabike:botas-revit-marauder-h2o-black-REVFBR1221010-p",
+  "id": "albabike:botas-revit-marauder-h2o-negro-REVFBR1221010-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/botas-revit-marauder-h2o-black-REVFBR1221010-p.html",
-  "t": "Rev'it MARAUDER H2O BLACK",
+  "url": "https://albabike.com/motos/botas-revit-marauder-h2o-negro-REVFBR1221010-p.html",
+  "t": "Rev'it MARAUDER H2O NEGRO",
   "mk": "Rev'it",
-  "md": "MARAUDER H2O BLACK",
+  "md": "MARAUDER H2O NEGRO",
   "cat": "botas",
   "p": 200,
   "p0": 240,
   "img": "https://b2b.albabike.com/images/productos/medium/botas-revit-marauder-h2o-black-revfbr1221010.jpg",
-  "mid": "rev-it-marauder-h2o-black-botas"
+  "mid": "rev-it-marauder-h2o-negro-botas"
  },
  {
   "id": "albabike:botas-seventy-degrees-sd-br2-veloce-negro-rojo-SD3100202-p",
@@ -8687,9 +8687,9 @@
   "id": "albabike:bota-sd-br2-veloce-negro-amarillo-fluor-blanco-SD3100203-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/bota-sd-br2-veloce-negro-amarillo-fluor-blanco-SD3100203-p.html",
-  "t": "Albabike VELOCE NEGRO/AMARILLO FLUOR/BLANCO",
+  "t": "Albabike VELOCE NEGRO / AMARILLO FLUOR / BLANCO",
   "mk": "Albabike",
-  "md": "VELOCE NEGRO/AMARILLO FLUOR/BLANCO",
+  "md": "VELOCE NEGRO / AMARILLO FLUOR / BLANCO",
   "cat": "botas",
   "p": 90,
   "p0": 140,
@@ -8736,19 +8736,6 @@
   "mid": "acerbis-whoops-gris-amarillo-botas"
  },
  {
-  "id": "albabike:zapatillas-alpinestars-ride-63-canvas-negro-gris-ALP25407261642-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/zapatillas-alpinestars-ride-63-canvas-negro-gris-ALP25407261642-p.html",
-  "t": "Alpinestars RIDE-63 CANVAS NEGRO / GRIS",
-  "mk": "Alpinestars",
-  "md": "RIDE-63 CANVAS NEGRO / GRIS",
-  "cat": "botas",
-  "p": 150,
-  "p0": 170,
-  "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-alpinestars-ride-63-canvas-black-cool-gray-chess-alp25407261642.jpg",
-  "mid": "alpinestars-ride-63-canvas-negro-gris-botas"
- },
- {
   "id": "albabike:botas-acerbis-grimsel-marron-0026465080-A1ACB0026465080-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/botas-acerbis-grimsel-marron-0026465080-A1ACB0026465080-p.html",
@@ -8773,6 +8760,19 @@
   "p0": 140,
   "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-mujer-alpinestars-sektor-negro-fucsia-alp25157191039.jpg",
   "mid": "alpinestars-sektor-negro-fucsia-botas"
+ },
+ {
+  "id": "albabike:zapatillas-alpinestars-ride-63-canvas-negro-gris-ALP25407261642-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/zapatillas-alpinestars-ride-63-canvas-negro-gris-ALP25407261642-p.html",
+  "t": "Alpinestars RIDE-63 CANVAS NEGRO / GRIS",
+  "mk": "Alpinestars",
+  "md": "RIDE-63 CANVAS NEGRO / GRIS",
+  "cat": "botas",
+  "p": 150,
+  "p0": 170,
+  "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-alpinestars-ride-63-canvas-black-cool-gray-chess-alp25407261642.jpg",
+  "mid": "alpinestars-ride-63-canvas-negro-gris-botas"
  },
  {
   "id": "albabike:botas-revit-discovery-gtx-negro-REVFBR0751010-p",
@@ -8825,19 +8825,6 @@
   "p0": 105,
   "img": "https://b2b.albabike.com/images/productos/medium/botas-moore-wp-comfort-zip-marron-rplemmr610ma.jpg",
   "mid": "moore-wp-comfort-zip-marron-botas"
- },
- {
-  "id": "albabike:zapatillas-ls2-trekker-wp-negro-RPLS271110T0112-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/zapatillas-ls2-trekker-wp-negro-RPLS271110T0112-p.html",
-  "t": "LS2 TREKKER WP NEGRO",
-  "mk": "LS2",
-  "md": "TREKKER WP NEGRO",
-  "cat": "botas",
-  "p": 159,
-  "p0": null,
-  "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-ls2-trekker-wp-black-rpls271110t0112.jpg",
-  "mid": "ls2-trekker-wp-negro-botas"
  },
  {
   "id": "albabike:botas-acerbis-x-team-blanco-azul-A1ACB0022999232-p",
@@ -8918,17 +8905,30 @@
   "mid": "moore-wp-furkapass-marron-botas"
  },
  {
-  "id": "albabike:zapatillas-ls2-lotus-man-negro-RPLS271160T0112-p",
+  "id": "albabike:zapatillas-ls2-trekker-wp-negro-RPLS271110T0112-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/zapatillas-ls2-lotus-man-negro-RPLS271160T0112-p.html",
-  "t": "LS2 LOTUS MAN NEGRO",
+  "url": "https://albabike.com/motos/zapatillas-ls2-trekker-wp-negro-RPLS271110T0112-p.html",
+  "t": "LS2 TREKKER WP NEGRO",
   "mk": "LS2",
-  "md": "LOTUS MAN NEGRO",
+  "md": "TREKKER WP NEGRO",
+  "cat": "botas",
+  "p": 159,
+  "p0": null,
+  "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-ls2-trekker-wp-black-rpls271110t0112.jpg",
+  "mid": "ls2-trekker-wp-negro-botas"
+ },
+ {
+  "id": "albabike:zapatillas-ls2-lotus-negro-RPLS271160T0112-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/zapatillas-ls2-lotus-negro-RPLS271160T0112-p.html",
+  "t": "LS2 LOTUS NEGRO",
+  "mk": "LS2",
+  "md": "LOTUS NEGRO",
   "cat": "botas",
   "p": 149,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-ls2-lotus-man-negro-rpls271160t0112.jpg",
-  "mid": "ls2-lotus-man-negro-botas"
+  "mid": "ls2-lotus-negro-botas"
  },
  {
   "id": "albabike:botas-acerbis-x-team-blanco-negro-0022999237-A1ACB0022999237-p",
@@ -8983,17 +8983,17 @@
   "mid": "alpinestars-tech-3-blanco-rojo-azul-oscuro-botas"
  },
  {
-  "id": "albabike:botas-alpinestars-tech-3-gris-oscuro-gris-claro-negro-ALP20130189069-p",
+  "id": "albabike:botas-alpinestars-tech-5-negro-gris-amarillo-fluor-ALP20150151055-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/botas-alpinestars-tech-3-gris-oscuro-gris-claro-negro-ALP20130189069-p.html",
-  "t": "Alpinestars TECH 3 GRIS OSCURO / GRIS CLARO / NEGRO",
+  "url": "https://albabike.com/motos/botas-alpinestars-tech-5-negro-gris-amarillo-fluor-ALP20150151055-p.html",
+  "t": "Alpinestars TECH 5 NEGRO / GRIS / AMARILLO FLUOR",
   "mk": "Alpinestars",
-  "md": "TECH 3 GRIS OSCURO / GRIS CLARO / NEGRO",
+  "md": "TECH 5 NEGRO / GRIS / AMARILLO FLUOR",
   "cat": "botas",
-  "p": 220,
-  "p0": 270,
-  "img": "https://b2b.albabike.com/images/productos/medium/botas-alpinestars-tech-3-gris-oscuro-gris-claro-negro-alp20130189069.jpg",
-  "mid": "alpinestars-tech-3-gris-oscuro-gris-claro-negro-botas"
+  "p": 300,
+  "p0": 370,
+  "img": "https://b2b.albabike.com/images/productos/medium/botas-alpinestars-tech-5-negro-gris-amarillo-fluor-alp20150151055.jpg",
+  "mid": "alpinestars-tech-5-negro-gris-amarillo-fluor-botas"
  },
  {
   "id": "albabike:botas-acerbis-x-team-naranja-negro-0022999209-A1ACB0022999209-p",
@@ -9243,19 +9243,6 @@
   "mid": "acerbis-mtb-light-gris-amarillo-botas"
  },
  {
-  "id": "albabike:botas-alpinestars-tech-5-negro-gris-amarillo-fluor-ALP20150151055-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/botas-alpinestars-tech-5-negro-gris-amarillo-fluor-ALP20150151055-p.html",
-  "t": "Alpinestars TECH 5 NEGRO / GRIS / AMARILLO FLUOR",
-  "mk": "Alpinestars",
-  "md": "TECH 5 NEGRO / GRIS / AMARILLO FLUOR",
-  "cat": "botas",
-  "p": 300,
-  "p0": 370,
-  "img": "https://b2b.albabike.com/images/productos/medium/botas-alpinestars-tech-5-negro-gris-amarillo-fluor-alp20150151055.jpg",
-  "mid": "alpinestars-tech-5-negro-gris-amarillo-fluor-botas"
- },
- {
   "id": "albabike:botas-alpinestars-smx-6-v3-negro-plata-rojo-ALP2223025199-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/botas-alpinestars-smx-6-v3-negro-plata-rojo-ALP2223025199-p.html",
@@ -9293,6 +9280,19 @@
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/calcetines-alpinestars-mx-pro-negro-gris-rojo-alp47015241215.jpg",
   "mid": "alpinestars-mx-pro-negro-gris-rojo-botas"
+ },
+ {
+  "id": "albabike:botas-alpinestars-tech-3-gris-oscuro-gris-claro-negro-ALP20130189069-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/botas-alpinestars-tech-3-gris-oscuro-gris-claro-negro-ALP20130189069-p.html",
+  "t": "Alpinestars TECH 3 GRIS OSCURO / GRIS CLARO / NEGRO",
+  "mk": "Alpinestars",
+  "md": "TECH 3 GRIS OSCURO / GRIS CLARO / NEGRO",
+  "cat": "botas",
+  "p": 220,
+  "p0": 270,
+  "img": "https://b2b.albabike.com/images/productos/medium/botas-alpinestars-tech-3-gris-oscuro-gris-claro-negro-alp20130189069.jpg",
+  "mid": "alpinestars-tech-3-gris-oscuro-gris-claro-negro-botas"
  },
  {
   "id": "albabike:botas-alpinestars-smx-6-v3-negro-ALP222302510-p",
@@ -9358,19 +9358,6 @@
   "p0": 140,
   "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-alpinestars-sektor-negro-blanco-rojo-fluor-alp25155181231.jpg",
   "mid": "alpinestars-sektor-negro-blanco-rojo-fluor-botas"
- },
- {
-  "id": "albabike:botas-nino-alpinestars-tech-3s-youth-blanco-negro-rojo-ALP20140242030-p",
-  "src": "albabike",
-  "url": "https://albabike.com/motos/botas-nino-alpinestars-tech-3s-youth-blanco-negro-rojo-ALP20140242030-p.html",
-  "t": "Alpinestars TECH 3S YOUTH BLANCO / NEGRO / ROJO",
-  "mk": "Alpinestars",
-  "md": "TECH 3S YOUTH BLANCO / NEGRO / ROJO",
-  "cat": "botas",
-  "p": 180,
-  "p0": 220,
-  "img": "https://b2b.albabike.com/images/productos/medium/botas-nino-alpinestars-tech-3s-youth-blanco-negro-rojo-alp20140242030.jpg",
-  "mid": "alpinestars-tech-3s-youth-blanco-negro-rojo-botas"
  },
  {
   "id": "albabike:botas-alpinestars-tech-5-negro-gris-oscuro-blanco-ALP2015015102-p",
@@ -9516,6 +9503,19 @@
   "mid": "alpinestars-tech-3-negro-botas"
  },
  {
+  "id": "albabike:botas-nino-alpinestars-tech-3s-youth-blanco-negro-rojo-ALP20140242030-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/botas-nino-alpinestars-tech-3s-youth-blanco-negro-rojo-ALP20140242030-p.html",
+  "t": "Alpinestars TECH 3S YOUTH BLANCO / NEGRO / ROJO",
+  "mk": "Alpinestars",
+  "md": "TECH 3S YOUTH BLANCO / NEGRO / ROJO",
+  "cat": "botas",
+  "p": 180,
+  "p0": 220,
+  "img": "https://b2b.albabike.com/images/productos/medium/botas-nino-alpinestars-tech-3s-youth-blanco-negro-rojo-alp20140242030.jpg",
+  "mid": "alpinestars-tech-3s-youth-blanco-negro-rojo-botas"
+ },
+ {
   "id": "albabike:botas-alpinestars-tech-5-negro-ALP201501510-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/botas-alpinestars-tech-5-negro-ALP201501510-p.html",
@@ -9581,17 +9581,17 @@
   "mid": "ls2-torrent-wp-gris-claro-botas"
  },
  {
-  "id": "albabike:zapatillas-ls2-lotus-man-azul-RPLS271160T0126-p",
+  "id": "albabike:zapatillas-ls2-lotus-azul-RPLS271160T0126-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/zapatillas-ls2-lotus-man-azul-RPLS271160T0126-p.html",
-  "t": "LS2 LOTUS MAN AZUL",
+  "url": "https://albabike.com/motos/zapatillas-ls2-lotus-azul-RPLS271160T0126-p.html",
+  "t": "LS2 LOTUS AZUL",
   "mk": "LS2",
-  "md": "LOTUS MAN AZUL",
+  "md": "LOTUS AZUL",
   "cat": "botas",
   "p": 149,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-ls2-lotus-man-azul-rpls271160t0126.jpg",
-  "mid": "ls2-lotus-man-azul-botas"
+  "mid": "ls2-lotus-azul-botas"
  },
  {
   "id": "albabike:zapatillas-ls2-garra-negro-amarillo-RPLS271030T0154-p",
@@ -9620,17 +9620,17 @@
   "mid": "ls2-garra-wp-negro-amarillo-botas"
  },
  {
-  "id": "albabike:zapatillas-mujerls2-lotus-lady-rosa-RPLS271160T0046-p",
+  "id": "albabike:zapatillas-mujer-ls2-lotus-lady-rosa-RPLS271160T0046-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/zapatillas-mujerls2-lotus-lady-rosa-RPLS271160T0046-p.html",
-  "t": "Albabike LOTUS LADY ROSA",
-  "mk": "Albabike",
+  "url": "https://albabike.com/motos/zapatillas-mujer-ls2-lotus-lady-rosa-RPLS271160T0046-p.html",
+  "t": "LS2 LOTUS LADY ROSA",
+  "mk": "LS2",
   "md": "LOTUS LADY ROSA",
   "cat": "botas",
   "p": 149,
   "p0": null,
   "img": "https://b2b.albabike.com/images/productos/medium/zapatillas-mujerls2-lotus-lady-rosa-rpls271160t0046.jpg",
-  "mid": "albabike-lotus-lady-rosa-botas"
+  "mid": "ls2-lotus-lady-rosa-botas"
  },
  {
   "id": "albabike:botas-ls2-goby-wp-negro-amarillo-RPLS271010T1154-p",
@@ -9776,17 +9776,17 @@
   "mid": "rev-it-boundless-h2o-negro-botas"
  },
  {
-  "id": "albabike:botas-revit-derecho-h2o-black-sand-REVFBR1211760-p",
+  "id": "albabike:botas-revit-derecho-h2o-negro-arena-REVFBR1211760-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/botas-revit-derecho-h2o-black-sand-REVFBR1211760-p.html",
-  "t": "Rev'it DERECHO H2O BLACK-SAND",
+  "url": "https://albabike.com/motos/botas-revit-derecho-h2o-negro-arena-REVFBR1211760-p.html",
+  "t": "Rev'it DERECHO H2O NEGRO / ARENA",
   "mk": "Rev'it",
-  "md": "DERECHO H2O BLACK-SAND",
+  "md": "DERECHO H2O NEGRO / ARENA",
   "cat": "botas",
   "p": 270,
   "p0": 320,
   "img": "https://b2b.albabike.com/images/productos/medium/botas-revit-derecho-h2o-black-sand-revfbr1211760.jpg",
-  "mid": "rev-it-derecho-h2o-black-sand-botas"
+  "mid": "rev-it-derecho-h2o-negro-arena-botas"
  },
  {
   "id": "albabike:botas-mujer-revit-quest-negro-REVFBR0400010-p",
@@ -9880,17 +9880,17 @@
   "mid": "rev-it-g-force-2-h2o-negro-rojo-fluor-botas"
  },
  {
-  "id": "albabike:botas-revit-derecho-h2o-black-REVFBR1211010-p",
+  "id": "albabike:botas-revit-derecho-h2o-negro-REVFBR1211010-p",
   "src": "albabike",
-  "url": "https://albabike.com/motos/botas-revit-derecho-h2o-black-REVFBR1211010-p.html",
-  "t": "Rev'it DERECHO H2O BLACK",
+  "url": "https://albabike.com/motos/botas-revit-derecho-h2o-negro-REVFBR1211010-p.html",
+  "t": "Rev'it DERECHO H2O NEGRO",
   "mk": "Rev'it",
-  "md": "DERECHO H2O BLACK",
+  "md": "DERECHO H2O NEGRO",
   "cat": "botas",
   "p": 270,
   "p0": 320,
   "img": "https://b2b.albabike.com/images/productos/medium/botas-revit-derecho-h2o-black-revfbr1211010.jpg",
-  "mid": "rev-it-derecho-h2o-black-botas"
+  "mid": "rev-it-derecho-h2o-negro-botas"
  },
  {
   "id": "albabike:calcetines-revit-andes-gris-claro-rojo-REVFAR0773620-p",
