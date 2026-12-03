@@ -187,6 +187,7 @@
 "752s": "752 S",
 "bkx125": "BKX 125",
 "bkx125s": "BKX 125 S",
+"bkx300": "BKX 300",
 "bn125": "BN 125",
 "bn302": "BN 302",
 "imperiale": "Imperiale",
@@ -1334,6 +1335,7 @@
 "e300se": "E 300 SE"
 },
 "Sherco": {
+"125sefactory": "125 SE Factory",
 "250seffactory": "250 SEF Factory",
 "300sefr": "300 SEF R",
 "500seffactory": "500 SEF Factory",
