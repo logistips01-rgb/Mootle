@@ -16,6 +16,7 @@
 "mana850": "Mana 850",
 "pegaso650": "Pegaso 650",
 "pegaso650ie": "Pegaso 650 IE",
+"pegaso650trail": "Pegaso 650 Trail",
 "rs125": "RS 125",
 "rs125replica": "RS 125 Replica",
 "rs457": "RS 457",
@@ -350,6 +351,7 @@
 "stradamax": "Strada MAX"
 },
 "Ecooter": {
+"e2r40": "E2 R40",
 "e3eviball": "E3 E Viball"
 },
 "Efun": {
@@ -511,6 +513,7 @@
 "cb300r": "CB 300 R",
 "cb450": "CB 450",
 "cb450dx": "CB 450 DX",
+"cb500": "CB 500",
 "cb500f": "CB 500 F",
 "cb500hornet": "CB 500 Hornet",
 "cb500x": "CB 500 X",
@@ -1344,6 +1347,9 @@
 "Stark Future": {
 "varg": "Varg"
 },
+"Sunra": {
+"mikusuper": "Miku Super"
+},
 "Super Soco": {
 "tcmax": "TC MAX"
 },
@@ -1547,6 +1553,7 @@
 "pk125xl": "PK 125 XL",
 "pk75elestar": "PK 75 Elestar",
 "pk75primavera": "PK 75 Primavera",
+"pk75s": "PK 75 S",
 "pk75xl": "PK 75 XL",
 "primavera": "Primavera",
 "primavera125": "Primavera 125",
@@ -1751,6 +1758,7 @@
 },
 "Zero": {
 "dsrblackforest": "DSR Black Forest",
+"dszf": "DS ZF",
 "fxzf": "FX ZF"
 },
 "Zitmuv": {
