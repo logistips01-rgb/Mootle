@@ -108,6 +108,7 @@
 "m1000r": "M 1000 R",
 "m1000rr": "M 1000 RR",
 "m1000xr": "M 1000 XR",
+"r100gs": "R 100 GS",
 "r100s": "R 100 S",
 "r1100gs": "R 1100 GS",
 "r1100r": "R 1100 R",
@@ -416,6 +417,7 @@
 "dynasuperglide35aniversary": "Dyna Super Glide 35 Aniversary",
 "dynasuperglidecustom": "Dyna Super Glide Custom",
 "dynasuperglidesport": "Dyna Super Glide Sport",
+"dynaswitchback": "Dyna Switchback",
 "electracvoscreamineagle": "Electra CVO Screamin Eagle",
 "electraglidestandard": "Electra Glide Standard",
 "fatbob": "FAT BOB",
@@ -892,6 +894,7 @@
 "rkv125": "RKV 125",
 "sixties300": "Sixties 300",
 "superlight125": "Superlight 125",
+"tx125": "TX 125",
 "tx125s": "TX 125 S",
 "v302c": "V 302 C",
 "vcruise125": "V Cruise 125",
@@ -1523,7 +1526,8 @@
 "tracker400": "Tracker 400",
 "trident660": "Trident 660",
 "trident800": "Trident 800",
-"trophy1200": "Trophy 1200"
+"trophy1200": "Trophy 1200",
+"trophyse": "Trophy SE"
 },
 "UM": {
 "dsradventure": "DSR Adventure",
