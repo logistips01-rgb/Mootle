@@ -87,7 +87,6 @@
   <url><loc>https://mootle.es/equipacion/130r-kure-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/130r-miura-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/130r-outrush-r-p-j-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/130r-saku-p-j-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/130r-showa-p-j-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/130r-tamura-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/acerbis-airstrike-c-casco.html</loc></url>
@@ -231,6 +230,7 @@
   <url><loc>https://mootle.es/equipacion/agv-accesorios-gt3-2-tinted-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-accesorios-gt4-1-clear-k5-s-xs-s-ms-k1-s-xs-s-m-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-accesorios-gt4-2-clear-k5-s-ml-l-xl-xxl-k1-s-l-xl-xxl-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/agv-accesorios-gt4-gt7-dks255-clear-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-accesorios-gt5-dks287-clear-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-accesorios-gt6-1-dks461-gt6-2-dks462-clear-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-accesorios-gt6-1-k3-mplk-80-xs-s-m-l-casco.html</loc></url>
@@ -260,7 +260,7 @@
   <url><loc>https://mootle.es/equipacion/agv-irides-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-irides-materia-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-irides-profondo-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/agv-irides-zurigo-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/agv-irides-zagabria-gunmetal-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k1-s-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k1-s-fastlap-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k1-s-legacy-casco.html</loc></url>
@@ -269,9 +269,9 @@
   <url><loc>https://mootle.es/equipacion/agv-k1-s-rossi-soleluna-2017-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k1-s-rossi-soleluna-2018-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k1-s-speedtrap-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/agv-k1-s-tag-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k3-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k3-mplk-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/agv-k3-mplk-competizione-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k3-mplk-rivia-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k5-asphalt-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k5-astralix-casco.html</loc></url>
@@ -279,13 +279,13 @@
   <url><loc>https://mootle.es/equipacion/agv-k5-jet-evo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k5-jet-evo-stelvio-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k5-polare-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/agv-k5-viverna-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k5-zenithar-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k6-s-braven-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k6-s-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k6-s-erazer-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k6-s-karve-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k6-s-salom-tribute-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/agv-k6-s-sic58-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k6-s-timewarp-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k7-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/agv-k7-damascus-casco.html</loc></url>
@@ -356,7 +356,6 @@
   <url><loc>https://mootle.es/equipacion/airoh-connor-titan-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-gp-800-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-gp-800-fim-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/airoh-h-21-arrow-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-helyos-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-helyos-color-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-kombakt-casco.html</loc></url>
@@ -388,12 +387,14 @@
   <url><loc>https://mootle.es/equipacion/airoh-twist-3-amazonia-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-twist-3-dynasty-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-twist-3-fancy-2026-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/airoh-twist-3-hustle-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-twist-3-rainbow-motocross-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-twist-3-shard-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-twist-3-toxic-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-valor-army-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-valor-replica-zanetti-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-valor-wings-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/airoh-wraaap-6days-italy-2025-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-wraaap-conquer-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-wraaap-music-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/airoh-wraaap-paint-2024-casco.html</loc></url>
@@ -456,6 +457,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-arenis-gore-tex-almond-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-arenis-gore-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-ast-air-v2-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-ast-v3-air-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-atem-v5-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-ava-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-axton-off-chaqueta.html</loc></url>
@@ -494,7 +496,6 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-chrome-asphalt-gum-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-chrome-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-chrome-cool-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-chrome-ignition-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-chrome-lady-asphalt-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-chrome-lady-off-burgundy-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-chrome-v2-almond-guantes.html</loc></url>
@@ -553,6 +554,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-faster-4-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-faster-4-dark-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-faster-4-drystar-cool-botas.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-faster-4-drystar-night-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-faster-4-drystar-rio-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-faster-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-faster-v3-airflow-chaqueta.html</loc></url>
@@ -611,7 +613,6 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-harok-pro-drystar-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-harok-pro-drystar-walnut-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-harok-v2-drystar-aluminum-walnut-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-harok-v2-drystar-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-hill-waterproof-air-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-honda-copper-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-honda-smx-z-drystar-guantes.html</loc></url>
@@ -664,6 +665,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-meta-xr-v2-dark-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-missile-v2-ignition-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-missile-v3-airflow-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-missile-v3-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-missile-v3-ignition-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-missile-v3-ignition-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-mm93-austin-botas.html</loc></url>
@@ -704,7 +706,6 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-origin-drystar-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-para-mujer-alpinestars-tourer-w-7-v2-drystar-negros-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-precedent-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-pro-dura-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-racer-air-amber-marino-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-racer-air-lone-camo-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-racer-amber-pantalon.html</loc></url>
@@ -758,13 +759,11 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-falcon-junior-2027-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-falcon-junior-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-force-2026-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-heat-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-radium-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-radium-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-youth-2025-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-youth-deegan-2025-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-youth-fray-2025-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-s-m3-youth-radium-2025-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m5-action-2-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m5-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m5-corp-2024-casco.html</loc></url>
@@ -775,6 +774,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m5-sail-diva-enamel-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m5-sail-enamel-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-m7-deed-2026-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-s-m7-fuse-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-max-drystar-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-s-mx-plus-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-sektor-botas.html</loc></url>
@@ -839,6 +839,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-sp-xz-wp-negros-negros-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-sp-xz-wp-negros-y-rojos-fluorescentes-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-speeder-windbreaker-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-speedflight-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-speedflight-street-gun-metal-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-speedforce-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-speedforce-xr-botas.html</loc></url>
@@ -850,6 +851,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-st-1-wp-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-st-1-wp-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-st-2-air-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-st-2-air-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-st-7-2l-gore-tex-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-st-7-2l-gore-tex-deep-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-st-7-2l-gore-tex-gobi-chaqueta.html</loc></url>
@@ -879,13 +881,10 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-c-1-air-marino-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-c-1-air-maron-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-c-1-v2-gore-windstopper-lady-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-stella-chrome-drystar-lady-diva-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-chrome-sport-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-chrome-v2-sport-lady-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-stella-copper-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-cr-x-drystar-lady-diva-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-cr-x-drystar-lady-mid-diva-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-stella-cr-x-drystar-lady-plum-teal-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-deauville-drystar-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-dusk-lady-diva-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-eloise-v2-air-lady-chaqueta.html</loc></url>
@@ -918,6 +917,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-smx-1-r-v2-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-smx-2-air-carbon-v2-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-smx-6-v3-drystar-botas.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-stella-smx-6-v3-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-smx-6-v3-lady-diva-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-smx-air-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-sp-8-v3-lady-diva-guantes.html</loc></url>
@@ -934,6 +934,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-stated-podium-lady-light-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-t-dyno-air-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-t-dyno-air-lady-light-ecru-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-stella-t-dyno-wr-lady-ecru-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-t-gp-plus-r-v3-air-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-t-gp-plus-r-v3-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-stella-t-gp-plus-r-v4-airflow-lady-chaqueta.html</loc></url>
@@ -977,14 +978,13 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-syncro-v2-drystar-medio-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-burstun-drystar-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-burstun-drystar-storm-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-t-dyno-air-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-dyno-wr-ecru-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-gp-air-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-t-gp-plus-r-v3-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-gp-plus-r-v4-airflow-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-gp-plus-r-v4-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-gp-r-v3-drystar-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-jaws-v4-wp-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-t-jaws-v4-wp-dark-blithe-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-sp-1-v2-waterpoof-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-sp-1-v2-waterproof-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-t-sp-r-drystar-pantalon.html</loc></url>
@@ -1012,10 +1012,8 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-3-enduro-waterproof-2024-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-3s-junior-2024-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-3s-kids-2024-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-tech-3s-kids-enamel-2024-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-3s-youth-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-5-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-tech-5-dark-alpine-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-5-dark-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-5-fluorescent-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-7-2025-botas.html</loc></url>
@@ -1034,6 +1032,7 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-7s-junior-rainbow-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-t-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tech-t-oiled-botas.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/alpinestars-techdura-falcon-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-techdura-falcon-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-techdura-fire-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-techdura-guantes.html</loc></url>
@@ -1078,7 +1077,6 @@
   <url><loc>https://mootle.es/equipacion/alpinestars-trajes-stella-gp-r7-2pc-leather-lady-mono.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-trajes-stella-missile-v2-lady-professional-diva-slate-mono.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-trajes-yamaha-gp-r7-1pc-mono.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/alpinestars-troop-air-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-troop-air-pro-ash-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-tson-s-m3-junior-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/alpinestars-unite-chaqueta.html</loc></url>
@@ -1532,6 +1530,7 @@
   <url><loc>https://mootle.es/equipacion/bering-axel-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-bakundu-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-bario-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/bering-barstow-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-breeze-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-breeze-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-breva-guantes.html</loc></url>
@@ -1543,13 +1542,11 @@
   <url><loc>https://mootle.es/equipacion/bering-davis-queen-size-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-dundy-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-dundy-lady-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/bering-elite-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-er-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-fletcher-evo-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-fletcher-evo-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-freeway-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-halifax-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/bering-halifax-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-hoodiz-vented-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-indy-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-indy-lady-botas.html</loc></url>
@@ -1562,7 +1559,6 @@
   <url><loc>https://mootle.es/equipacion/bering-profil-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-punch-gtx-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-radial-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/bering-raid-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-raid-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-rosita-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/bering-rotor-lady-chaqueta.html</loc></url>
@@ -1593,6 +1589,7 @@
   <url><loc>https://mootle.es/equipacion/booster-easy-2-wp-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-180-tech-ii-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-180-tech-r-22-06-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/by-city-180tech-ii-shiny-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-70s-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-90-degrees-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-accesorios-00000096-casco.html</loc></url>
@@ -1620,6 +1617,7 @@
   <url><loc>https://mootle.es/equipacion/by-city-iceland-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-iceland-lady-camo-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-kansas-lady-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/by-city-kidcycle-junior-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-le-mans-ii-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-lining-ii-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-lining-ii-lady-chaqueta.html</loc></url>
@@ -1648,7 +1646,7 @@
   <url><loc>https://mootle.es/equipacion/by-city-r-kangaroo-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-rider-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-rider-junior-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/by-city-roadster-carbon-ii-se-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/by-city-roadster-ii-r-22-06-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-roadster-ii-r22-06-aqua-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-roadster-ii-se-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/by-city-roadster-iii-aqua-casco.html</loc></url>
@@ -1769,6 +1767,7 @@
   <url><loc>https://mootle.es/equipacion/dainese-4-stroke-2-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-after-ride-insulated-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-air-fast-tex-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/dainese-air-frame-3-lady-light-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-air-frame-3-tex-army-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-air-frame-3-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-air-frame-3-tex-lady-chaqueta.html</loc></url>
@@ -1796,20 +1795,20 @@
   <url><loc>https://mootle.es/equipacion/dainese-carve-master-3-gore-tex-ebony-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-carve-master-3-gore-tex-lady-ebony-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-carve-master-3-gore-tex-lady-ebony-pantalon.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/dainese-carve-master-3-gore-tex-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-carve-master-4-gore-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-carve-master-4-gore-tex-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-centrale-absoluteshell-pro-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-cherokee-tex-pantalon.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/dainese-corso-absoluteshell-pro-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-daemon-x-safety-melange-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-delta-3-estiva-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-delta-3-lady-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-delta-4-lady-pantalon.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/dainese-delta-4-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-desert-tex-ebony-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-desert-tex-lady-ebony-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-drake-2-air-tex-lady-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-drake-2-air-tex-pantalon.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/dainese-drake-2-super-air-tex-lady-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-drake-super-air-tex-lady-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-druid-4-charcoal-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-druid-4-guantes.html</loc></url>
@@ -1864,7 +1863,9 @@
   <url><loc>https://mootle.es/equipacion/dainese-mangen-absoluteshell-pro-lady-ebony-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-marvila-tex-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-mayfair-d-dry-grape-leaf-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/dainese-merak-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-metractive-air-botas.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/dainese-metractive-air-grape-leaf-natural-rubber-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-metractive-d-wp-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-metractive-d-wp-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-metractive-d-wp-natural-rubber-botas.html</loc></url>
@@ -1908,6 +1909,7 @@
   <url><loc>https://mootle.es/equipacion/dainese-speed-master-d-dry-ebony-ebony-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-splugen-3l-d-dry-iron-gate-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-splugen-3l-d-dry-vapor-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/dainese-sport-master-gore-tex-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-springbok-3l-absoluteshell-iron-gate-iron-gate-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-springbok-3l-absoluteshell-iron-gate-iron-gate-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-springbok-3l-absoluteshell-tarmac-chaqueta.html</loc></url>
@@ -1949,6 +1951,7 @@
   <url><loc>https://mootle.es/equipacion/dainese-tempest-4-d-dry-raven-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-teyde-gore-tex-army-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-teyde-gore-tex-iron-gate-guantes.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/dainese-torino-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-torino-lady-apple-butter-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-torino-para-mujer-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-torque-4-air-botas.html</loc></url>
@@ -1972,11 +1975,9 @@
   <url><loc>https://mootle.es/equipacion/dainese-trajes-misano-3-professional-estiva-d-air-lady-mono.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-trajes-misano-3-professional-estiva-d-air-mono.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-trajes-mugello-3-professional-estiva-d-air-mono.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/dainese-trento-d-dry-thermal-grape-leaf-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-trento-d-dry-thermal-lady-ocean-depths-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-unruly-ergo-tek-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-unruly-ergo-tek-lady-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/dainese-vector-d-dry-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-veloce-d-dry-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-ventar-air-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/dainese-vintedge-air-chaqueta.html</loc></url>
@@ -2148,12 +2149,14 @@
   <url><loc>https://mootle.es/equipacion/fox-ranger-off-road-softshell-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-recon-gore-tex-adv-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-2024-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/fox-v1-abyss-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-ash-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-collect-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-collect-junior-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-diffuse-special-edition-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-frame-2027-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-junior-2024-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/fox-v1-kairos-junior-turquoise-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-kairos-tanger-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-lean-2025-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/fox-v1-lean-fluorescent-2025-casco.html</loc></url>
@@ -2218,7 +2221,6 @@
   <url><loc>https://mootle.es/equipacion/gaerne-g-rx-gore-tex-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/gaerne-g-stone-gore-tex-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/gaerne-g-voyager-aquatech-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/gaerne-g-x1-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/gaerne-g-xenon-gore-tex-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/gaerne-g-zion-air-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/gaerne-g-zion-gore-tex-botas.html</loc></url>
@@ -2308,8 +2310,8 @@
   <url><loc>https://mootle.es/equipacion/givi-x27-sector-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/givi-x29-n900-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/givi-x30-b910-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/givi-x30-pulsar-puby-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/givi-x30-pulsar-putp-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/givi-x31-fiber-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/givi-x31-impact-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/givi-x31fiber-t54-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/givi-x31impact-brilloazul-metalizadoazulrojo-t54-casco.html</loc></url>
@@ -2419,12 +2421,10 @@
   <url><loc>https://mootle.es/equipacion/hjc-accesorios-xd-16-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-accesorios-xd-16-dark-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-accesorios-xd-16-dks295-clear-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/hjc-c-70-semi-flat-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-c10-aspa-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-c10-blade-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-c10-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-c10-cric-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/hjc-c10-diablo-mask-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-c10-elie-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-c10-epik-mc-8-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-c10-epik-mc-9sf-casco.html</loc></url>
@@ -2546,6 +2546,7 @@
   <url><loc>https://mootle.es/equipacion/hjc-i20-batol-motocicleta-abierto-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i20-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i20n-metal-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/hjc-i20n-semi-flat-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i20n-thorn-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i20n-uni-blanc-perle-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i20n-uni-n-casco.html</loc></url>
@@ -2560,6 +2561,7 @@
   <url><loc>https://mootle.es/equipacion/hjc-i40n-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i40n-linia-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i40n-pyle-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/hjc-i40n-velu-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i40n-vision-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i41-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-i41-maia-casco.html</loc></url>
@@ -2690,7 +2692,6 @@
   <url><loc>https://mootle.es/equipacion/hjc-v31-firo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-v31-flame-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-v31-nova-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/hjc-v31-semi-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-v60-flame-integrales-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-v60-integrales-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/hjc-v60-integrales-deep-casco.html</loc></url>
@@ -2723,6 +2724,7 @@
   <url><loc>https://mootle.es/equipacion/icon-airflite-dark-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/icon-airflite-space-force-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/icon-airform-kryola-kreep-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/icon-ultraflite-rizz-rizz-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/icon-variant-pro-bug-chucker-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-alex-hombre-moto-vaquero-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-alex-hombre-vaquero-montar-lavado-pantalon.html</loc></url>
@@ -2741,6 +2743,7 @@
   <url><loc>https://mootle.es/equipacion/ixon-bull-2-wp-mujer-calzado-montar-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-bull-2-wp-ultra-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-bull-2-wp-ultra-de-hombre-anthracita-botas.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/ixon-burning-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-compact-lady-impermeable-pant-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-cordolo-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-demoniak-chaqueta.html</loc></url>
@@ -2795,6 +2798,7 @@
   <url><loc>https://mootle.es/equipacion/ixon-midgard-air-c-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-midgard-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-midgard-lady-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/ixon-midgard-wp-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-mig-2-airflow-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-mig-2-airflow-hombre-roadster-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-mig-2-airflow-hombre-roadster-moto-guantes.html</loc></url>
@@ -2860,6 +2864,7 @@
   <url><loc>https://mootle.es/equipacion/ixon-pro-royal-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-pro-russel-2-de-hombre-invierno-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-pro-russel-2-lady-guantes.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/ixon-prodigy-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-prodigy-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-rise-air-2-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-rs-nizo-air-guantes.html</loc></url>
@@ -2882,7 +2887,9 @@
   <url><loc>https://mootle.es/equipacion/ixon-siwa-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-snake-wp-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-square-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/ixon-striker-2-air-wp-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-striker-2-air-wp-lady-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/ixon-striker-2-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-striker-2-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-striker-2-lady-lavander-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ixon-striker-air-junior-chaqueta.html</loc></url>
@@ -2944,7 +2951,6 @@
   <url><loc>https://mootle.es/equipacion/klim-altitude-lady-stealth-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-artemis-lady-asphalt-ember-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-artemis-lady-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/klim-artemis-lady-hi-vi-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-artemis-lady-monument-wintermint-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-artemis-lady-rifle-oil-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-avalon-lady-monument-cool-chaqueta.html</loc></url>
@@ -2976,7 +2982,6 @@
   <url><loc>https://mootle.es/equipacion/klim-carlsbad-asphalt-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-carlsbad-asphalt-ember-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-carlsbad-asphalt-strike-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/klim-carlsbad-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-carlsbad-cool-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-carlsbad-oil-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-carlsbad-stealth-chaqueta.html</loc></url>
@@ -2992,7 +2997,6 @@
   <url><loc>https://mootle.es/equipacion/klim-induction-pro-high-rise-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-induction-pro-stealth-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-induction-stealth-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/klim-kodiak-asphalt-hi-vi-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-kodiak-asphalt-high-rise-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-kodiak-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-kodiak-cool-chaqueta.html</loc></url>
@@ -3064,10 +3068,12 @@
   <url><loc>https://mootle.es/equipacion/kyt-r2r-max-version-foggia-mugello-2022-replica-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-r2r-max-version-masia-2022-replica-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-r2r-straight-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/kyt-replica-max-fernandez-2025-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-skyhawk-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/kyt-tt-r-evo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-tt-r-evo-leopard-replica-aragon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-tt-r-evo-leopard-replica-tricolore-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/kyt-tt-r-evo-masia-replica-winter-test-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/kyt-tt-revo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-tt-revo-flux-e06-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-tt-revo-leopard-replica-tricolore-e06-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kyt-tt-revo-magnet-casco.html</loc></url>
@@ -3133,6 +3139,7 @@
   <url><loc>https://mootle.es/equipacion/leatt-5-5-flexlock-teal-2026-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/leatt-6-5-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/leatt-accesorios-adv-8-5-9-5-clear-88-vlt-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/leatt-adv-7-5-2027-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/leatt-adv-7-5-bronze-2027-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/leatt-adv-dritour-7-5-royal-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/leatt-adv-flowtour-5-5-iron-chaqueta.html</loc></url>
@@ -3328,6 +3335,7 @@
   <url><loc>https://mootle.es/equipacion/ls2-ff901-advant-x-de-modular-marino-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff901-advant-x-nova-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff901-advant-x-nova-h-v-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/ls2-ff901-advant-x-spectrum-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff901-advant-x-ultra-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff901-advant-x-ultra-de-modular-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff901-advant-x-ultra-purpura-casco.html</loc></url>
@@ -3342,7 +3350,6 @@
   <url><loc>https://mootle.es/equipacion/ls2-ff908-strobe-ii-autox-h-v-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff908-strobe-ii-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff908-strobe-ii-code-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/ls2-ff908-strobe-ii-lux-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff908-strobe-ii-monza-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff910-advant-ii-astral-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-ff910-advant-ii-astral-ii-casco.html</loc></url>
@@ -3368,6 +3375,7 @@
   <url><loc>https://mootle.es/equipacion/ls2-metropolis-evo-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-mx437-fast-evo-heavy-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-mx437-fast-evo-ii-mini-crusher-h-v-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/ls2-mx437-fast-evo-ii-mini-starmaw-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-mx700-subverter-single-06-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-mx701-explorer-c-frontier-ii-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-mx701-explorer-c-trick-casco.html</loc></url>
@@ -3414,7 +3422,6 @@
   <url><loc>https://mootle.es/equipacion/ls2-of603-infinity-ii-carbon-urus-h-v-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-of603-infinity-ii-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-of603-infinity-ii-focus-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/ls2-of603-infinity-ii-focus-h-v-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-of603-infinity-ii-lotus-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-of603-infinity-ii-veyron-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ls2-of606-drifter-casco.html</loc></url>
@@ -3608,7 +3615,6 @@
   <url><loc>https://mootle.es/equipacion/macna-thunder-moto-cuero-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/macna-tigo-evo-rtx-hombres-moto-impermeable-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/macna-tigo-rtx-evo-mujeres-moto-impermeable-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/macna-trajes-tronniq-2pc-mono.html</loc></url>
   <url><loc>https://mootle.es/equipacion/macna-trivor-moto-cuero-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/macna-trivor-senoras-moto-cuero-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/macna-tyrian-rtx-hombres-moto-impermeable-guantes.html</loc></url>
@@ -3633,8 +3639,6 @@
   <url><loc>https://mootle.es/equipacion/merchandising-alwaysgas-racing-sudadera-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/momo-fgtr-classic-candy-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/momo-fgtr-classic-candy-lake-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/momo-fgtr-classic-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/momo-fgtr-evo-avio-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/momo-fgtr-evo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/momo-fgtr-evo-cherry-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/montesa-zapatillas-deportivas-classic-sw-gear-botas.html</loc></url>
@@ -3886,6 +3890,7 @@
   <url><loc>https://mootle.es/equipacion/nexx-y-100r-cartoon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nexx-y-100r-fade-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nexx-y-100r-fullblack-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/nexx-y-100r-nipon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nexx-y-100r-nipon-premium-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nexx-y-100r-subsonic-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nexx-y-traveler-quest-casco.html</loc></url>
@@ -3952,11 +3957,12 @@
   <url><loc>https://mootle.es/equipacion/nolan-n120-1-lineo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n120-1-mivedi-329-modular-impulso-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n120-1-omocromo-345-modular-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/nolan-n120-1-onirico-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n120-1-verniciatura-speciale-342-modular-sabbia-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n120-1-verniciatura-speciale-343-modular-ocra-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n120-1-verniciatura-speciale-344-modular-viscerale-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/nolan-n120-1-verniciatura-speciale-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n20-2-classico-metal-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/nolan-n20-2-classico-nobile-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n21-06-classico-302-cara-abierta-moto-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n21-06-classico-307-cara-abierta-moto-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n21-06-classico-309-cara-abierta-moto-casco.html</loc></url>
@@ -4006,7 +4012,6 @@
   <url><loc>https://mootle.es/equipacion/nolan-n60-6-piega-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n60-6-ritual-flat-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n60-6-sport-aureo-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/nolan-n60-6-sport-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n60-6-sport-chicane-multicolor-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n60-6-sport-chicane-violet-multicolor-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-n60-6-sport-corsa-casco.html</loc></url>
@@ -4112,6 +4117,7 @@
   <url><loc>https://mootle.es/equipacion/nolan-x-903-ultra-carbon-verniciatura-speciale-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-x-903-ultra-carbon-verniciatura-speciale-carbon-deep-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-x-904-ultra-carbon-emblema-carbon-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/nolan-x-904-ultra-carbon-puro-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-x-904-ultra-carbon-quin-triplonero-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nolan-x-904-ultra-carbon-sfida-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nos-accesorios-ns020100ch-transparent-casco.html</loc></url>
@@ -4155,6 +4161,7 @@
   <url><loc>https://mootle.es/equipacion/nzi-combi-3-duo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nzi-combi-3-duo-daily-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nzi-combi-3-duo-metric-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/nzi-combi-3-duo-orbe-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nzi-combi-3-duo-orbe-turquoise-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nzi-fastback-duo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/nzi-fastback-duo-shadow-casco.html</loc></url>
@@ -4208,6 +4215,7 @@
   <url><loc>https://mootle.es/equipacion/premier-city-fly-evo-fa8-abierto-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/premier-city-fly-evo-u8-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/premier-classic-btr-12-bm-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/premier-classic-pinup-8-bm-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/premier-classic-star-9-bm-moto-estilo-vintage-cara-abiertajet-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/premier-classic-u9-bm-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/premier-commander-casco.html</loc></url>
@@ -4459,11 +4467,11 @@
   <url><loc>https://mootle.es/equipacion/revit-arrow-2-air-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-arrow-2-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-arrow-2-h2o-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-arrow-2-h2o-dark-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-arrow-2-h2o-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-arrow-2-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-athos-3-air-chaleco-reflectante-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-atwater-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/revit-atwater-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-automate-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-automate-light-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-barrier-2-h2o-chaqueta.html</loc></url>
@@ -4484,6 +4492,7 @@
   <url><loc>https://mootle.es/equipacion/revit-cayenne-2-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-chevak-2-gtx-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-chevak-2-gtx-lady-guantes.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/revit-chevron-3-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-coast-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-combustion-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-component-3-h2o-chaqueta.html</loc></url>
@@ -4492,7 +4501,6 @@
   <url><loc>https://mootle.es/equipacion/revit-contrast-gtx-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-control-air-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-control-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-control-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-control-h2o-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-convergent-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-convergent-h2o-guantes.html</loc></url>
@@ -4554,10 +4562,8 @@
   <url><loc>https://mootle.es/equipacion/revit-gt-r-air-3-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-gtx-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-highcrest-h2o-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-highcrest-h2o-ladies-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-hokkaido-gtx-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-horizon-3-h2o-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-horizon-3-h2o-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-horizon-3-h2o-short-lady-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-horizon-3-h2o-short-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-hydra-3-h2o-guantes.html</loc></url>
@@ -4606,7 +4612,6 @@
   <url><loc>https://mootle.es/equipacion/revit-mission-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-monster-3-dark-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-montford-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-morgan-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-morocco-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-mosca-2-dark-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-mosca-2-guantes.html</loc></url>
@@ -4617,12 +4622,11 @@
   <url><loc>https://mootle.es/equipacion/revit-neptune-3-gore-tex-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-neptune-3-gore-tex-short-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-neptune-3-gtx-long-pantalon.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/revit-neptune-3-gtx-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-new-heights-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-new-heights-lady-aubergine-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-new-heights-lady-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-odyssey-h2o-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-offtrack-2-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-offtrack-2-h2o-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-offtrack-3-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-offtrack-3-h2o-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-offtrack-chaqueta.html</loc></url>
@@ -4634,7 +4638,6 @@
   <url><loc>https://mootle.es/equipacion/revit-payload-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-photon-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-pioneer-gtx-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-portland-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-poseidon-3-gore-tex-long-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-poseidon-3-gore-tex-short-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-poseidon-3-gtx-chaqueta.html</loc></url>
@@ -4713,13 +4716,11 @@
   <url><loc>https://mootle.es/equipacion/revit-valve-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-veloz-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-veloz-lady-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-venator-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-vertical-gtx-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-vertical-gtx-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-vision-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-volcano-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-voltiac-3-h2o-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/revit-voltiac-3-h2o-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-warp-2-h2o-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-xena-3-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/revit-xena-4-lady-chaqueta.html</loc></url>
@@ -4746,6 +4747,7 @@
   <url><loc>https://mootle.es/equipacion/rukka-argosaurus-2-0-gore-tex-gore-grip-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rukka-armagate-gore-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rukka-armagate-gtx-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/rukka-armageddo-r-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rukka-armarone-gore-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rukka-ceres-2-0-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rukka-comfo-r-chaqueta.html</loc></url>
@@ -4834,7 +4836,6 @@
   <url><loc>https://mootle.es/equipacion/scorpion-accesorios-kdf-32-dark-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-accesorios-kdf16-2-op-clear-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-accesorios-kdf18-1-clear-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/scorpion-accesorios-kdf18-1-mirrored-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-accesorios-kds-a-01-adf-9000-air-clear-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-accesorios-kds-a-01-adf-9000-air-mirror-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-accesorios-kds-f-01-casco.html</loc></url>
@@ -4849,7 +4850,6 @@
   <url><loc>https://mootle.es/equipacion/scorpion-adf-9000-air-feat-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-adf-9000-air-feat-sliver-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-adf-9000-air-patrol-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/scorpion-adf-9000-air-summit-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-adx-2-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-adx-2-kamps-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-adx-2-lewis-casco.html</loc></url>
@@ -4883,7 +4883,6 @@
   <url><loc>https://mootle.es/equipacion/scorpion-belfast-ii-vintage-premium-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-covert-fx-ameria-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-covert-fx-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/scorpion-covert-fx-cement-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-covert-fx-danko-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-covert-fx-skullz-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-exo-1500-air-apus-casco.html</loc></url>
@@ -4982,6 +4981,7 @@
   <url><loc>https://mootle.es/equipacion/scorpion-exo-gt-sp-air-metal-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-exo-gt-sp-air-noble-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-exo-gt-sp-air-tornado-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/scorpion-exo-gt-sp-air-touradven-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-exo-jnr-air-boum-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-exo-jnr-air-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/scorpion-exo-jnr-air-fun-casco.html</loc></url>
@@ -5075,6 +5075,7 @@
   <url><loc>https://mootle.es/equipacion/sena-outlander-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/sena-phantom-anc-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/sena-phantom-cam-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/sena-phantom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/sena-specter-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/seventy-degrees-sd-ba4-adventure-unisex-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/seventy-degrees-sd-ba5-adventure-unisex-botas.html</loc></url>
@@ -5294,7 +5295,6 @@
   <url><loc>https://mootle.es/equipacion/shark-d-skwal-3-fawn-violet-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-d-skwal-3-firstlap-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-d-skwal-3-inkrider-camaleon-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shark-d-skwal-3-inkrider-cameleon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-d-skwal-3-inkrider-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-d-skwal-3-mayfer-violet-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-d-skwal-3-reptaia-cameleon-casco.html</loc></url>
@@ -5318,8 +5318,6 @@
   <url><loc>https://mootle.es/equipacion/shark-oxo-rydger-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-oxo-sieve-cromado-y-motocicleta-modular-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-oxo-speed-tech-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shark-race-r-pro-aspy-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shark-race-r-pro-carbon-aspy-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-race-r-pro-gp-06-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-race-r-pro-gp-06-tld-cam-petersen-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-race-r-pro-gp-antracite-carbono-casco.html</loc></url>
@@ -5346,7 +5344,6 @@
   <url><loc>https://mootle.es/equipacion/shark-ridill-2-whizz-purpurina-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-rs-jet-blank-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-rs-jet-carbon-carbon-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shark-rs-jet-carbon-ikonik-chrom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-rs-jet-carbon-shaytan-violet-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-rs-jet-stride-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-sharl-skwal-icup-dark-shadow-casco.html</loc></url>
@@ -5368,6 +5365,7 @@
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-gang-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-hellcat-chrom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-jet-dark-shadow-edition-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/shark-skwal-i3-jet-dark-shadow-gun-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-jet-hellcat-chrom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-jet-hellcat-chrom-violet-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-jet-light-blur-casco.html</loc></url>
@@ -5388,7 +5386,6 @@
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-speed-fancy-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-speed-tech-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-venum-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shark-skwal-i3-vibetrack-chrom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-i3-vibetrack-cromado-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-jet-blank-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-skwal-jet-cup-dark-shadow-dual-casco.html</loc></url>
@@ -5422,14 +5419,12 @@
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-kultram-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-mekarium-carbon-chrom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-silicium-2-carbon-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-tld-flagstaff-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-zarco-track-racer-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-zarco-track-racer-carbon-chrom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-replikan-bcl-micr-cromo-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-rs-blank-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-rs-blank-sp-cupper-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-rs-byhron-chrom-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shark-spartan-rs-carbon-1-3-se-carbon-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-rs-carbon-raceblock-carbono-cromado-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-rs-carbon-replica-zarco-suzuka-carbono-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-rs-carbon-shawn-carbon-casco.html</loc></url>
@@ -5596,7 +5591,6 @@
   <url><loc>https://mootle.es/equipacion/shoei-nxr-2-capriccio-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shoei-nxr-2-capriccio-tc-10-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shoei-nxr-2-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/shoei-nxr-2-fortress-tc-6-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shoei-nxr-2-gleam-tc-5-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shoei-nxr-2-origami-2-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shoei-nxr-2-rx-78-02-gundam-casco.html</loc></url>
@@ -5781,6 +5775,7 @@
   <url><loc>https://mootle.es/equipacion/shot-rain-jacket-2-0-de-lluvia-2-0-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shot-rain-pants-2-0-de-lluvia-2-0-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shot-rain-suit-2-0-conjunto-de-lluvia-2-0-mono.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/shot-softshell-calm-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shot-softshell-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shot-softshell-lite-2-0-2023-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shot-softshell-lite-chaqueta.html</loc></url>
@@ -5873,7 +5868,6 @@
   <url><loc>https://mootle.es/equipacion/sidi-taurus-gtx-ochre-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/sidi-taurus-gtx-storm-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/sidi-vertigo-2-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/sidi-x-power-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/sidi-x-power-enduro-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/sidi-x-power-sc-2023-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/ska-p-1dg-jet-tour-race-grafite-satinato-casco.html</loc></url>
@@ -5941,9 +5935,7 @@
   <url><loc>https://mootle.es/equipacion/spidi-charme-2-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-clubber-dark-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-clubber-extreme-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/spidi-clubber-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-corsa-h2out-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/spidi-corsa-net-windout-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-corsa-net-windout-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-corsa-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-cts-1-guantes.html</loc></url>
@@ -5969,7 +5961,6 @@
   <url><loc>https://mootle.es/equipacion/spidi-g-warrior-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-g-warrior-tex-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-garage-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/spidi-genesis-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-grip-3-h2out-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-hard-track-3-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-hoodie-armor-evo-2-chaqueta.html</loc></url>
@@ -5980,7 +5971,6 @@
   <url><loc>https://mootle.es/equipacion/spidi-hoodie-warrior-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-hyper-v-pro-perforated-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-intersection-h2out-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/spidi-mack-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-malla-moto-mujer-super-net-evo-lady-bllack-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-master-2-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-master-2-lady-chaqueta.html</loc></url>
@@ -6001,7 +5991,6 @@
   <url><loc>https://mootle.es/equipacion/spidi-nk-6-h2out-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-nkd-h2out-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-nkd-leather-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/spidi-originals-enduro-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-originals-enduro-coffee-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-pentagon-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-power-carbon-guantes.html</loc></url>
@@ -6011,6 +6000,7 @@
   <url><loc>https://mootle.es/equipacion/spidi-progressive-tex-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-race-evo-h2out-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-race-one-guantes.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/spidi-race-warrior-2-h2out-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-race-warrior-2-net-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-race-warrior-2-net-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-race-warrior-2-net-lady-chaqueta.html</loc></url>
@@ -6028,7 +6018,6 @@
   <url><loc>https://mootle.es/equipacion/spidi-roar-wine-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-rock-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-rock-lady-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/spidi-rw-h2out-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-rw-h2out-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-sigma-h2out-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-sport-gt-guantes.html</loc></url>
@@ -6051,6 +6040,7 @@
   <url><loc>https://mootle.es/equipacion/spidi-tek-net-lady-provenza-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-terran-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-the-standard-h2out-dark-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/spidi-the-standard-h2out-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-thermal-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-tour-evo-2-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-tour-evo-2-lady-chaqueta.html</loc></url>
@@ -6075,7 +6065,6 @@
   <url><loc>https://mootle.es/equipacion/spidi-tx-1-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-tx-t-h2out-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-tx-t-h2out-lady-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/spidi-vent-pro-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-vintage-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-vintage-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-windout-shell-chaqueta.html</loc></url>
@@ -6147,7 +6136,6 @@
   <url><loc>https://mootle.es/equipacion/suomy-track-1-chieftain-multi-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/suomy-track-1-ninety-seven-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/suomy-track-1-ninety-seven-gun-metal-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/suomy-track-1-reaction-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/suomy-track-1-replica-bagnaia-winter-test-monster-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/suomy-track-1-replica-pecco-mugello-2022-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/suomy-track-1-riot-casco.html</loc></url>
@@ -6161,7 +6149,6 @@
   <url><loc>https://mootle.es/equipacion/t-ur-atlas-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/t-ur-canyon-hydroscud-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/t-ur-elba-chaqueta.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/t-ur-elba-evo-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/t-ur-elba-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/t-ur-g-adv-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/t-ur-g-fast-hydroscud-guantes.html</loc></url>
@@ -6184,6 +6171,7 @@
   <url><loc>https://mootle.es/equipacion/t-ur-tasmania-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/t-ur-transfer-hydroscud-lady-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/t-ur-waypoint-hydroscud-lady-light-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/t-ur-waypoint-hydroscud-light-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-aura-plus-wp-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-blend-2-gtx-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-blend-2-wp-botas.html</loc></url>
@@ -6204,6 +6192,7 @@
   <url><loc>https://mootle.es/equipacion/tcx-ikasu-air-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-infinity-3-mid-wp-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-infinity-3-wp-botas.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/tcx-jupiter-5-gore-tex-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-mood-2-gore-tex-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-mood-gtx-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-nalbak-air-lady-botas.html</loc></url>
@@ -6214,7 +6203,6 @@
   <url><loc>https://mootle.es/equipacion/tcx-rt-race-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-rt-race-dark-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-rt-race-pro-air-reflex-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/tcx-s-tr1-air-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-s-tr1-wp-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-shifter-sport-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-shifter-sport-lady-botas.html</loc></url>
@@ -6222,7 +6210,6 @@
   <url><loc>https://mootle.es/equipacion/tcx-street-3-air-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-street-3-air-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-street-3-wp-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/tcx-tourer-gtx-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-tourstep-wp-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-x-blast-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tcx-x-boulevard-wp-lady-botas.html</loc></url>
@@ -6260,6 +6247,7 @@
   <url><loc>https://mootle.es/equipacion/thor-sportmode-monster-2026-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/thor-terrain-army-charcoal-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/thor-terrain-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/thor-terrain-charcoal-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/troy-lee-designs-gp-2023-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/troy-lee-designs-gp-pro-2023-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/troy-lee-designs-gp-pro-guantes.html</loc></url>
@@ -6274,6 +6262,7 @@
   <url><loc>https://mootle.es/equipacion/tucano-urbano-asfalt-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-bob-skin-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-bormio-2in1-hydroscud-camo-chaqueta.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/tucano-urbano-bormio-2in1-hydroscud-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-bormio-2in1-hydroscud-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-bormio-dark-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-break-hydroscud-lady-guantes.html</loc></url>
@@ -6309,6 +6298,7 @@
   <url><loc>https://mootle.es/equipacion/tucano-urbano-elisa-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-elisia-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-eljet-biking-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/tucano-urbano-eljettin-6-0-airborne-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-eljettin-6-0-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-eljettin-6-0-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/tucano-urbano-eljettin-6-0-dark-casco.html</loc></url>
@@ -6462,16 +6452,13 @@
   <url><loc>https://mootle.es/equipacion/x-lite-accesorios-xfs-02-metal-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/x-lite-x-1005-ultra-carbon-cheyenne-n-com-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-moto-1-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/xpd-moto-1-h2out-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-moto-1-h2out-lady-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-moto-1-leather-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-moto-fast-h2out-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-moto-pro-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-moto-pro-h2out-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/xpd-moto-way-air-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-x-adventure-h2out-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-x-adventure-mid-h2out-botas.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/xpd-x-journey-h2out-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-x-nashville-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-x-nashville-h2out-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/xpd-x-radical-botas.html</loc></url>
