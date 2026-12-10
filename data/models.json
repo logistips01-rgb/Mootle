@@ -179,6 +179,7 @@
 "pulsarns400z": "Pulsar NS400Z"
 },
 "Benda": {
+"chinchilla350neo": "Chinchilla 350 NEO",
 "lfc700": "LFC 700",
 "napoleon125": "Napoleon 125",
 "napoleonbob250": "Napoleon BOB 250",
@@ -215,6 +216,7 @@
 "Beta": {
 "alp40": "ALP 40",
 "rr125lcsupermotard": "RR 125 LC Supermotard",
+"rr125motard4tlc": "RR125 Motard 4T LC",
 "rr250enduro2t": "RR 250 Enduro 2T",
 "rr350": "RR 350",
 "rrracing2t": "RR Racing 2T",
@@ -743,6 +745,7 @@
 "roadmasterpowerpluslimited": "Roadmaster Powerplus Limited",
 "scout": "Scout",
 "sportchief": "Sport Chief",
+"sportscout": "Sport Scout",
 "springfield": "Springfield",
 "superchief": "Super Chief"
 },
@@ -1045,6 +1048,7 @@
 "seventyfive": "Seventy Five"
 },
 "Mh Motorcycles": {
+"streetevolution": "Street Evolution",
 "tray125": "Tray 125",
 "vince125": "Vince 125",
 "vr10": "VR 10"
@@ -1087,6 +1091,7 @@
 },
 "Morbidelli Mbp": {
 "c1002v": "C 1002 V",
+"c652v": "C 652 V",
 "f125": "F 125",
 "f352": "F 352",
 "n125v": "N 125 V",
@@ -1469,6 +1474,7 @@
 "vstrom650": "V Strom 650",
 "vstrom650xt": "V Strom 650 XT",
 "vstrom800": "V Strom 800",
+"vz800marauder": "VZ 800 Marauder",
 "xf650freewind": "XF 650 Freewind"
 },
 "TM": {
@@ -1828,6 +1834,7 @@
 "368m": "368 M",
 "368metc": "368 M ETC",
 "703f": "703 F",
+"703r": "703 R",
 "703retc": "703 R ETC",
 "703rr": "703 RR",
 "703rretc": "703 RR ETC",
