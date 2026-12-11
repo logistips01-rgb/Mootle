@@ -405,7 +405,8 @@
 },
 "Gilera": {
 "fuoco500ie": "Fuoco 500 IE",
-"nexus500": "Nexus 500"
+"nexus500": "Nexus 500",
+"runner50sp": "Runner 50 SP"
 },
 "Hanway": {
 "furiousnk125": "Furious NK 125",
@@ -1226,6 +1227,9 @@
 "zip1004t": "ZIP 100 4T",
 "zip125": "ZIP 125",
 "zip502t": "ZIP 50 2T"
+},
+"Puch": {
+"tzx50": "TZX 50"
 },
 "QJMotor": {
 "atr125": "ATR 125",
