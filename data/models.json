@@ -1223,6 +1223,7 @@
 "x7evo300ie": "X7 EVO 300 IE",
 "x9125": "X9 125",
 "x9250": "X9 250",
+"x9evolution125": "X9 Evolution 125",
 "x9evolution250": "X9 Evolution 250",
 "xevo125": "X EVO 125",
 "zip1004t": "ZIP 100 4T",
@@ -1397,6 +1398,7 @@
 },
 "Suzuki": {
 "address110": "Address 110",
+"address125": "Address 125",
 "an250burgman": "AN 250 Burgman",
 "avenis125": "Avenis 125",
 "bandit650": "Bandit 650",
@@ -1484,7 +1486,8 @@
 "xf650freewind": "XF 650 Freewind"
 },
 "TM": {
-"en125": "EN 125"
+"en125": "EN 125",
+"smr450fes": "SMR 450 F ES"
 },
 "Tinbot": {
 "es1spro125e": "ES1 S PRO 125E"
