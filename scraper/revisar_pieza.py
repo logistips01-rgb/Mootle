@@ -83,10 +83,6 @@ def _precio_stock(url, precio):
     return "ok", "precio y stock confirmados"
 
 
-def _grupo(mid):
-    return [it for it in _load(EQUIP, {}).get("items", []) if it.get("mid") == mid]
-
-
 def _img_ok(url):
     if not url:
         return False, "sin imagen"
@@ -97,31 +93,41 @@ def _img_ok(url):
     return True, ""
 
 
-def revisar(d):
-    """Revisa una pieza (dict de social_daily). Devuelve (aprobado: bool, motivos: list)."""
+def revisar(d, ident=None):
+    """Revisa una pieza antes de publicar. Devuelve (aprobado: bool, motivos: list).
+
+    `ident` es el identificador que social_daily devuelve JUNTO al dict (el `mid`
+    en comparativa, el `id` en chollo); viene fuera de `d`, por eso hay que pasarlo.
+    """
     motivos = []
     kind = d.get("kind")
+    equip = _load(EQUIP, {}).get("items", [])
 
-    # --- grupo y oferta más barata reales (para coherencia + ficha viva) ---
-    grupo, barato = [], None
-    if d.get("mid"):
-        grupo = _grupo(d["mid"])
-    elif kind == "chollo" and d.get("id"):
-        it = next((x for x in _load(EQUIP, {}).get("items", []) if x.get("id") == d["id"]), None) \
-            or next((x for x in (_load(LISTINGS, {}).get("items", _load(LISTINGS, [])) if True else [])
-                     if x.get("id") == d["id"]), None)
-        if it:
-            grupo = _grupo(it.get("mid")) if it.get("mid") else [it]
-    if grupo:
-        barato = min((o for o in grupo if o.get("p")), key=lambda o: o["p"], default=None)
+    # --- pieza concreta a verificar en vivo + su grupo (para coherencia) ---
+    pieza, grupo, precio = None, [], None
+    if kind == "comparativa":
+        mid = ident or d.get("mid")
+        grupo = [it for it in equip if it.get("mid") == mid]
+        pieza = min((o for o in grupo if o.get("p")), key=lambda o: o["p"], default=None)
+        precio = d.get("min")
+    else:  # chollo / multi: la pieza anunciada es un item concreto
+        iid = ident or d.get("id")
+        pieza = next((x for x in equip if x.get("id") == iid), None)
+        if pieza is None:
+            lst = _load(LISTINGS, {})
+            lst = lst.get("items", lst) if isinstance(lst, dict) else lst
+            pieza = next((x for x in lst if x.get("id") == iid), None)
+        if pieza and pieza.get("mid"):
+            grupo = [it for it in equip if it.get("mid") == pieza["mid"]]
+        precio = d.get("p") or d.get("min")
 
-    # 1) COHERENCIA
+    # 1) COHERENCIA (solo tiene sentido si la pieza vive en un grupo de >=2)
     if len(grupo) >= 2:
         outs = calidad.outliers(grupo, titulo=False)
         if outs:
-            baratos = sorted(range(len(grupo)), key=lambda i: grupo[i].get("p") or 1e9)
-            if baratos and baratos[0] in outs:
-                motivos.append(f"RECHAZO: el más barato no es el mismo producto ({outs[baratos[0]]})")
+            i_barato = min(range(len(grupo)), key=lambda i: grupo[i].get("p") or 1e9)
+            if i_barato in outs:
+                motivos.append(f"RECHAZO: el más barato no es el mismo producto ({outs[i_barato]})")
             else:
                 motivos.append(f"aviso: el grupo tiene {len(outs)} oferta(s) incoherente(s) (no la más barata)")
 
@@ -130,9 +136,8 @@ def revisar(d):
     if not ok_img:
         motivos.append(f"RECHAZO imagen: {por}")
 
-    # 3) PRECIO/STOCK EN VIVO (de la ficha del más barato)
-    precio = d.get("min") or d.get("p")
-    url = (barato or {}).get("url")
+    # 3) PRECIO/STOCK EN VIVO (ficha de la pieza anunciada)
+    url = (pieza or {}).get("url")
     if url:
         estado, det = _precio_stock(url, precio)
         if estado in ("sin_stock", "caido", "precio_cambiado"):
@@ -140,14 +145,13 @@ def revisar(d):
         elif estado == "no_verificable":
             motivos.append(f"aviso: {det}")
     else:
-        motivos.append("aviso: sin URL de la oferta más barata para verificar en vivo")
+        motivos.append("aviso: sin URL de la pieza para verificar en vivo")
 
     aprobado = not any(m.startswith("RECHAZO") for m in motivos)
     return aprobado, motivos
 
 
 def main():
-    from .equip import CAT_NAMES  # noqa
     from . import social_daily as sd
     print("🚦 Compuerta (dry-run) — revisa las piezas de hoy, NO publica:\n")
     for nombre, fn in [("comparativa", sd.pick_comparativa), ("chollo", sd.pick_chollo)]:
@@ -155,8 +159,8 @@ def main():
         if not sel:
             print(f"── {nombre}: (sin candidato hoy)\n")
             continue
-        _id, d, cap = sel
-        ap, motivos = revisar(d)
+        ident, d, cap = sel
+        ap, motivos = revisar(d, ident)
         print(f"── {nombre}: {d.get('title')}  →  {'✅ APROBADA' if ap else '❌ RECHAZADA'}")
         for m in motivos:
             print(f"     · {m}")
