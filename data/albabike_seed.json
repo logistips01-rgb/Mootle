@@ -4069,6 +4069,58 @@
   "mid": "alpinestars-bogota-pro-drystar-vetiver-military-olive-chaqueta"
  },
  {
+  "id": "albabike:chaqueta-nino-difi-cage-kid-aerotex-negro-amarillo-DIF10219803-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/chaqueta-nino-difi-cage-kid-aerotex-negro-amarillo-DIF10219803-p.html",
+  "t": "DIFI CAGE KID AEROTEX NEGRO/AMARILLO",
+  "mk": "DIFI",
+  "md": "CAGE KID AEROTEX NEGRO/AMARILLO",
+  "cat": "chaqueta",
+  "p": 110,
+  "p0": 120,
+  "img": "https://b2b.albabike.com/images/productos/comodin/img_producto_albabike_medium.jpg",
+  "mid": "difi-cage-kid-aerotex-negro-amarillo-chaqueta"
+ },
+ {
+  "id": "albabike:chaqueta-difi-horizon-aerotex-negro-DIF102257101-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/chaqueta-difi-horizon-aerotex-negro-DIF102257101-p.html",
+  "t": "DIFI HORIZON AEROTEX NEGRO",
+  "mk": "DIFI",
+  "md": "HORIZON AEROTEX NEGRO",
+  "cat": "chaqueta",
+  "p": 130,
+  "p0": 160,
+  "img": "https://b2b.albabike.com/images/productos/comodin/img_producto_albabike_medium.jpg",
+  "mid": "difi-horizon-aerotex-negro-chaqueta"
+ },
+ {
+  "id": "albabike:chaqueta-difi-horizon-aerotex-negro-verde-DIF102257140-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/chaqueta-difi-horizon-aerotex-negro-verde-DIF102257140-p.html",
+  "t": "DIFI HORIZON AEROTEX NEGRO/VERDE",
+  "mk": "DIFI",
+  "md": "HORIZON AEROTEX NEGRO/VERDE",
+  "cat": "chaqueta",
+  "p": 130,
+  "p0": 160,
+  "img": "https://b2b.albabike.com/images/productos/comodin/img_producto_albabike_medium.jpg",
+  "mid": "difi-horizon-aerotex-negro-verde-chaqueta"
+ },
+ {
+  "id": "albabike:chaqueta-difi-horizon-aerotex-negro-gris-DIF102257183-p",
+  "src": "albabike",
+  "url": "https://albabike.com/motos/chaqueta-difi-horizon-aerotex-negro-gris-DIF102257183-p.html",
+  "t": "DIFI HORIZON AEROTEX NEGRO/GRIS",
+  "mk": "DIFI",
+  "md": "HORIZON AEROTEX NEGRO/GRIS",
+  "cat": "chaqueta",
+  "p": 130,
+  "p0": 160,
+  "img": "https://b2b.albabike.com/images/productos/comodin/img_producto_albabike_medium.jpg",
+  "mid": "difi-horizon-aerotex-negro-gris-chaqueta"
+ },
+ {
   "id": "albabike:chaqueta-mujer-ls2-breeze-gris-negro-rojo-RPLS264330S0007-p",
   "src": "albabike",
   "url": "https://albabike.com/motos/chaqueta-mujer-ls2-breeze-gris-negro-rojo-RPLS264330S0007-p.html",
