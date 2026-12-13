@@ -688,7 +688,8 @@
 "xl750transalpecluth": "XL 750 Transalp E Cluth",
 "xr250": "XR 250",
 "xr400r": "XR 400 R",
-"xrv750africatwin": "XRV 750 Africa Twin"
+"xrv750africatwin": "XRV 750 Africa Twin",
+"zoomer50": "Zoomer 50"
 },
 "Horwin": {
 "ek3": "EK3"
@@ -1588,6 +1589,7 @@
 "Vespa": {
 "94610aniversario": "946 10 Aniversario",
 "elettrica": "Elettrica",
+"et2": "ET 2",
 "et4125": "ET4 125",
 "granturismo125": "Gran Turismo 125",
 "gts125": "GTS 125",
@@ -1814,6 +1816,7 @@
 "Zero": {
 "dsrblackforest": "DSR Black Forest",
 "dszf": "DS ZF",
+"dszf13": "DS ZF 13",
 "fxzf": "FX ZF"
 },
 "Zitmuv": {
