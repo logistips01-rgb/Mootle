@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Compuerta de revisión de UNA pieza antes de publicarla en redes. NO publica nada.
+
+Dada la pieza elegida por social_daily (dict `d` con kind/mid/id/precio/img),
+comprueba tres cosas y devuelve si está aprobada y por qué:
+  1. COHERENCIA  — su grupo no mezcla productos distintos (reusa scraper/calidad.py).
+  2. IMAGEN      — no es de eBay (sellos del vendedor) ni está en la lista negra.
+  3. PRECIO/STOCK EN VIVO — abre la ficha real del más barato y comprueba que el
+     precio sigue vigente (±tolerancia) y que hay stock. Solo esa ficha (1 lectura).
+
+Uso (dry-run / diagnóstico; no publica):
+  python -m scraper.revisar_pieza           # revisa la comparativa y el chollo de hoy
+"""
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+from . import calidad
+
+ROOT = Path(__file__).resolve().parent.parent
+EQUIP = ROOT / "data" / "equipacion.json"
+LISTINGS = ROOT / "data" / "listings.json"
+NEGRAS_FILE = ROOT / "data" / "fotos_fuera.txt"
+
+STOCK = r"(?:en stock|in stock|disponible|add to cart|anadir al carrito|comprar)"
+NOSTOCK = r"(?:sin stock|agotado|out of stock|no disponible|sold out|proximamente|avisame)"
+USADO = r"(?:b-ware|reacondicionad|segunda mano|usado|outlet de taras|reparado)"
+
+
+def _load(p, d):
+    try:
+        return json.loads(Path(p).read_text(encoding="utf-8"))
+    except Exception:
+        return d
+
+
+def _negras():
+    try:
+        return [l.strip() for l in NEGRAS_FILE.read_text(encoding="utf-8").splitlines()
+                if l.strip() and not l.startswith("#")]
+    except OSError:
+        return []
+
+
+def _norm(s):
+    return unicodedata.normalize("NFD", str(s or "")).encode("ascii", "ignore").decode().lower()
+
+
+def _texto_ficha(url, timeout=20):
+    """Descarga la ficha y devuelve su texto plano (minúsculas, sin HTML). None si falla."""
+    try:
+        import requests
+    except ImportError:
+        return None
+    try:
+        r = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0 mootle"})
+        if r.status_code == 410:
+            return "__410__"
+        if not r.ok:
+            return None
+        t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", r.text, flags=re.S | re.I)
+        return _norm(re.sub(r"<[^>]+>", " ", t))
+    except Exception:
+        return None
+
+
+def _precio_stock(url, precio):
+    """(estado, detalle) de la ficha viva del más barato.
+    estado ∈ {'ok','sin_stock','caido','precio_cambiado','no_verificable'}."""
+    t = _texto_ficha(url)
+    if t is None:
+        return "no_verificable", "no se pudo leer la ficha"
+    if t == "__410__":
+        return "caido", "la ficha ya no existe (410)"
+    if re.search(NOSTOCK, t) and not re.search(STOCK, t):
+        return "sin_stock", "la ficha indica sin stock"
+    # ¿aparece el precio esperado (entero) en la página?
+    if precio and not re.search(rf"\b{int(round(precio))}\b", t):
+        return "precio_cambiado", f"no encuentro {int(round(precio))} € en la ficha (pudo cambiar)"
+    return "ok", "precio y stock confirmados"
+
+
+def _grupo(mid):
+    return [it for it in _load(EQUIP, {}).get("items", []) if it.get("mid") == mid]
+
+
+def _img_ok(url):
+    if not url:
+        return False, "sin imagen"
+    if "ebayimg" in url:
+        return False, "imagen de eBay (posible sello del vendedor)"
+    if any(n in url for n in _negras()):
+        return False, "imagen en la lista negra"
+    return True, ""
+
+
+def revisar(d):
+    """Revisa una pieza (dict de social_daily). Devuelve (aprobado: bool, motivos: list)."""
+    motivos = []
+    kind = d.get("kind")
+
+    # --- grupo y oferta más barata reales (para coherencia + ficha viva) ---
+    grupo, barato = [], None
+    if d.get("mid"):
+        grupo = _grupo(d["mid"])
+    elif kind == "chollo" and d.get("id"):
+        it = next((x for x in _load(EQUIP, {}).get("items", []) if x.get("id") == d["id"]), None) \
+            or next((x for x in (_load(LISTINGS, {}).get("items", _load(LISTINGS, [])) if True else [])
+                     if x.get("id") == d["id"]), None)
+        if it:
+            grupo = _grupo(it.get("mid")) if it.get("mid") else [it]
+    if grupo:
+        barato = min((o for o in grupo if o.get("p")), key=lambda o: o["p"], default=None)
+
+    # 1) COHERENCIA
+    if len(grupo) >= 2:
+        outs = calidad.outliers(grupo, titulo=False)
+        if outs:
+            baratos = sorted(range(len(grupo)), key=lambda i: grupo[i].get("p") or 1e9)
+            if baratos and baratos[0] in outs:
+                motivos.append(f"RECHAZO: el más barato no es el mismo producto ({outs[baratos[0]]})")
+            else:
+                motivos.append(f"aviso: el grupo tiene {len(outs)} oferta(s) incoherente(s) (no la más barata)")
+
+    # 2) IMAGEN
+    ok_img, por = _img_ok(d.get("img"))
+    if not ok_img:
+        motivos.append(f"RECHAZO imagen: {por}")
+
+    # 3) PRECIO/STOCK EN VIVO (de la ficha del más barato)
+    precio = d.get("min") or d.get("p")
+    url = (barato or {}).get("url")
+    if url:
+        estado, det = _precio_stock(url, precio)
+        if estado in ("sin_stock", "caido", "precio_cambiado"):
+            motivos.append(f"RECHAZO precio/stock: {det}")
+        elif estado == "no_verificable":
+            motivos.append(f"aviso: {det}")
+    else:
+        motivos.append("aviso: sin URL de la oferta más barata para verificar en vivo")
+
+    aprobado = not any(m.startswith("RECHAZO") for m in motivos)
+    return aprobado, motivos
+
+
+def main():
+    from .equip import CAT_NAMES  # noqa
+    from . import social_daily as sd
+    print("🚦 Compuerta (dry-run) — revisa las piezas de hoy, NO publica:\n")
+    for nombre, fn in [("comparativa", sd.pick_comparativa), ("chollo", sd.pick_chollo)]:
+        sel = fn(set())
+        if not sel:
+            print(f"── {nombre}: (sin candidato hoy)\n")
+            continue
+        _id, d, cap = sel
+        ap, motivos = revisar(d)
+        print(f"── {nombre}: {d.get('title')}  →  {'✅ APROBADA' if ap else '❌ RECHAZADA'}")
+        for m in motivos:
+            print(f"     · {m}")
+        print()
+
+
+if __name__ == "__main__":
+    main()
