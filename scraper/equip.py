@@ -24,6 +24,7 @@ import requests
 from .fetch import Fetcher, is_challenge
 from .models import group_history, price_history
 from .pages import slug, equip_mid
+from . import calidad
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "equipacion.json"
@@ -466,6 +467,25 @@ def read_shopify(fetcher, store):
 _CAT_FLOOR = {"casco": 22, "botas": 25, "chaqueta": 28, "pantalon": 25, "guantes": 8, "mono": 40}
 
 
+def _drop_incoherent(results):
+    """Fuera las ofertas que NO son el mismo producto que su grupo: otra categoría
+    o claramente otro tipo (camiseta, DVD, calcetines, ropa interior airbag…
+    coladas por un `mid` que coincide). Evita los 'ahorros falsos' en el catálogo.
+    Solo señales de alta precisión (titulo=False) para no borrar ofertas legítimas;
+    la regla más laxa queda para el revisor diagnóstico."""
+    groups = {}
+    for it in results:
+        groups.setdefault(it["mid"], []).append(it)
+    drop = set()
+    for g in groups.values():
+        for i in calidad.outliers(g, titulo=False):
+            drop.add(id(g[i]))
+    if not drop:
+        return results, 0
+    kept = [it for it in results if id(it) not in drop]
+    return kept, len(results) - len(kept)
+
+
 def _drop_price_outliers(results, frac=0.35):
     """Quita precios que falsean el 'desde' (accesorio/recambio mal emparejado por debajo del
     grupo). En grupos de >=3 basta con quedar por debajo del `frac` de la mediana. En PARES la
@@ -601,6 +621,12 @@ def run(dry=False):
         if n_ebay:
             sources["ebay"] = {"name": "eBay", "home": "https://www.ebay.es/", "status": "api", "count": n_ebay}
             print(f"[eBay] {n_ebay} ofertas emparejadas")
+
+    # saneo: fuera ofertas que no son el mismo producto que su grupo (otra categoría
+    # u otro tipo: camiseta/DVD/ropa interior airbag coladas por `mid` coincidente)
+    results, n_inc = _drop_incoherent(results)
+    if n_inc:
+        print(f"Saneo de coherencia: {n_inc} ofertas descartadas (producto distinto en el grupo)")
 
     # saneo: fuera accesorios/recambios mal emparejados que quedan muy por debajo del grupo
     results, n_out = _drop_price_outliers(results)
