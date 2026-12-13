@@ -24,6 +24,7 @@ from datetime import date
 from pathlib import Path
 
 from .equip import CAT_NAMES
+from .revisar_pieza import revisar
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTINGS = ROOT / "data" / "listings.json"
@@ -350,14 +351,43 @@ def main():
         return
     kind = args.kind or kind_for_today()
 
-    picker = {"comparativa": lambda: pick_comparativa(set(used.get("comparativa", []))),
-              "chollo": lambda: pick_chollo(set(used.get("chollo", []))),
-              "multi": lambda: pick_multi(set(used.get("multi", []))),
-              "top": lambda: pick_top(set(used.get("top", []))),
-              "marca": lambda: pick_marca(state)}[kind]
-    got = picker()
+    def elegir(exclude):
+        if kind == "comparativa":
+            return pick_comparativa(exclude)
+        if kind == "chollo":
+            return pick_chollo(exclude)
+        if kind == "multi":
+            return pick_multi(exclude)
+        if kind == "top":
+            return pick_top(exclude)
+        return pick_marca(state)
+
+    # Compuerta de revisión: para piezas de producto (comparativa/chollo) se valida la
+    # pieza antes de publicar (coherencia + imagen + precio/stock en vivo). Si la rechaza,
+    # se prueba la siguiente candidata; si ninguna pasa, ese día no se publica.
+    # marca/multi/top no llevan una pieza única verificable, así que no pasan por el gate.
+    exclude = set(used.get(kind, []))
+    got = None
+    for _ in range(6):
+        sel = elegir(exclude)
+        if not sel:
+            break
+        k, data, caption = sel
+        if kind in ("comparativa", "chollo"):
+            aprobado, motivos = revisar(data, k)
+            if not aprobado:
+                print(f"🚦 Compuerta: pieza RECHAZADA ({k}):")
+                for m in motivos:
+                    print("     ·", m)
+                exclude.add(k)
+                continue
+            avisos = [m for m in motivos if not m.startswith("RECHAZO")]
+            if avisos:
+                print("🚦 Compuerta: aprobada con avisos — " + "; ".join(avisos))
+        got = sel
+        break
     if not got:
-        print(f"Sin contenido para '{kind}' hoy. Nada publicado.")
+        print(f"🚦 Compuerta: ninguna pieza de '{kind}' aprobada hoy. Nada publicado.")
         return
     key, data, caption = got
 
