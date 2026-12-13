@@ -1,7 +1,7 @@
 # Borrador — outletmotard.es (feed + afiliación)
 
 **Estado:** listo para enviar (lo envía Manuel).
-**Para:** formulario de contacto de outletmotard.es o su email comercial.
+**Para:** **info@outletmotard.es** (confirmado en su web — contacto y aviso legal; tel. 640 749 859 · Mataró).
 **De:** mootle@guitle.com
 **Asunto:** Os estamos enviando tráfico desde mootle.es — ¿montamos feed + afiliación?
 

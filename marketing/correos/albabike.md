@@ -1,7 +1,7 @@
 # Borrador — Albabike (formalizar feed + afiliación)
 
 **Estado:** listo para enviar (lo envía Manuel).
-**Para:** contacto de Albabike (su email comercial / formulario) — *pendiente de confirmar dirección*.
+**Para:** **webmaster@albabike.com** (Ciclos Albacar S.L. · NIF B50601251 · Zaragoza — es la dirección de contacto que publican; no tienen email comercial específico). Alternativas: formulario web o tel. **976 40 45 90** (motos). *Mejor aún: pedir por teléfono el email del responsable de compras/marketing.*
 **De:** mootle@guitle.com (o el que prefieras)
 **Asunto:** Ya os listamos en mootle.es — ¿formalizamos feed + afiliación?
 
