@@ -29,6 +29,11 @@ STOCK = r"(?:en stock|in stock|disponible|add to cart|anadir al carrito|comprar)
 NOSTOCK = r"(?:sin stock|agotado|out of stock|no disponible|sold out|proximamente|avisame)"
 USADO = r"(?:b-ware|reacondicionad|segunda mano|usado|outlet de taras|reparado)"
 
+# Tiendas Shopify: su ficha se puede leer (200). Motocard y eBay devuelven 403
+# (anti-bot sobre IP de datacenter), así que para esas fuentes se confía en el
+# precio del catálogo, que ya viene de su feed/API y se refresca a diario.
+SHOPIFY = {"maximomoto", "outletmotard", "albabike"}
+
 
 def _load(p, d):
     try:
@@ -136,16 +141,21 @@ def revisar(d, ident=None):
     if not ok_img:
         motivos.append(f"RECHAZO imagen: {por}")
 
-    # 3) PRECIO/STOCK EN VIVO (ficha de la pieza anunciada)
+    # 3) PRECIO/STOCK (ficha en vivo SOLO para Shopify; eBay/Motocard dan 403)
+    src = (pieza or {}).get("src")
     url = (pieza or {}).get("url")
-    if url:
+    if not url:
+        motivos.append("aviso: sin URL de la pieza para verificar")
+    elif src in SHOPIFY:
         estado, det = _precio_stock(url, precio)
         if estado in ("sin_stock", "caido", "precio_cambiado"):
             motivos.append(f"RECHAZO precio/stock: {det}")
         elif estado == "no_verificable":
             motivos.append(f"aviso: {det}")
     else:
-        motivos.append("aviso: sin URL de la pieza para verificar en vivo")
+        # eBay/Motocard: su ficha bloquea el scraping (403). Su precio en el catálogo
+        # viene de API/feed y se refresca a diario, así que se confía en él.
+        motivos.append(f"aviso: precio de {src or '?'} desde API/feed (catálogo diario), sin lectura de ficha")
 
     aprobado = not any(m.startswith("RECHAZO") for m in motivos)
     return aprobado, motivos
