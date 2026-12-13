@@ -19,6 +19,27 @@ GEAR = ('<svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="cur
         'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a8 8 0 1116 0v2H4z"/>'
         '<path d="M4 16h11"/></svg>')
 
+# Imágenes a rechazar (sellos promocionales, marcas de agua de otra tienda…): una por
+# línea en data/fotos_fuera.txt (URL completa o un trozo identificativo). Opcional.
+_NEGRAS = []
+try:
+    _NEGRAS = [ln.strip() for ln in (ROOT / "data" / "fotos_fuera.txt").read_text(encoding="utf-8").splitlines()
+               if ln.strip() and not ln.startswith("#")]
+except OSError:
+    pass
+
+
+def _mejor_img(offers):
+    """Imagen representativa del grupo: prioriza foto de CATÁLOGO (no eBay, que suele
+    traer sellos del vendedor) y evita las de la lista negra. offers viene ordenado por
+    precio, así que dentro de cada grupo se coge la más barata que cumpla."""
+    ok = lambda u: u and not any(n in u for n in _NEGRAS)
+    cat = [m["img"] for m in offers if m.get("src") != "ebay" and ok(m.get("img"))]
+    if cat:
+        return cat[0]
+    otras = [m["img"] for m in offers if ok(m.get("img"))]
+    return otras[0] if otras else None
+
 
 def groups_of(items):
     by = defaultdict(list)
@@ -45,7 +66,7 @@ def groups_of(items):
         out[mid] = {"mid": mid, "mk": best["mk"], "md": best["md"], "cat": best["cat"],
                     "offers": offers, "best": best, "n": len(offers),
                     "min": best["p"], "max": max(prices), "med": int(statistics.median(prices)),
-                    "img": next((m["img"] for m in offers if m.get("img")), None),
+                    "img": _mejor_img(offers),
                     "webs": sorted({m["src"] for m in offers}), "pin": pin}
     return out
 

@@ -1,0 +1,9 @@
+# Imágenes a excluir de las fichas de equipación (sellos promocionales, marcas de
+# agua de otra tienda, fotos equivocadas…). El selector de imagen las salta.
+#
+# Una por línea: la URL completa, o un trozo que la identifique (un id, un nombre
+# de archivo, un dominio). Las líneas que empiezan por # se ignoran.
+#
+# Ejemplo:
+#   i.ebayimg.com/images/g/abc123XYZ/s-l500.jpg
+#   thunder-carbono-replica-attack-rojo
