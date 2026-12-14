@@ -1,0 +1,34 @@
+# Borrador — Máximo Moto (formalizar feed + afiliación)
+
+**Estado:** listo para enviar (lo envía Manuel).
+**Para:** **info@maximo-moto.com** (Securtex Motor, S.L. · aviso legal). Alt.: customersupport@maximo-moto.com · tel. 961 213 961.
+**De:** mootle@guitle.com
+**Asunto:** Ya os listamos en mootle.es — ¿formalizamos feed + afiliación?
+
+---
+
+Hola,
+
+Os escribo desde **mootle.es**, un comparador español de motos de ocasión que también
+compara **equipación** (cascos, guantes, chaquetas, botas…). Desde hace un tiempo **ya
+incluimos productos de Máximo Moto** en nuestro comparador y enviamos a vuestra web a los
+usuarios interesados, siempre con enlace directo a vuestra ficha.
+
+Nos gustaría **formalizar y mejorar esa colaboración** de dos formas:
+
+1. **Un feed de producto** (o acceso a vuestro catálogo de Shopify con precio y stock al
+   día), para teneros siempre bien listados y actualizados en lugar de leerlo por nuestra
+   cuenta como ahora.
+2. **Un acuerdo de afiliación** (comisión por venta) con el sistema de seguimiento que
+   uséis — red de afiliación (Awin, TradeDoubler…) o enlace propio con parámetro. Si no
+   tenéis programa, lo montamos de la forma más sencilla para vosotros.
+
+El planteamiento es honesto y sencillo: **ya os estamos enviando tráfico; formalicémoslo**
+para que sea medible y os compense. No cobramos por aparecer: solo buscamos un seguimiento
+correcto de las ventas que os generemos y un feed para teneros bien listados.
+
+¿Con quién puedo hablar de esto? Encantado de dar de alta lo que haga falta.
+
+Un saludo,
+Manuel — mootle.es
+mootle@guitle.com
