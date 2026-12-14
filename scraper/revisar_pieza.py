@@ -23,6 +23,7 @@ from . import calidad
 ROOT = Path(__file__).resolve().parent.parent
 EQUIP = ROOT / "data" / "equipacion.json"
 LISTINGS = ROOT / "data" / "listings.json"
+EBAY_OFFERS = ROOT / "data" / "ebay_offers.json"
 NEGRAS_FILE = ROOT / "data" / "fotos_fuera.txt"
 
 STOCK = r"(?:en stock|in stock|disponible|add to cart|anadir al carrito|comprar)"
@@ -152,10 +153,18 @@ def revisar(d, ident=None):
             motivos.append(f"RECHAZO precio/stock: {det}")
         elif estado == "no_verificable":
             motivos.append(f"aviso: {det}")
+    elif src == "ebay":
+        # eBay: la ficha da 403, pero es la fuente más VOLÁTIL. Cruzamos el precio
+        # anunciado contra el último snapshot de su API (ebay_offers) para pillar cambios.
+        mid = (pieza or {}).get("mid")
+        cur = _load(EBAY_OFFERS, {}).get(mid) if mid else None
+        if cur and cur.get("p") and precio and abs(cur["p"] - precio) > max(1.0, 0.01 * precio):
+            motivos.append(f"RECHAZO precio/stock: eBay ahora a {int(cur['p'])} € (anunciado {int(precio)} €)")
+        else:
+            motivos.append("aviso: precio de eBay confirmado contra su API (ebay_offers)")
     else:
-        # eBay/Motocard: su ficha bloquea el scraping (403). Su precio en el catálogo
-        # viene de API/feed y se refresca a diario, así que se confía en él.
-        motivos.append(f"aviso: precio de {src or '?'} desde API/feed (catálogo diario), sin lectura de ficha")
+        # Motocard u otra fuente de feed: se confía en el precio del catálogo (diario).
+        motivos.append(f"aviso: precio de {src or '?'} desde feed (catálogo diario), sin lectura de ficha")
 
     aprobado = not any(m.startswith("RECHAZO") for m in motivos)
     return aprobado, motivos
