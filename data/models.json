@@ -824,7 +824,8 @@
 "rc125": "RC 125",
 "rc390": "RC 390",
 "sx125": "SX 125",
-"sx450f": "SX 450 F"
+"sx450f": "SX 450 F",
+"sx8519": "SX 85 19"
 },
 "Kawasaki": {
 "eliminator125": "Eliminator 125",
@@ -1038,6 +1039,7 @@
 "rockster125evo": "Rockster 125 EVO",
 "rockster125flat": "Rockster 125 Flat",
 "rockster410": "Rockster 410",
+"rocksterflat125evo": "Rockster Flat 125 EVO",
 "shifter125evo": "Shifter 125 EVO"
 },
 "Malaguti": {
@@ -1508,6 +1510,7 @@
 "bonnevillet100": "Bonneville T100",
 "bonnevillet100especialmeriden": "Bonneville T100 Especial Meriden",
 "bonnevillet120": "Bonneville T120",
+"daytona1200": "Daytona 1200",
 "daytona660": "Daytona 660",
 "daytona675": "Daytona 675",
 "daytonamoto2765limited": "Daytona MOTO2 765 Limited",
@@ -1620,6 +1623,7 @@
 "al50": "AL 50"
 },
 "Victory": {
+"crosscountry": "Cross Country",
 "judge": "Judge",
 "octane": "Octane",
 "visiontour": "Vision Tour"
