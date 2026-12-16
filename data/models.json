@@ -1005,7 +1005,8 @@
 "velocity125": "Velocity 125"
 },
 "Linhai": {
-"advbuck125": "ADV Buck 125"
+"advbuck125": "ADV Buck 125",
+"buck125": "Buck 125"
 },
 "MV Agusta": {
 "brutale": "Brutale",
@@ -1276,6 +1277,9 @@
 },
 "Ray Electric Motors": {
 "ray77": "RAY 77"
+},
+"Ride": {
+"jump50": "Jump 50"
 },
 "Rieju": {
 "adventurarally307": "Adventura Rally 307",
