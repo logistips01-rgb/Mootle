@@ -234,6 +234,7 @@
   <url><loc>https://mootle.es/m/bmw-f-750-2023.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-f-750-2024.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-f-800-gs-2009.html</loc></url>
+  <url><loc>https://mootle.es/m/bmw-f-800-gs-2010.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-f-800-gs-2013.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-f-800-gs-2014.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-f-800-gs-2015.html</loc></url>
@@ -320,7 +321,6 @@
   <url><loc>https://mootle.es/m/bmw-k-1600-gt-2019.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-k-1600-gt-2021.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-k-1600-gt-2022.html</loc></url>
-  <url><loc>https://mootle.es/m/bmw-k-1600-gt-2025.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-k-1600-gtl-2011.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-k-1600-gtl-2017.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-k-1600-gtl-2018.html</loc></url>
@@ -614,6 +614,7 @@
   <url><loc>https://mootle.es/m/ducati-streetfighter-v2-2025.html</loc></url>
   <url><loc>https://mootle.es/m/ducati-streetfighter-v4-2020.html</loc></url>
   <url><loc>https://mootle.es/m/ducati-streetfighter-v4-2021.html</loc></url>
+  <url><loc>https://mootle.es/m/ducati-streetfighter-v4-2022.html</loc></url>
   <url><loc>https://mootle.es/m/ducati-streetfighter-v4-2023.html</loc></url>
   <url><loc>https://mootle.es/m/ducati-supersport-2017.html</loc></url>
   <url><loc>https://mootle.es/m/ducati-supersport-2018.html</loc></url>
@@ -719,6 +720,7 @@
   <url><loc>https://mootle.es/m/honda-adv-350-2022.html</loc></url>
   <url><loc>https://mootle.es/m/honda-adv-350-2023.html</loc></url>
   <url><loc>https://mootle.es/m/honda-adv-350-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/honda-adv-350-2025.html</loc></url>
   <url><loc>https://mootle.es/m/honda-black-widow-750-2001.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cb-1000-hornet-2025.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cb-1000r-2008.html</loc></url>
@@ -786,7 +788,6 @@
   <url><loc>https://mootle.es/m/honda-cbr-1000-rr-fireblade-2017.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cbr-1000-rr-fireblade-2018.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cbr-1000-rr-fireblade-2019.html</loc></url>
-  <url><loc>https://mootle.es/m/honda-cbr-1000-rr-r-fireblade-2023.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cbr-1000rr-2006.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cbr-1000rr-2007.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cbr-1000rr-2008.html</loc></url>
@@ -819,6 +820,7 @@
   <url><loc>https://mootle.es/m/honda-cmx-1100-rebel-2023.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cmx-1100-t-rebel-2024.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cmx500-rebel-2017.html</loc></url>
+  <url><loc>https://mootle.es/m/honda-cmx500-rebel-2018.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cmx500-rebel-2020.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cmx500-rebel-2021.html</loc></url>
   <url><loc>https://mootle.es/m/honda-cmx500-rebel-2022.html</loc></url>
@@ -1094,7 +1096,9 @@
   <url><loc>https://mootle.es/m/kawasaki-ninja-zx-10r-2026.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-ninja-zx-4rr-2024.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-ninja-zx-4rr-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/kawasaki-ninja-zx-6r-2018.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-ninja-zx-6r-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/kawasaki-versys-1000-2016.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-versys-1000-2017.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-versys-1000-2018.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-versys-1000-2019.html</loc></url>
@@ -1138,6 +1142,7 @@
   <url><loc>https://mootle.es/m/kawasaki-z-1000-sx-2013.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-1000-sx-2016.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-1000-sx-2019.html</loc></url>
+  <url><loc>https://mootle.es/m/kawasaki-z-1000-sx-2020.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-1000-sx-tourer-2015.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-1100-2026.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-125-2019.html</loc></url>
@@ -1147,7 +1152,6 @@
   <url><loc>https://mootle.es/m/kawasaki-z-125-2024.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-300-2015.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-400-2019.html</loc></url>
-  <url><loc>https://mootle.es/m/kawasaki-z-400-2020.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-400-2024.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-500-2024.html</loc></url>
   <url><loc>https://mootle.es/m/kawasaki-z-650-2017.html</loc></url>
@@ -1352,6 +1356,7 @@
   <url><loc>https://mootle.es/m/kymco-super-dink-125i-2021.html</loc></url>
   <url><loc>https://mootle.es/m/kymco-super-dink-125i-2022.html</loc></url>
   <url><loc>https://mootle.es/m/kymco-super-dink-125i-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/kymco-super-dink-300-2016.html</loc></url>
   <url><loc>https://mootle.es/m/kymco-super-dink-300i-2013.html</loc></url>
   <url><loc>https://mootle.es/m/kymco-super-dink-300i-2015.html</loc></url>
   <url><loc>https://mootle.es/m/kymco-super-dink-350i-2017.html</loc></url>
@@ -1999,6 +2004,7 @@
   <url><loc>https://mootle.es/m/yamaha-mt-125-2022.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-mt-125-2023.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-mt-125-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/yamaha-mt-125-2026.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-mt10-2017.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-mt10-2019.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-mt10-2021.html</loc></url>
@@ -2052,7 +2058,7 @@
   <url><loc>https://mootle.es/m/yamaha-tmax-2026.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-tmax-560-2021.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-tmax-560-2022.html</loc></url>
-  <url><loc>https://mootle.es/m/yamaha-tmax-560-2023.html</loc></url>
+  <url><loc>https://mootle.es/m/yamaha-tmax-560-2024.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-tmax-560-tech-max-2019.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-tmax-560-tech-max-2020.html</loc></url>
   <url><loc>https://mootle.es/m/yamaha-tmax-560-tech-max-2021.html</loc></url>
