@@ -26,10 +26,6 @@ LISTINGS = ROOT / "data" / "listings.json"
 EBAY_OFFERS = ROOT / "data" / "ebay_offers.json"
 NEGRAS_FILE = ROOT / "data" / "fotos_fuera.txt"
 
-STOCK = r"(?:en stock|in stock|disponible|add to cart|anadir al carrito|comprar)"
-NOSTOCK = r"(?:sin stock|agotado|out of stock|no disponible|sold out|proximamente|avisame)"
-USADO = r"(?:b-ware|reacondicionad|segunda mano|usado|outlet de taras|reparado)"
-
 # Tiendas Shopify: su ficha se puede leer (200). Motocard y eBay devuelven 403
 # (anti-bot sobre IP de datacenter), así que para esas fuentes se confía en el
 # precio del catálogo, que ya viene de su feed/API y se refresca a diario.
@@ -51,12 +47,9 @@ def _negras():
         return []
 
 
-def _norm(s):
-    return unicodedata.normalize("NFD", str(s or "")).encode("ascii", "ignore").decode().lower()
-
-
-def _texto_ficha(url, timeout=20):
-    """Descarga la ficha y devuelve su texto plano (minúsculas, sin HTML). None si falla."""
+def _html_ficha(url, timeout=20):
+    """Descarga la ficha y devuelve su HTML en minúsculas (SIN quitar <script>, porque
+    el precio/stock de Shopify vive en el JSON-LD). '__410__' si 410, None si falla."""
     try:
         import requests
     except ImportError:
@@ -67,26 +60,47 @@ def _texto_ficha(url, timeout=20):
             return "__410__"
         if not r.ok:
             return None
-        t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", r.text, flags=re.S | re.I)
-        return _norm(re.sub(r"<[^>]+>", " ", t))
+        return r.text.lower()
     except Exception:
         return None
 
 
+def _num(s):
+    s = s.strip()
+    if "," in s and "." in s:
+        s = s.replace(".", "").replace(",", ".")   # 1.299,97 -> 1299.97
+    elif "," in s:
+        s = s.replace(",", ".")                     # 129,97 -> 129.97
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
 def _precio_stock(url, precio):
-    """(estado, detalle) de la ficha viva del más barato.
-    estado ∈ {'ok','sin_stock','caido','precio_cambiado','no_verificable'}."""
-    t = _texto_ficha(url)
-    if t is None:
+    """(estado, detalle) leyendo precio/stock del JSON-LD de la ficha (Shopify los pone ahí).
+    estado ∈ {'ok','sin_stock','caido','precio_cambiado','no_verificable'}.
+    FAIL-OPEN: si no se puede leer o no hay dato estructurado → 'no_verificable' (no bloquea);
+    solo RECHAZA con una señal POSITIVA de sin stock o de precio distinto."""
+    h = _html_ficha(url)
+    if h is None:
         return "no_verificable", "no se pudo leer la ficha"
-    if t == "__410__":
+    if h == "__410__":
         return "caido", "la ficha ya no existe (410)"
-    if re.search(NOSTOCK, t) and not re.search(STOCK, t):
-        return "sin_stock", "la ficha indica sin stock"
-    # ¿aparece el precio esperado (entero) en la página?
-    if precio and not re.search(rf"\b{int(round(precio))}\b", t):
-        return "precio_cambiado", f"no encuentro {int(round(precio))} € en la ficha (pudo cambiar)"
-    return "ok", "precio y stock confirmados"
+    # Stock desde JSON-LD (schema.org): solo rechaza si lo dice explícitamente.
+    mav = re.search(r'"availability"\s*:\s*"[^"]*?(instock|outofstock|soldout|preorder|backorder)', h)
+    if mav and mav.group(1) in ("outofstock", "soldout"):
+        return "sin_stock", "la ficha marca sin stock (JSON-LD)"
+    # Precio desde JSON-LD.
+    mp = re.search(r'"price"\s*:\s*"?([0-9][0-9.,]*)', h)
+    if mp and precio:
+        val = _num(mp.group(1))
+        if val is not None:
+            if abs(val - precio) > max(1.0, 0.02 * precio):
+                return "precio_cambiado", f"la ficha marca {val:.2f} € (anunciado {int(round(precio))} €)"
+            return "ok", f"precio {val:.2f} € confirmado (JSON-LD)"
+    # Sin precio estructurado legible → no bloqueamos (confiamos en el catálogo diario).
+    return "no_verificable", "sin precio estructurado en la ficha; confío en el catálogo"
 
 
 def _img_ok(url):
