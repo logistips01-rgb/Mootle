@@ -1530,6 +1530,7 @@
 "daytona1200": "Daytona 1200",
 "daytona660": "Daytona 660",
 "daytona675": "Daytona 675",
+"daytona675se": "Daytona 675 SE",
 "daytonamoto2765limited": "Daytona MOTO2 765 Limited",
 "legendtt": "Legend TT",
 "rocket": "Rocket",
@@ -1593,6 +1594,9 @@
 "trident800": "Trident 800",
 "trophy1200": "Trophy 1200",
 "trophyse": "Trophy SE"
+},
+"Trs Motorcycles": {
+"one300": "ONE 300"
 },
 "UM": {
 "dsradventure": "DSR Adventure",
