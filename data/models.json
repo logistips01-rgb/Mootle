@@ -340,6 +340,7 @@
 "monster1100evo": "Monster 1100 EVO",
 "monster1200": "Monster 1200",
 "monster1200s": "Monster 1200 S",
+"monster600": "Monster 600",
 "monster620": "Monster 620",
 "monster695": "Monster 695",
 "monster696": "Monster 696",
@@ -1090,6 +1091,7 @@
 "gts125": "GTS 125",
 "gts330": "GTS 330",
 "joy125": "JOY 125",
+"legend125": "Legend 125",
 "legend301": "Legend 301",
 "maxt125": "MAX T 125",
 "mbtwin125": "MB Twin 125",
@@ -1617,6 +1619,7 @@
 "f77superstreetrecon": "F77 Superstreet Recon"
 },
 "Vespa": {
+"150super": "150 Super",
 "94610aniversario": "946 10 Aniversario",
 "elettrica": "Elettrica",
 "et2": "ET 2",
