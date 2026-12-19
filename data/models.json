@@ -197,6 +197,7 @@
 "bkx125s": "BKX 125 S",
 "bkx300": "BKX 300",
 "bn125": "BN 125",
+"bn251": "BN 251",
 "bn302": "BN 302",
 "imperiale": "Imperiale",
 "leoncino": "Leoncino",
@@ -861,6 +862,7 @@
 "ninja125": "Ninja 125",
 "ninja250r": "Ninja 250 R",
 "ninja300": "Ninja 300",
+"ninja300performance": "Ninja 300 Performance",
 "ninja400": "Ninja 400",
 "ninja500": "Ninja 500",
 "ninja650": "Ninja 650",
@@ -1394,7 +1396,8 @@
 "symphony125sr": "Symphony 125 SR",
 "symphony50": "Symphony 50",
 "symphonyst125": "Symphony ST 125",
-"symphonystlc125": "Symphony ST LC 125"
+"symphonystlc125": "Symphony ST LC 125",
+"xs125": "XS 125"
 },
 "Seat": {
 "mo125": "MO 125"
