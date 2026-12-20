@@ -1113,6 +1113,9 @@
 "urban125": "Urban 125",
 "xrs125": "XRS 125"
 },
+"Mobilette": {
+"cady50": "Cady 50"
+},
 "Montesa": {
 "4ride": "4RIDE",
 "cota348": "Cota 348",
@@ -1326,7 +1329,9 @@
 "tango": "Tango",
 "tango125": "Tango 125",
 "tango50": "Tango 50",
+"xover357": "X Over 357",
 "xplora557": "Xplora 557",
+"xplora707": "Xplora 707",
 "xplora707x": "Xplora 707 X"
 },
 "Rodea": {
@@ -1372,6 +1377,7 @@
 "adxtg400": "Adxtg 400",
 "cruisym": "Cruisym",
 "cruisym300": "Cruisym 300",
+"cruisym400": "Cruisym 400",
 "fiddle125": "Fiddle 125",
 "fiddle50": "Fiddle 50",
 "fiddleiii125": "Fiddle III 125",
@@ -1402,6 +1408,7 @@
 "symphony50": "Symphony 50",
 "symphonyst125": "Symphony ST 125",
 "symphonystlc125": "Symphony ST LC 125",
+"ttlbt": "Ttlbt",
 "xs125": "XS 125"
 },
 "Seat": {
@@ -1899,6 +1906,7 @@
 "368m": "368 M",
 "368metc": "368 M ETC",
 "703f": "703 F",
+"703f21": "703 F 21",
 "703r": "703 R",
 "703retc": "703 R ETC",
 "703rr": "703 RR",

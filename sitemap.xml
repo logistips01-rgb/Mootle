@@ -54,6 +54,7 @@
   <url><loc>https://mootle.es/marca/mh.html</loc></url>
   <url><loc>https://mootle.es/marca/mh-motorcycles.html</loc></url>
   <url><loc>https://mootle.es/marca/mitt.html</loc></url>
+  <url><loc>https://mootle.es/marca/mobilette.html</loc></url>
   <url><loc>https://mootle.es/marca/montesa.html</loc></url>
   <url><loc>https://mootle.es/marca/morbidelli.html</loc></url>
   <url><loc>https://mootle.es/marca/morbidelli-mbp.html</loc></url>
@@ -477,6 +478,7 @@
   <url><loc>https://mootle.es/m/bmw-s-1000-xr-2022.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-s-1000-xr-2023.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-s-1000-xr-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/bmw-s-1000-xr-2025.html</loc></url>
   <url><loc>https://mootle.es/m/bmw-s-1000-xr-2026.html</loc></url>
   <url><loc>https://mootle.es/m/brixton-crossfire-125-xs-2022.html</loc></url>
   <url><loc>https://mootle.es/m/brixton-crossfire-500-2022.html</loc></url>
@@ -667,6 +669,7 @@
   <url><loc>https://mootle.es/m/harley-davidson-dyna-super-glide-custom-2010.html</loc></url>
   <url><loc>https://mootle.es/m/harley-davidson-dyna-switchback-2012.html</loc></url>
   <url><loc>https://mootle.es/m/harley-davidson-dyna-switchback-2014.html</loc></url>
+  <url><loc>https://mootle.es/m/harley-davidson-fat-bob-2018.html</loc></url>
   <url><loc>https://mootle.es/m/harley-davidson-fat-bob-2021.html</loc></url>
   <url><loc>https://mootle.es/m/harley-davidson-fat-boy-114-2018.html</loc></url>
   <url><loc>https://mootle.es/m/harley-davidson-fat-boy-114-2023.html</loc></url>
@@ -1449,6 +1452,7 @@
   <url><loc>https://mootle.es/m/mitt-gts-330-2023.html</loc></url>
   <url><loc>https://mootle.es/m/mitt-legend-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/mitt-scrambler-125-2020.html</loc></url>
+  <url><loc>https://mootle.es/m/mobilette-cady-50-1984.html</loc></url>
   <url><loc>https://mootle.es/m/montesa-4ride-2025.html</loc></url>
   <url><loc>https://mootle.es/m/morbidelli-mbp-c-652-v-2026.html</loc></url>
   <url><loc>https://mootle.es/m/morbidelli-mbp-f-125-2025.html</loc></url>
@@ -1589,9 +1593,13 @@
   <url><loc>https://mootle.es/m/qjmotor-mtx-125-2026.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-sq-16-2025.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srk-125-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/qjmotor-srk-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srk-400-2025.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srk-700-2023.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srk-800-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/qjmotor-srk-800-rr-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/qjmotor-srt-125-dx-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/qjmotor-srt-300-dx-2026.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srt-450-rx-2026.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srt-550-x-2025.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srt-600-sx-2025.html</loc></url>
@@ -1604,6 +1612,7 @@
   <url><loc>https://mootle.es/m/qjmotor-srv-125-2024.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srv-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/qjmotor-srv-300-2023.html</loc></url>
+  <url><loc>https://mootle.es/m/qjmotor-srv-600-v-2026.html</loc></url>
   <url><loc>https://mootle.es/m/qooder-qv3-2020.html</loc></url>
   <url><loc>https://mootle.es/m/quadro-4-2016.html</loc></url>
   <url><loc>https://mootle.es/m/ride-jump-50-2015.html</loc></url>
@@ -1617,10 +1626,16 @@
   <url><loc>https://mootle.es/m/rieju-century-2024.html</loc></url>
   <url><loc>https://mootle.es/m/rieju-coaster-407-2026.html</loc></url>
   <url><loc>https://mootle.es/m/rieju-marathon-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/rieju-mrt-50-2025.html</loc></url>
   <url><loc>https://mootle.es/m/rieju-mrt-50-pro-2023.html</loc></url>
   <url><loc>https://mootle.es/m/rieju-mrt-50-pro-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/rieju-mrt-50-sm-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/rieju-nkd-125-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/rieju-nkx-125-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/rieju-x-over-357-2026.html</loc></url>
   <url><loc>https://mootle.es/m/rieju-xplora-557-2025.html</loc></url>
   <url><loc>https://mootle.es/m/rieju-xplora-557-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/rieju-xplora-707-2025.html</loc></url>
   <url><loc>https://mootle.es/m/royal-alloy-tg-125-2022.html</loc></url>
   <url><loc>https://mootle.es/m/royal-alloy-tg-300-s-2026.html</loc></url>
   <url><loc>https://mootle.es/m/royal-enfield-classic-350-2022.html</loc></url>
@@ -1781,6 +1796,7 @@
   <url><loc>https://mootle.es/m/sym-cruisym-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/sym-cruisym-2021.html</loc></url>
   <url><loc>https://mootle.es/m/sym-cruisym-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/sym-cruisym-400-2026.html</loc></url>
   <url><loc>https://mootle.es/m/sym-fiddle-iii-125-2015.html</loc></url>
   <url><loc>https://mootle.es/m/sym-jet-14-125i-2017.html</loc></url>
   <url><loc>https://mootle.es/m/sym-jet-14-2018.html</loc></url>
@@ -1789,6 +1805,7 @@
   <url><loc>https://mootle.es/m/sym-jet-14-2026.html</loc></url>
   <url><loc>https://mootle.es/m/sym-jet-4-125-2017.html</loc></url>
   <url><loc>https://mootle.es/m/sym-jet-4-50-2t-2017.html</loc></url>
+  <url><loc>https://mootle.es/m/sym-jet-evo-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/sym-jet-evo-125-2026.html</loc></url>
   <url><loc>https://mootle.es/m/sym-jet-x-125-2023.html</loc></url>
   <url><loc>https://mootle.es/m/sym-jet-x-2022.html</loc></url>
@@ -1796,6 +1813,7 @@
   <url><loc>https://mootle.es/m/sym-joymax-125-2016.html</loc></url>
   <url><loc>https://mootle.es/m/sym-joymax-125i-2017.html</loc></url>
   <url><loc>https://mootle.es/m/sym-maxsym-400-2016.html</loc></url>
+  <url><loc>https://mootle.es/m/sym-maxsym-400i-2022.html</loc></url>
   <url><loc>https://mootle.es/m/sym-maxsym-600i-2016.html</loc></url>
   <url><loc>https://mootle.es/m/sym-maxsym-tl-500-2020.html</loc></url>
   <url><loc>https://mootle.es/m/sym-maxsym-tl-508-2022.html</loc></url>
@@ -1810,7 +1828,10 @@
   <url><loc>https://mootle.es/m/sym-symphony-2020.html</loc></url>
   <url><loc>https://mootle.es/m/sym-symphony-2021.html</loc></url>
   <url><loc>https://mootle.es/m/sym-symphony-2022.html</loc></url>
+  <url><loc>https://mootle.es/m/sym-symphony-2023.html</loc></url>
+  <url><loc>https://mootle.es/m/sym-symphony-2026.html</loc></url>
   <url><loc>https://mootle.es/m/sym-symphony-sr-125-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/sym-ttlbt-2026.html</loc></url>
   <url><loc>https://mootle.es/m/sym-xs-125-2013.html</loc></url>
   <url><loc>https://mootle.es/m/tm-smr-450-f-es-2022.html</loc></url>
   <url><loc>https://mootle.es/m/triumph-america-900-2007.html</loc></url>
@@ -2252,6 +2273,9 @@
   <url><loc>https://mootle.es/m/zero-fx-zf-2025.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-125-c-2024.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-125-c-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-125-c-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-125-c2-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-125-c2-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-125-e-2024.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-125-e-2025.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-125-m-2023.html</loc></url>
@@ -2268,22 +2292,29 @@
   <url><loc>https://mootle.es/m/zontes-350-t-2022.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-350-t-2023.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-350-x-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-368-d-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-368-d-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-368-d-etc-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-368-e-etc-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-368-g-2025.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-368-g-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-368-g-etc-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-368-k-etc-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-368-m-etc-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-703-f-2025.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-703-f-21-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-703-r-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-703-r-etc-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-703-rr-2025.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-703-rr-2026.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-703-rr-etc-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-703-t-etc-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-adv-t-310-2024.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-c-125-2026.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-g1-125-2021.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-g1-125-2022.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-g1-125-2023.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-g1-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-gk-125-2020.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-gk-125-2022.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-gk-125-2026.html</loc></url>
@@ -2301,8 +2332,10 @@
   <url><loc>https://mootle.es/m/zontes-u-125-2022.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-u-125-2023.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-u-125-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-u-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-u1-125-2023.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-u1-125-2024.html</loc></url>
+  <url><loc>https://mootle.es/m/zontes-u1-125-2025.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-v-310-2019.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-v-310-2021.html</loc></url>
   <url><loc>https://mootle.es/m/zontes-x-310-2022.html</loc></url>
