@@ -732,6 +732,7 @@
 "te250i": "TE 250I",
 "te300": "TE 300",
 "te300i": "TE 300I",
+"te310": "TE 310",
 "vitpilen": "Vitpilen",
 "vitpilen125": "Vitpilen 125",
 "vitpilen401": "Vitpilen 401",
@@ -1136,6 +1137,7 @@
 "t502x": "T 502 X"
 },
 "Moto Guzzi": {
+"audace": "Audace",
 "california1100": "California 1100",
 "california1400touring": "California 1400 Touring",
 "californiaaluminium": "California Aluminium",
