@@ -2888,9 +2888,6 @@
   <url><loc>https://mootle.es/equipacion/just1-j18f-hexa-2025-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/just1-j22-adrenaline-carbon-2024-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/just1-j34-pro-outerspace-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/kappa-givi-integral-kv52-atlantic-bfbs-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/kappa-givi-integral-kv52-atlantic-wrbt-casco.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/kappa-givi-kv52-atlantic-abs-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kappa-kappa-kv35b-monocolor-g768-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kappa-kappa-kv35b-monocolor-pieno-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kappa-kv32-strong-casco.html</loc></url>
@@ -2898,6 +2895,8 @@
   <url><loc>https://mootle.es/equipacion/kappa-kv35-jet-graphics-dexter-fuchs-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kappa-kv35b-serie-de-un-solo-color-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kappa-kv52-atlantic-abs-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/kappa-kv52-atlantic-bfbs-integral-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/kappa-kv52-atlantic-wrbt-integral-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kappa-kv55-york-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/kappa-kv59b-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/klim-accesorios-krios-krios-pro-face-shield-casco.html</loc></url>
@@ -4325,6 +4324,7 @@
   <url><loc>https://mootle.es/equipacion/rev-it-convergent-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-convergent-h2o-ladies-standard-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-convergent-h2o-standard-pantalon.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/rev-it-crater-3-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-delta-h2o-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-derecho-h2o-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-dirt-4-guantes.html</loc></url>
@@ -4347,7 +4347,6 @@
   <url><loc>https://mootle.es/equipacion/rev-it-freedom-2-h2o-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-fuse-h2o-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-fusion-3-gtx-guantes.html</loc></url>
-  <url><loc>https://mootle.es/equipacion/rev-it-g-force-2-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-g-force-2-h2o-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-g-force-h2o-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-g-force-h2o-ladies-botas.html</loc></url>
@@ -4378,6 +4377,7 @@
   <url><loc>https://mootle.es/equipacion/rev-it-moto-2-tf-l34-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-mujer-shelby-2-sk-l32-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-mujer-victoria-2-sf-medio-l32-pantalon.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/rev-it-odyssey-h2o-botas.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-outback-5-h2o-chaqueta.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-parabolica-2-pantalon.html</loc></url>
   <url><loc>https://mootle.es/equipacion/rev-it-piston-3-sk-l34-medio-usado-pantalon.html</loc></url>
@@ -5228,6 +5228,7 @@
   <url><loc>https://mootle.es/equipacion/shark-aeron-mekarium-carbono-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-aeron-raceblock-carbono-cromado-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-aeron-replica-zarco-signature-2026-carbono-cromado-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/shark-aeron-replica-zarco-signature-2026-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-aeron-shaytan-2-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-aeron-shaytan-2-carbono-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-aeron-speed-fancy-carbon-casco.html</loc></url>
@@ -5356,6 +5357,7 @@
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-carbon-redding-carbono-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-axium-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-carbon-guintoli-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-carbon-mekarium-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-carbon-replica-zarco-gp-france-2026-carbono-cromado-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-carbon-silicium-2-carbono-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-carbon-speed-vib-carbon-casco.html</loc></url>
@@ -5363,6 +5365,7 @@
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-carbono-axium-carbono-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-dokhta-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-kultram-carbon-casco.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-mekarium-carbon-chrom-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-silicium-2-carbon-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-tld-flagstaff-casco.html</loc></url>
   <url><loc>https://mootle.es/equipacion/shark-spartan-gt-pro-zarco-track-racer-carbon-casco.html</loc></url>
@@ -5906,6 +5909,7 @@
   <url><loc>https://mootle.es/equipacion/spidi-flash-h2out-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-flash-h2out-lady-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-flash-kp-guantes.html</loc></url>
+  <url><loc>https://mootle.es/equipacion/spidi-flash-kp-hombre-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-flash-kp-k3-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-flash-kp-k3-mujer-guantes.html</loc></url>
   <url><loc>https://mootle.es/equipacion/spidi-flash-kp-k3-mujer-provenza-guantes.html</loc></url>
