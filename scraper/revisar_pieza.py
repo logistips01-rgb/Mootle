@@ -77,11 +77,33 @@ def _num(s):
         return None
 
 
+def _precio_jsonld(h):
+    """Precio en EUROS de la ficha (schema.org/JSON-LD, dot-decimal estándar, o microdata).
+    EVITA el `"price":32499` de Shopify (céntimos: entero sin comillas y sin decimales).
+    Los números JSON son dot-decimal → `float()` directo, SIN la conversión europea."""
+    for rx in (
+        r'"price"\s*:\s*"([0-9]+(?:\.[0-9]+)?)"',                        # "price":"129.97" (string)
+        r'"price"\s*:\s*\{[^}]*?"amount"\s*:\s*"?([0-9]+(?:\.[0-9]+)?)',  # "price":{"amount":324.99}
+        r'"price"\s*:\s*([0-9]+\.[0-9]{1,2})(?![0-9])',                  # "price":324.99 (decimal, no céntimos)
+    ):
+        m = re.search(rx, h)
+        if m:
+            try:
+                return float(m.group(1))
+            except ValueError:
+                pass
+    # microdata (puede venir en formato europeo con coma): aquí sí usamos _num
+    m = re.search(r'itemprop="price"[^>]*?content="([0-9][0-9.,]*[0-9])"', h)
+    if m:
+        return _num(m.group(1))
+    return None
+
+
 def _precio_stock(url, precio):
     """(estado, detalle) leyendo precio/stock del JSON-LD de la ficha (Shopify los pone ahí).
     estado ∈ {'ok','sin_stock','caido','precio_cambiado','no_verificable'}.
-    FAIL-OPEN: si no se puede leer o no hay dato estructurado → 'no_verificable' (no bloquea);
-    solo RECHAZA con una señal POSITIVA de sin stock o de precio distinto."""
+    FAIL-OPEN: si no se puede leer, no hay dato legible o el precio es sospechoso →
+    'no_verificable' (no bloquea); solo RECHAZA con señal POSITIVA de sin stock o precio distinto."""
     h = _html_ficha(url)
     if h is None:
         return "no_verificable", "no se pudo leer la ficha"
@@ -92,13 +114,13 @@ def _precio_stock(url, precio):
     if mav and mav.group(1) in ("outofstock", "soldout"):
         return "sin_stock", "la ficha marca sin stock (JSON-LD)"
     # Precio desde JSON-LD.
-    mp = re.search(r'"price"\s*:\s*"?([0-9][0-9.,]*)', h)
-    if mp and precio:
-        val = _num(mp.group(1))
-        if val is not None:
-            if abs(val - precio) > max(1.0, 0.02 * precio):
-                return "precio_cambiado", f"la ficha marca {val:.2f} € (anunciado {int(round(precio))} €)"
-            return "ok", f"precio {val:.2f} € confirmado (JSON-LD)"
+    val = _precio_jsonld(h)
+    if val is not None and precio:
+        if val > precio * 5:   # casi seguro otro campo (céntimos): no nos fiamos, no bloqueamos
+            return "no_verificable", f"precio {val:.0f} sospechoso (posible céntimos); confío en catálogo"
+        if abs(val - precio) > max(1.0, 0.02 * precio):
+            return "precio_cambiado", f"la ficha marca {val:.2f} € (anunciado {int(round(precio))} €)"
+        return "ok", f"precio {val:.2f} € confirmado (JSON-LD)"
     # Sin precio estructurado legible → no bloqueamos (confiamos en el catálogo diario).
     return "no_verificable", "sin precio estructurado en la ficha; confío en el catálogo"
 
