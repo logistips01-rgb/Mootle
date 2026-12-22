@@ -137,6 +137,7 @@
 "r1200gs2018enmadrid10220562htm": "R 1200 GS 2018 EN Madrid 10220562.HTM",
 "r1200gs2018entarragona10221898htm": "R 1200 GS 2018 EN Tarragona 10221898.HTM",
 "r1200gs2018entoledo10221657htm": "R 1200 GS 2018 EN Toledo 10221657.HTM",
+"r1200gs30yearsgs": "R 1200 GS 30 Years GS",
 "r1200gs98cv": "R 1200 GS 98CV",
 "r1200gsadventure": "R 1200 GS Adventure",
 "r1200gsadventure105cv": "R 1200 GS Adventure 105CV",
@@ -234,9 +235,11 @@
 "kb4": "KB4"
 },
 "Brixton": {
+"bx125": "BX 125",
 "bx125x": "BX 125 X",
 "crossfire125xs": "Crossfire 125 XS",
 "crossfire500": "Crossfire 500",
+"felsberg125": "Felsberg 125",
 "felsberg250": "Felsberg 250"
 },
 "Brp": {
@@ -845,6 +848,7 @@
 "rc125": "RC 125",
 "rc390": "RC 390",
 "sx125": "SX 125",
+"sx250f": "SX 250 F",
 "sx450f": "SX 450 F",
 "sx8519": "SX 85 19"
 },
@@ -1864,6 +1868,7 @@
 "xvs650dragstarclassic": "XVS 650 Drag Star Classic",
 "xvs950amidnightstar": "XVS 950 A Midnight Star",
 "xvz1300royalstar": "XVZ 1300 Royal Star",
+"xvz1300royalstarventure": "XVZ 1300 Royal Star Venture",
 "ybr125": "YBR 125",
 "ypmajesty400": "YP Majesty 400",
 "ys125": "YS125",
