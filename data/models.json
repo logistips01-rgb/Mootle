@@ -289,6 +289,7 @@
 "Can-Am": {
 "canyonxt": "Canyon XT",
 "origin": "Origin",
+"pulse11kw": "Pulse 11KW",
 "ryker": "Ryker",
 "spyder": "Spyder",
 "spyderf3s": "Spyder F3S"
@@ -1449,6 +1450,9 @@
 "Stark Future": {
 "varg": "Varg"
 },
+"Sumco": {
+"master": "Master"
+},
 "Sunra": {
 "mikusuper": "Miku Super"
 },
@@ -1666,6 +1670,7 @@
 "gts300": "GTS 300",
 "gts300ie": "GTS 300 IE",
 "gts300iesuper": "GTS 300 IE Super",
+"gts300iesupersport": "GTS 300 IE Supersport",
 "gts310": "GTS 310",
 "gts310e5": "GTS 310 E5",
 "gtv310euro5": "GTV 310 EURO5",
