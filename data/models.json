@@ -324,6 +324,7 @@
 "sendasm125": "Senda SM 125"
 },
 "Ducati": {
+"1000ds": "1000 DS",
 "1198s": "1198 S",
 "1198superbike": "1198 Superbike",
 "1199panigales": "1199 Panigale S",
@@ -1352,6 +1353,9 @@
 "xplora557s": "Xplora 557 S",
 "xplora707": "Xplora 707",
 "xplora707x": "Xplora 707 X"
+},
+"Riya": {
+"rome125": "Rome 125"
 },
 "Rodea": {
 "hispaniacruise": "Hispania Cruise",
