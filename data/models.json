@@ -776,6 +776,7 @@
 "challenger2025encaceres10203586htm": "Challenger 2025 EN Caceres 10203586.HTM",
 "chief": "Chief",
 "chieftain": "Chieftain",
+"chieftainpowerplusdarkhorse": "Chieftain Powerplus Dark Horse",
 "ftr1200": "FTR 1200",
 "pursuit": "Pursuit",
 "roadmaster": "Roadmaster",
@@ -1144,7 +1145,8 @@
 "Montesa": {
 "4ride": "4RIDE",
 "cota348": "Cota 348",
-"cota4rt": "Cota 4 RT"
+"cota4rt": "Cota 4 RT",
+"cota4rtrepsol": "Cota 4 RT Repsol"
 },
 "Morbidelli Mbp": {
 "c1002v": "C 1002 V",
@@ -1681,6 +1683,7 @@
 "granturismo125": "Gran Turismo 125",
 "gts125": "GTS 125",
 "gts125iesuper": "GTS 125 IE Super",
+"gts125touring": "GTS 125 Touring",
 "gts250ie": "GTS 250 IE",
 "gts300": "GTS 300",
 "gts300ie": "GTS 300 IE",
