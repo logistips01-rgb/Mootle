@@ -993,6 +993,9 @@
 "800xrally": "800 X Rally",
 "mx250": "MX 250"
 },
+"Ksr Moto": {
+"classic": "Classic"
+},
 "Kymco": {
 "agility125": "Agility 125",
 "agility50": "Agility 50",
@@ -1562,6 +1565,7 @@
 "intruderm800": "Intruder M800",
 "katana1000": "Katana 1000",
 "king1340": "King 1340",
+"lidovario75": "Lido Vario 75",
 "ls650savage": "LS 650 Savage",
 "marauder125": "Marauder 125",
 "marauder1600": "Marauder 1600",
