@@ -416,6 +416,9 @@
 "piega125": "Piega 125",
 "piega452": "Piega 452"
 },
+"Felo": {
+"fw06": "FW 06"
+},
 "GasGas": {
 "contacttxt249": "Contact TXT 249",
 "ec125": "EC 125",
@@ -630,6 +633,7 @@
 "crosstourer": "Crosstourer",
 "ctx1300": "CTX 1300",
 "ctx700": "CTX 700",
+"cuve": "CUV E",
 "dax125": "DAX 125",
 "dylan125": "Dylan 125",
 "em1e": "EM1 E",
@@ -713,6 +717,7 @@
 "vision110": "Vision 110",
 "vt600c": "VT 600 C",
 "vt600cshadow": "VT 600 C Shadow",
+"vt750c2bshadow": "VT 750 C2B Shadow",
 "vt750c2shadow": "VT 750 C2 Shadow",
 "vt750cshadow": "VT 750 C Shadow",
 "vt750dcshadowspirit": "VT 750 DC Shadow Spirit",
