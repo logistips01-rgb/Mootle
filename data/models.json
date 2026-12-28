@@ -270,6 +270,7 @@
 "125nk": "125 NK",
 "300clx": "300 CL X",
 "300nk": "300 NK",
+"450clc": "450 CL C",
 "450mt": "450 MT",
 "450nk": "450 NK",
 "450sr": "450 SR",
@@ -979,6 +980,7 @@
 "vcruise125": "V Cruise 125",
 "versilia125": "Versilia 125",
 "vieste125": "Vieste 125",
+"vieste125lx": "Vieste 125 LX",
 "vieste300": "Vieste 300",
 "vieste300xdv": "Vieste 300 XDV",
 "xdv125evopro": "XDV 125 EVO PRO",
@@ -1217,6 +1219,7 @@
 "xnord125": "X Nord 125"
 },
 "Mutt Motorcycles": {
+"fatsabbath": "FAT Sabbath",
 "fsr250": "FSR 250"
 },
 "NIU": {
@@ -1286,6 +1289,7 @@
 "mp3500touring": "MP3 500 Touring",
 "mp3business500hpe": "MP3 Business 500 HPE",
 "mp3exclusive530": "MP3 Exclusive 530",
+"mp3lt250": "MP3 LT 250",
 "mp3lt300yourban": "MP3 LT 300 Yourban",
 "mp3lt400": "MP3 LT 400",
 "mp3lt500business": "MP3 LT 500 Business",
