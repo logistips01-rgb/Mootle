@@ -20,7 +20,7 @@ import subprocess
 import time
 import urllib.request
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from .equip import CAT_NAMES
@@ -125,12 +125,26 @@ def pick_comparativa(used):
     return c["mid"], c["d"], cap
 
 
-def pick_chollo(used):
+def _modelos_recientes(state, dias=18):
+    """Modelos (mid de equipación, id de moto) ya publicados en los últimos `dias` días.
+    Sirve para no repetir el mismo modelo —ni otra variante de color— en poco tiempo.
+    Entradas de log antiguas sin 'modelos' simplemente no aportan nada (rollout suave)."""
+    corte = (date.today() - timedelta(days=dias)).isoformat()
+    out = set()
+    for e in state.get("log", []):
+        if e.get("date", "") >= corte:
+            for m in e.get("modelos", []):
+                if m:
+                    out.add(m)
+    return out
+
+
+def pick_chollo(used, recientes=frozenset()):
     cand = []
     # motos que han bajado (pa -> p), filtrando bajadas absurdas
     for it in _listings():
         p, pa = it.get("p"), it.get("pa")
-        if not (p and pa and pa > p and _moto_img_ok(it)) or it["id"] in used:
+        if not (p and pa and pa > p and _moto_img_ok(it)) or it["id"] in used or it["id"] in recientes:
             continue
         if p < 800:
             continue
@@ -143,7 +157,8 @@ def pick_chollo(used):
         shop = "motos.net" if it.get("src") == "motosnet" else (it.get("src") or "").replace("-", " ").title()
         cand.append({"id": it["id"], "save": pa - p, "pct": pct,
                      "d": {"kind": "chollo", "cat": "Moto de ocasión", "title": t[:46], "shop": shop,
-                           "img": it["img"], "p": p, "was": pa, "save": pa - p, "pct": pct},
+                           "img": it["img"], "p": p, "was": pa, "save": pa - p, "pct": pct,
+                           "modelo": it["id"]},
                      "tags": TAGS_MOTO})
     # equipación que ha bajado (p0 tachado o pa detectado)
     eqdata = load(EQUIP, {})
@@ -154,7 +169,7 @@ def pick_chollo(used):
     for it in eqdata.get("items", []):
         p = it.get("p")
         ref = max(it.get("p0") or 0, it.get("pa") or 0)
-        if not (p and ref > p and it.get("img")) or it.get("id") in used:
+        if not (p and ref > p and it.get("img")) or it.get("id") in used or it.get("mid") in recientes:
             continue
         if p < 40:
             continue
@@ -166,7 +181,8 @@ def pick_chollo(used):
                      "d": {"kind": "chollo", "cat": CAT_NAMES.get(it["cat"], it["cat"]),
                            "title": f'{it["mk"]} {it["md"]}'[:46],
                            "img": _nonebay_img(_img_by_mid.get(it.get("mid"), [])) or it["img"], "shop": shop,
-                           "p": p, "was": ref, "save": ref - p, "pct": pct},
+                           "p": p, "was": ref, "save": ref - p, "pct": pct,
+                           "modelo": it.get("mid")},
                      "tags": TAGS_EQUIP})
     if not cand:
         return None
@@ -220,7 +236,7 @@ def pick_marca(state):
                           "sub": m["sub"], "cta": m["cta"]}, m["cap"]
 
 
-def pick_top(used):
+def pick_top(used, recientes=frozenset()):
     """Los mejores chollos de equipación de la semana (para el reel 'Top chollos')."""
     eqdata = load(EQUIP, {})
     by_mid = defaultdict(list)
@@ -230,7 +246,7 @@ def pick_top(used):
     for it in eqdata.get("items", []):
         p = it.get("p")
         ref = max(it.get("p0") or 0, it.get("pa") or 0)
-        if not (p and ref > p) or p < 40:
+        if not (p and ref > p) or p < 40 or it.get("mid") in recientes:
             continue
         pct = round((ref - p) * 100 / ref)
         if pct < 20 or pct > 70:          # chollos de verdad, sin rebajas absurdas
@@ -246,10 +262,10 @@ def pick_top(used):
     cands = sorted(best.values(), key=lambda b: -b["pct"])
     if len(cands) < 3:
         return None
-    picked, seen_cat, seen_mk = [], set(), set()
-    for b in cands:                        # 1ª pasada: marca Y categoría distintas (variedad)
-        if b["cat"] not in seen_cat and b["mk"].lower() not in seen_mk:
-            picked.append(b); seen_cat.add(b["cat"]); seen_mk.add(b["mk"].lower())
+    picked, seen_cat, seen_mk, seen_pct = [], set(), set(), set()
+    for b in cands:                        # 1ª pasada: marca, categoría Y % distintos (variedad)
+        if b["cat"] not in seen_cat and b["mk"].lower() not in seen_mk and b["pct"] not in seen_pct:
+            picked.append(b); seen_cat.add(b["cat"]); seen_mk.add(b["mk"].lower()); seen_pct.add(b["pct"])
         if len(picked) >= 5:
             break
     cats = {x["cat"] for x in picked}
@@ -271,7 +287,7 @@ def pick_top(used):
            "\n\nTodos con precio e histórico de precios en 👉 mootle.es\n\n"
            "#equipacionmoto #cascos #guantesmoto #chaquetamoto #chollo #ofertas #moteros #mootle")
     key = "top-" + "-".join(b["mid"] for b in picked[:5])
-    return key, {"kind": "top", "items": items}, cap
+    return key, {"kind": "top", "items": items, "modelos": [b["mid"] for b in picked[:5]]}, cap
 
 
 def kind_for_today():
@@ -350,16 +366,18 @@ def main():
         print(f"Ya hay un post publicado hoy ({today}). Nada que hacer.")
         return
     kind = args.kind or kind_for_today()
+    # Modelos publicados hace poco: no repetir el mismo (ni otra variante) en ~18 días.
+    recientes = _modelos_recientes(state, 18)
 
     def elegir(exclude):
         if kind == "comparativa":
             return pick_comparativa(exclude)
         if kind == "chollo":
-            return pick_chollo(exclude)
+            return pick_chollo(exclude, recientes)
         if kind == "multi":
             return pick_multi(exclude)
         if kind == "top":
-            return pick_top(exclude)
+            return pick_top(exclude, recientes)
         return pick_marca(state)
 
     # Compuerta de revisión: para piezas de producto (comparativa/chollo) se valida la
@@ -431,7 +449,17 @@ def main():
     if kind != "marca":
         used.setdefault(kind, []).append(key)
         used[kind] = used[kind][-400:]
-    state.setdefault("log", []).append({"date": date.today().isoformat(), "kind": kind, "id": mid, "permalink": perma})
+    # Modelo(s) de producto de este post, para el dedupe por modelo de los próximos días.
+    if kind == "comparativa":
+        modelos_post = [key]
+    elif kind == "chollo":
+        modelos_post = [data["modelo"]] if data.get("modelo") else []
+    elif kind == "top":
+        modelos_post = data.get("modelos", [])
+    else:
+        modelos_post = []
+    state.setdefault("log", []).append({"date": date.today().isoformat(), "kind": kind, "id": mid,
+                                        "permalink": perma, "modelos": modelos_post})
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
     git_push([STATE])   # guardar el estado en el repo (dedupe entre ejecuciones)
     print(f"PUBLICADO ({kind}): {perma or mid}")
