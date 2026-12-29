@@ -540,6 +540,7 @@
 "touringelectraglideultraclassic2008envalencia8923831htm": "Touring Electra Glide Ultra Classic 2008 EN Valencia 8923831.HTM",
 "touringelectraglideultraclassicscreamineagle2006enzaragoza10147936htm": "Touring Electra Glide Ultra Classic Screamin Eagle 2006 EN Zaragoza 10147936.HTM",
 "touringelectraglideultralimited": "Touring Electra Glide Ultra Limited",
+"touringroadglide": "Touring Road Glide",
 "touringroadking": "Touring Road King",
 "touringroadkingclassic": "Touring Road King Classic",
 "touringroadkinginjection": "Touring Road King Injection",
@@ -1212,6 +1213,7 @@
 "xcape700": "X Cape 700"
 },
 "Motor Hispania": {
+"ryzsupermotardproracing": "RYZ Supermotard PRO Racing",
 "street125ac": "Street 125 AC"
 },
 "Motron Motorcycles": {
@@ -1229,7 +1231,8 @@
 },
 "Next": {
 "mojito": "Mojito",
-"nx1": "NX1"
+"nx1": "NX1",
+"nx2i125": "NX2 I125"
 },
 "Orcal": {
 "sk01": "SK 01"
