@@ -290,7 +290,8 @@
 "800nkadvanced": "800 NK Advanced"
 },
 "Cagiva": {
-"freccia125": "Freccia 125"
+"freccia125": "Freccia 125",
+"planet125": "Planet 125"
 },
 "Can-Am": {
 "canyonxt": "Canyon XT",
@@ -406,6 +407,7 @@
 "caballero": "Caballero",
 "caballeroscrambler500": "Caballero Scrambler 500",
 "issimocity125": "Issimo City 125",
+"xef250": "XEF 250",
 "xef450": "XEF 450",
 "xm50": "XM 50",
 "xmf125": "XMF 125",
