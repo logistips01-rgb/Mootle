@@ -125,6 +125,34 @@ def pick_comparativa(used):
     return c["mid"], c["d"], cap
 
 
+def _backfill_modelos(state):
+    """Rellena 'modelos' en entradas de log antiguas (anteriores a este registro) para que
+    el dedupe por modelo funcione desde el primer día, sin esperar al rollout suave.
+
+    Cada post de comparativa/chollo añade, en el mismo orden, una clave a used[kind] y una
+    entrada al log; si las longitudes por kind cuadran se pueden alinear 1:1 y recuperar el
+    modelo: en comparativa la clave YA es el mid; en chollo es el id de oferta, que se resuelve
+    a su mid por el catálogo (o se deja tal cual si es una moto / oferta desaparecida). Si no
+    cuadran (p.ej. used ya tope a 400), no se toca nada: se vuelve al rollout suave."""
+    log = state.get("log", [])
+    used = state.get("used", {})
+    by_id = {it["id"]: it for it in load(EQUIP, {}).get("items", [])}
+    for kind in ("comparativa", "chollo"):
+        entries = [e for e in log if e.get("kind") == kind]
+        keys = used.get(kind, [])
+        if not keys or len(entries) != len(keys):
+            continue  # no se puede alinear con seguridad
+        for e, k in zip(entries, keys):
+            if e.get("modelos"):
+                continue
+            if kind == "comparativa":
+                e["modelos"] = [k]
+            else:
+                it = by_id.get(k)
+                e["modelos"] = [it["mid"] if it and it.get("mid") else k]
+    return state
+
+
 def _modelos_recientes(state, dias=18):
     """Modelos (mid de equipación, id de moto) ya publicados en los últimos `dias` días.
     Sirve para no repetir el mismo modelo —ni otra variante de color— en poco tiempo.
@@ -366,7 +394,8 @@ def main():
         print(f"Ya hay un post publicado hoy ({today}). Nada que hacer.")
         return
     kind = args.kind or kind_for_today()
-    # Modelos publicados hace poco: no repetir el mismo (ni otra variante) en ~18 días.
+    # Recupera los modelos de posts antiguos y no repite el mismo (ni otra variante) en ~18 días.
+    _backfill_modelos(state)
     recientes = _modelos_recientes(state, 18)
 
     def elegir(exclude):
