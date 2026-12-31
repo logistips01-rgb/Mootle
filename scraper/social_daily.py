@@ -153,17 +153,39 @@ def _backfill_modelos(state):
     return state
 
 
+# Tokens de color: el mid incluye el color del producto, así que "mismo modelo, otro color"
+# da mids distintos. Para el dedupe los quitamos: "Mzone Imola 2PC" en negro, naranja o mono
+# cuenta como el MISMO modelo y no se repite en el feed en pocos días.
+_COLORES = {
+    "negro", "negra", "negros", "negras", "blanco", "blanca", "blancos", "blancas",
+    "rojo", "roja", "rojos", "rojas", "azul", "azules", "verde", "verdes",
+    "amarillo", "amarilla", "gris", "grises", "naranja", "naranjas", "orange", "orang",
+    "rosa", "rosas", "marron", "marrón", "beige", "dorado", "dorada", "plata", "plateado",
+    "fluor", "fluo", "camo", "lila", "violeta", "celeste", "turquesa", "coral",
+    "burdeos", "antracita", "arena", "khaki", "caqui", "crema", "vino", "oliva",
+}
+
+
+def _modelo_base(mid):
+    """Clave de modelo sin color, para que las variantes de color no cuenten como
+    productos distintos en el dedupe (p.ej. '...-imola-2pc-orang-mono' -> '...-imola-2pc-mono')."""
+    if not mid:
+        return mid
+    toks = [t for t in str(mid).split("-") if t and t.lower() not in _COLORES]
+    return "-".join(toks)
+
+
 def _modelos_recientes(state, dias=18):
-    """Modelos (mid de equipación, id de moto) ya publicados en los últimos `dias` días.
-    Sirve para no repetir el mismo modelo —ni otra variante de color— en poco tiempo.
-    Entradas de log antiguas sin 'modelos' simplemente no aportan nada (rollout suave)."""
+    """Modelos (mid de equipación, id de moto) ya publicados en los últimos `dias` días,
+    como clave sin color. Sirve para no repetir el mismo modelo —ni otra variante de color—
+    en poco tiempo. Entradas de log antiguas sin 'modelos' no aportan nada (rollout suave)."""
     corte = (date.today() - timedelta(days=dias)).isoformat()
     out = set()
     for e in state.get("log", []):
         if e.get("date", "") >= corte:
             for m in e.get("modelos", []):
                 if m:
-                    out.add(m)
+                    out.add(_modelo_base(m))
     return out
 
 
@@ -172,7 +194,7 @@ def pick_chollo(used, recientes=frozenset()):
     # motos que han bajado (pa -> p), filtrando bajadas absurdas
     for it in _listings():
         p, pa = it.get("p"), it.get("pa")
-        if not (p and pa and pa > p and _moto_img_ok(it)) or it["id"] in used or it["id"] in recientes:
+        if not (p and pa and pa > p and _moto_img_ok(it)) or it["id"] in used or _modelo_base(it["id"]) in recientes:
             continue
         if p < 800:
             continue
@@ -197,7 +219,7 @@ def pick_chollo(used, recientes=frozenset()):
     for it in eqdata.get("items", []):
         p = it.get("p")
         ref = max(it.get("p0") or 0, it.get("pa") or 0)
-        if not (p and ref > p and it.get("img")) or it.get("id") in used or it.get("mid") in recientes:
+        if not (p and ref > p and it.get("img")) or it.get("id") in used or _modelo_base(it.get("mid")) in recientes:
             continue
         if p < 40:
             continue
@@ -274,7 +296,7 @@ def pick_top(used, recientes=frozenset()):
     for it in eqdata.get("items", []):
         p = it.get("p")
         ref = max(it.get("p0") or 0, it.get("pa") or 0)
-        if not (p and ref > p) or p < 40 or it.get("mid") in recientes:
+        if not (p and ref > p) or p < 40 or _modelo_base(it.get("mid")) in recientes:
             continue
         pct = round((ref - p) * 100 / ref)
         if pct < 20 or pct > 70:          # chollos de verdad, sin rebajas absurdas
