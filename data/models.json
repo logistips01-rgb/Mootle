@@ -402,6 +402,9 @@
 "puma9000w": "Puma 9000W",
 "pusa5000w": "Pusa 5000W"
 },
+"Elektra": {
+"citystarc5": "Citystar C5"
+},
 "F_800_Gt": {
 "2013enmadrid10123302htm": "2013 EN Madrid 10123302.HTM",
 "f800gt": "F 800 GT"
@@ -692,6 +695,7 @@
 "rebel500": "Rebel 500",
 "scoopy50": "Scoopy 50",
 "scoopysh125": "Scoopy SH125",
+"scoopysh125confort": "Scoopy SH125 Confort",
 "scoopysh125i": "Scoopy SH125I",
 "scoopysh125icbs": "Scoopy SH125I CBS",
 "scoopysh125isport": "Scoopy SH125I Sport",
